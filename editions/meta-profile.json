@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -10,7 +10,7 @@
   "Countering misleading unit-economics framings in board reporting, such as marginal marketing cost read against entry revenue only",
   "Showing EBITDA before and after a growth investment when revenue and profit expectations conflict",
   "Capping a paid channel that is incremental but expensive after a holdout test, and checking agency attribution against incrementality",
-  "Launching a referral programme fast after taking it over mid-flight: consent versus legitimate interest for client-side tracking, documenting a residual legal risk as a management decision, one technical owner for a cross-team launch, abuse controls when widening eligibility and holding a vendor to the agreed scope",
+  "Launching a referral programme fast after taking it over mid-flight: consent versus legitimate interest for client-side tracking, documenting a residual legal risk as a management decision, one technical owner for a cross-team launch, abuse controls when widening eligibility, separating launch blockers from post-launch work and holding a vendor to the agreed scope",
   "Rolling out a new commission model, closing habits in onboarding calls and discount governance before a demand spike, while moving the purchase path to self-serve with sales stepping in only where it fails",
   "Operational readiness for a regulation-driven demand spike: conversion lag versus capacity limits, lifecycle messaging audits, escalation triggers and a CRM with one record per customer",
   "Structuring churn by customer-lifecycle moment, setting individual retention targets on controllable impact measured against control groups, and separating involuntary churn from the target",
