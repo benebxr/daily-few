@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-01",
+ "thesis": "Tell the story of a change before rumours do, and price for who you want.",
+ "scanned": 115,
+ "sourcesScanned": 47,
+ "picks": [
+  {
+   "id": "1201-void",
+   "title": "345. Filling the Void: How Miscommunication Fuels Suspicion and Distrust",
+   "source": "Think Fast Talk Smart",
+   "author": "Matt Abrahams with Hayagreeva (Huggy) Rao",
+   "url": "https://www.fastersmarter.io/345-filling-the-void-how-miscommunication-fuels-suspicion-and-distrust/",
+   "spotifyUrl": "https://open.spotify.com/episode/6IBmHwpsqKavbPr6Gl1GlN",
+   "published": "2026-11-30",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 19,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Leading change",
+   "score": 66,
+   "why": "When you change how people are paid, which meetings exist or who decides what, the gap between your announcement and their understanding gets filled with the least charitable story. A Stanford organisational scholar explains why counter-evidence often backfires and what works instead: prebunking the rumour you can predict, two-sided messages that name the costs, and frontline people on the change team. Caveat: his new book is about online conspiracy talk, so about a third of the episode is on public conspiracies; the organisational part is the useful core.",
+   "lookFor": [
+    "Which rumour about your next change can you already predict, and how would you say it out loud before anyone else does?",
+    "What cost of the change are you leaving out of the message, and what story will people tell to fill that gap?",
+    "Who on the front line could tell you within a day how the change is being read?"
+   ],
+   "gist": "Hayagreeva Rao argues that conspiracy thinking is driven by threat, anxiety and loss of control, and that it shows up inside companies, where leaders can usually name the rumours running about their own initiatives. Conspiracy narratives are tightly connected, build on anomalies and treat missing evidence as proof of a cover-up, while factual narratives are modular and explain events through systems. He advises leaders to move fast to shape the story, to prebunk likely rumours, to use two-sided messages that admit costs and risks, and to put frontline employees on change teams, since flooding sceptics with evidence tends to backfire."
+  },
+  {
+   "id": "1201-price",
+   "title": "Your Price Determines Your Market",
+   "source": "Mostly Metrics",
+   "author": "CJ Gustafson",
+   "url": "https://www.mostlymetrics.com/p/your-price-determines-your-market",
+   "published": "2026-11-29",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 7,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Pricing and packaging",
+   "score": 67,
+   "why": "Most price discussions ask how much demand you lose by charging more; this essay asks which customers you are excluding by charging too little. Built on a conversation with Jason Cohen about raising a per-seat price many times over while sign-ups grew, it treats price as a filter that selects who buys and what your roadmap ends up serving. Useful before any decision on an entry tier, a free plan or a discount. Caveat: the main case is one founder's story from the 2000s, so treat the mechanism as the lesson and the multiple as an anecdote.",
+   "lookFor": [
+    "Which customers would leave if your entry price doubled, and would you miss them?",
+    "Where does a low price send a quality signal you do not want, for example to buyers with real budgets?",
+    "How much of your roadmap comes from customers who pay the least?"
+   ],
+   "gist": "Gustafson, drawing on Jason Cohen, argues that changing price can change who your customers are: a low price attracts hobbyists and price-sensitive buyers, while a higher one enters the range where businesses with budgets and real problems take you seriously. Price is part of the product and works as a shortcut buyers use to judge quality before they can judge the product itself, within a range beyond which it reads as gouging. Founders tend to underprice out of insecurity and then let their cheapest customers shape the roadmap."
+  }
+ ],
+ "practice": {
+  "id": "1201-p",
+  "type": "Argument",
+  "horizon": "year",
+  "minutes": 12,
+  "title": "Argue for and against a pricier entry tier",
+  "prompt": "Pen and paper, 12 minutes. A software company's cheapest paid plan costs 20 per month. 1,000 people sign up each month and 5 percent buy it; those buyers churn 6 percent a month. A colleague proposes replacing it with an entry tier at 60 per month and expects fewer, more serious buyers who churn 2 percent a month. Step 1 (4 min): how many buyers a month does the 60 tier need to match the new monthly revenue of the old plan, and how many to match the lifetime revenue of one month's buyers (use lifetime = price divided by monthly churn)? Step 2 (6 min): write the strongest three-sentence case for the change and the strongest three-sentence case against it. Step 3 (2 min): name the one test result that would make you switch sides.",
+  "reveal": "Old plan: 50 buyers a month, 50 x 20 = 1,000 in new monthly revenue. At 60 you need 1,000 / 60 = 16.7, so 17 buyers, a conversion of 1.7 percent. Lifetime: 20 / 0.06 = 333 per old buyer, so one month's cohort is worth 50 x 333 = about 16,700; a 60 buyer is worth 60 / 0.02 = 3,000, so about 6 buyers (0.6 percent conversion) match it, if the churn assumption holds. The case for: price selects buyers with budgets and real use, and the arithmetic leaves a lot of room. The case against: the churn of 2 percent is a guess, fewer buyers means less word of mouth and less data, and the people you lose may be tomorrow's bigger customers. The result that should decide it is the retention of the new tier's first cohorts against the old plan's at the same age; conversion in week one says little about it."
+ },
+ "cuts": [
+  {
+   "title": "What happens after the acquisition? Lessons from 180+ companies at Visma",
+   "source": "SaaSiest",
+   "reason": "Queued: still a strong career piece, held because career picks were above their share this week."
+  },
+  {
+   "title": "Coding is solved - now what do we do? | Simon Willison",
+   "source": "Lenny's Podcast",
+   "reason": "74 minutes on the current state of AI coding tools, over a short edition's budget and likely to date fast."
+  },
+  {
+   "title": "Nvidia's Board Failed - Here's What Good Boards Actually Do",
+   "source": "Prof G Markets",
+   "reason": "Board governance seen through one week's news story, and career picks are already above their share."
+  },
+  {
+   "title": "Mostly Classics | A History of EBITDA",
+   "source": "Run the Numbers",
+   "reason": "A re-release of the EBITDA history episode already picked on 20 November."
+  },
+  {
+   "title": "CalPERS $250 Billion Private Equity Turnaround - Anton Orlich (EP.530)",
+   "source": "Capital Allocators",
+   "reason": "69 minutes of institutional investing, better suited to a weekend personal slot."
+  }
+ ]
+}

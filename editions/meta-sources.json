@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-27",
- "window": "cumulative since 16.09.2026; last sweep 27.11.2026",
+ "updated": "2026-11-30",
+ "window": "cumulative since 16.09.2026; last sweep 30.11.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 639,
+   "scanned": 679,
    "picked": 21
   },
   {
@@ -24,12 +24,12 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 109,
+   "scanned": 111,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 111,
+   "scanned": 113,
    "picked": 0
   },
   {
@@ -39,8 +39,8 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 96,
-   "picked": 3
+   "scanned": 99,
+   "picked": 4
   },
   {
    "name": "Big Think",
@@ -124,7 +124,7 @@
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 57,
+   "scanned": 59,
    "picked": 2
   },
   {
@@ -149,8 +149,8 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 53,
-   "picked": 14
+   "scanned": 54,
+   "picked": 15
   },
   {
    "name": "GTM Engineer Pulse",
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 182,
+   "scanned": 185,
    "picked": 15
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 98,
+   "scanned": 100,
    "picked": 0
   },
   {
@@ -269,7 +269,7 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 257,
+   "scanned": 263,
    "picked": 1
   },
   {
