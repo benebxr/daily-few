@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-02",
+ "thesis": "Lead the budget with its story, and fix the ladder you built.",
+ "scanned": 96,
+ "sourcesScanned": 52,
+ "picks": [
+  {
+   "id": "1202-budget",
+   "title": "How to Package Your Annual Budget for Board for Approval",
+   "source": "Mostly Metrics",
+   "author": "CJ Gustafson",
+   "url": "https://www.mostlymetrics.com/p/how-to-package-your-annual-budget-for-board-for-approval",
+   "published": "2026-12-01",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 6,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Board and planning",
+   "score": 71,
+   "why": "A CFO's running order for the budget approval deck: the story first, a one-page plan in the board's language, the P&L by quarter, the metrics you agree to report, headcount by department and the long-term model last. It is short and template-driven, so the value is the sequence and the reasoning behind each slide. Caveat: it is written from the finance seat and says little about how to present a conditional or staged spend.",
+   "lookFor": [
+    "What is the one-sentence 'so what' of your plan, and would a board member repeat it after the meeting?",
+    "Which four or five metrics would you commit to report every quarter against this budget, and which would you rather not?",
+    "Where in your plan do costs land before the revenue they are meant to buy, and does the quarterly view make that visible?"
+   ],
+   "gist": "Gustafson argues that a budget for approval should open with the story behind the plan, with nothing saved for a closing summary, then give the board a one-page plan with SaaS and non-GAAP metrics. The P&L goes by quarter with an annual column, since annual numbers hide too much and monthly numbers promise too much for a company under 100 million in revenue. He adds a slide of the metrics you will report each quarter against plan, a quarterly headcount bridge by department because people drive most of the cost, and a closing view of how the year fits the long-term operating model."
+  },
+  {
+   "id": "1202-hierarchy",
+   "title": "Hierarchies Aren’t Bad. Most Just Need Fixing.",
+   "source": "HBR IdeaCast",
+   "author": "Alison Beard and Adi Ignatius with Nir Halevy",
+   "url": "https://hbr.org/podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing",
+   "spotifyUrl": "https://open.spotify.com/episode/5AeYQNR8b6MBKGxNZouKCj",
+   "published": "2026-12-01",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 28,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Org design",
+   "score": 68,
+   "why": "When you add a layer of team leads, what matters is how the new hierarchy behaves. A Stanford organisational behaviour professor gives a diagnostic (how competitive, unjust and unstable is it) and a repair kit: reward behaviour that lifts others, create more than one path to lead, and watch for the information you stop receiving as you move up. Caveat: much of the evidence is correlational and drawn from sports teams and expeditions, so treat it as a lens for design choices.",
+   "lookFor": [
+    "Which signals of a broken hierarchy (hoarded information, public criticism, quiet withholding of help) would you not see from where you sit?",
+    "What would it take to reward a team lead for making peers better, and where would that show up in a review?",
+    "Is your next promotion step a ladder where one person's rise blocks another's, or does it leave room for several ways to lead?"
+   ],
+   "gist": "Nir Halevy argues that hierarchies meet real needs for predictability and coordination and can raise performance, but that many are broken: ultra-competitive, unjust or unstable, with costs like turnover and information hoarding that leaders at the top often blame on other causes because they get less honest feedback. His CPR framework asks for common value (rewarding behaviour that helps others alongside results), pluralism (several paths to contribute and lead) and relatedness (structures that bring people closer and reduce harmful comparison). Practical moves include recognising help in public, keeping competition on the task, granting autonomy and preferring transparency to secrecy."
+  }
+ ],
+ "practice": {
+  "id": "1202-p",
+  "type": "First principles",
+  "horizon": "now",
+  "minutes": 12,
+  "title": "Design the one page for a staged budget",
+  "prompt": "Pen and paper, 12 minutes. You are asking a board to approve a growth budget in which part of the marketing spend is a reserve, released quarter by quarter only if leading signals hold. A board member will read one page and nothing else. Step 1 (3 min): write down what the board must be able to decide from that page, in one sentence. Step 2 (6 min): from that sentence alone, derive the five numbers or lines the page must show; for each, say which decision it serves. Strike anything that serves none. Step 3 (3 min): write the release rule for the reserve in a form that someone else could check each quarter without asking you.",
+  "reveal": "One way: the decision is 'approve the base plan and the conditions under which more money goes in'. That gives five lines: the base budget with its expected outcome, the reserve and the extra outcome it is meant to buy, the two or three leading signals that trigger a release with their thresholds, the downside case if signals fail and the reserve stays shut, and the quarter in which costs land against the revenue they buy. A checkable release rule names the signal, its source, the threshold and the date it is read, for example 'released if the measured cost per new customer stays under X and capacity covers the volume, read at quarter end from the agreed report'. If a line serves no decision, it belongs in the appendix."
+ },
+ "cuts": [
+  {
+   "title": "How AI Is Changing the P&L: Budgeting Lessons from Figma, Confluent and a16z",
+   "source": "Run the Numbers",
+   "reason": "On topic for budgeting, but built on claims about current AI costs that will date fast, and today's desk slot already covers the budget deck."
+  },
+  {
+   "title": "Be brief. Be brilliant. Be gone.",
+   "source": "Lenny's Newsletter",
+   "reason": "Judged by subject and snippet only: communicating to executives is a career theme, and career picks are above their share this week."
+  },
+  {
+   "title": "How to Persuade Like David Ogilvy",
+   "source": "The Knowledge Project",
+   "reason": "37 minutes of persuasion history on the career horizon, held for the same reason."
+  },
+  {
+   "title": "What happens after the acquisition? Lessons from 180+ companies at Visma",
+   "source": "SaaSiest",
+   "reason": "Queued: still a strong career piece, held while career picks are over quota."
+  },
+  {
+   "title": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
+   "source": "Sean Carroll's Mindscape",
+   "reason": "A 75-minute brain science listen; weekday editions stay professional and brain topics are rationed."
+  }
+ ]
+}

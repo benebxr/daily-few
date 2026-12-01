@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30",
- "window": "cumulative since 16.09.2026; last sweep 30.11.2026",
+ "updated": "2026-12-01",
+ "window": "cumulative since 16.09.2026; last sweep 01.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 679,
+   "scanned": 683,
    "picked": 21
   },
   {
@@ -24,32 +24,32 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 111,
-   "picked": 0
-  },
-  {
-   "name": "The Neuron",
    "scanned": 113,
    "picked": 0
   },
   {
+   "name": "The Neuron",
+   "scanned": 115,
+   "picked": 0
+  },
+  {
    "name": "Doomberg",
-   "scanned": 15,
+   "scanned": 16,
    "picked": 0
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 99,
+   "scanned": 102,
    "picked": 4
   },
   {
    "name": "Big Think",
-   "scanned": 32,
+   "scanned": 33,
    "picked": 0
   },
   {
    "name": "The Diff",
-   "scanned": 23,
+   "scanned": 24,
    "picked": 0
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "name": "Lenny's Newsletter",
-   "scanned": 38,
+   "scanned": 40,
    "picked": 0
   },
   {
@@ -79,7 +79,7 @@
   },
   {
    "name": "The Anthropic Stack",
-   "scanned": 23,
+   "scanned": 24,
    "picked": 0
   },
   {
@@ -124,22 +124,22 @@
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 59,
+   "scanned": 60,
    "picked": 2
   },
   {
    "name": "EconTalk",
-   "scanned": 70,
+   "scanned": 72,
    "picked": 2
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 54,
+   "scanned": 56,
    "picked": 1
   },
   {
    "name": "Masters of Scale",
-   "scanned": 159,
+   "scanned": 163,
    "picked": 0
   },
   {
@@ -149,8 +149,8 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 54,
-   "picked": 15
+   "scanned": 55,
+   "picked": 16
   },
   {
    "name": "GTM Engineer Pulse",
@@ -164,7 +164,7 @@
   },
   {
    "name": "Sifted",
-   "scanned": 33,
+   "scanned": 35,
    "picked": 0
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 185,
+   "scanned": 189,
    "picked": 15
   },
   {
@@ -204,7 +204,7 @@
   },
   {
    "name": "Worklife with Molly Graham",
-   "scanned": 55,
+   "scanned": 57,
    "picked": 3
   },
   {
@@ -239,13 +239,13 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 190,
+   "scanned": 195,
    "picked": 7
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 66,
-   "picked": 5
+   "scanned": 69,
+   "picked": 6
   },
   {
    "name": "SaaStr blog",
@@ -259,17 +259,17 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 100,
+   "scanned": 102,
    "picked": 0
   },
   {
    "name": "Sean Carroll's Mindscape",
-   "scanned": 40,
+   "scanned": 42,
    "picked": 0
   },
   {
    "name": "Prof G Markets",
-   "scanned": 263,
+   "scanned": 270,
    "picked": 1
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 54,
+   "scanned": 56,
    "picked": 0
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 272,
+   "scanned": 281,
    "picked": 0
   },
   {
@@ -364,7 +364,7 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 69,
+   "scanned": 72,
    "picked": 0
   },
   {
@@ -409,7 +409,7 @@
   },
   {
    "name": "Kassenzone CEO Interviews",
-   "scanned": 22,
+   "scanned": 24,
    "picked": 0
   },
   {
@@ -454,7 +454,7 @@
   },
   {
    "name": "In Our Time (BBC Radio 4)",
-   "scanned": 7,
+   "scanned": 10,
    "picked": 0
   },
   {
@@ -534,7 +534,7 @@
   },
   {
    "name": "The Polymath Investor",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
