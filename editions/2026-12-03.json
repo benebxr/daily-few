@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-03",
+ "thesis": "Know where growth stalls, and give every decision one real owner.",
+ "scanned": 108,
+ "sourcesScanned": 44,
+ "picks": [
+  {
+   "id": "1203-saas",
+   "title": "SaaS Growth Benchmarks 2026: The SaaSpocalypse by the Numbers",
+   "source": "Growth Unhinged",
+   "author": "Kyle Poyar",
+   "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026",
+   "published": "2026-12-02",
+   "shelf": "fast",
+   "mode": "read",
+   "minutes": 9,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Growth and retention",
+   "score": 68,
+   "why": "Billing data from 661 B2B software companies says this year's slowdown is an acquisition problem: retention barely moved while new customer additions fell. That is the frame an investor will bring to any plan whose growth rests on existing customers. Caveat: the data comes from one metrics vendor's customer base, skews to smaller companies, and the scaleup bucket has only 38 companies.",
+   "lookFor": [
+    "How much of your growth this year came from new customers, and how much from existing ones paying more?",
+    "If new customer additions fell by a fifth next year, which retention lever would close the gap fastest?",
+    "Which of the four paths at the end is your plan implicitly on, and does your board know that?"
+   ],
+   "gist": "Poyar reads aggregated ChartMogul data: median ARR growth sits at 10 to 18 percent depending on size, and companies under 5 million ARR lost the most growth year on year while larger ones held steady. Gross and net retention are almost unchanged, so the drop comes from new customer additions, which are down 15 to 25 percent for companies between 1 and 20 million ARR. Products with small deal sizes lose about a quarter of revenue a year and depend on new logos, while those above 300 dollars a month keep 80 percent or more. He closes with four paths: stay the course, get very profitable, go on the AI offensive or pivot."
+  },
+  {
+   "id": "1203-raci",
+   "title": "10. RACI is The Wrong Answer To The Right Question",
+   "source": "At Work with The Ready",
+   "author": "Rodney Evans and Sam Spurlin",
+   "url": "https://www.theready.com/podcast/episodes/awwtr10-why-raci-doesnt-fix-decision-making-and-what-does",
+   "spotifyUrl": "https://open.spotify.com/episode/02wdSObsUfDTeuxkbjEZhP",
+   "published": "2024-05-13",
+   "shelf": "slow",
+   "holds": "The argument is about how authority, resources and information line up with a name on a chart, which has not changed; the show rebroadcast it in October 2026. What has aged is little, though newer treatments such as HBR's 2026 article on decision rights add research the hosts do not cite.",
+   "mode": "listen",
+   "minutes": 50,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Org design",
+   "score": 66,
+   "why": "As you build a layer of leaders who decide without you, a responsibility matrix is the tool most teams reach for. Two organisation-design consultants explain why it often names an owner who lacks the authority, money or information to act, and what to use instead: one accountable owner with real support, an advice process and a regular forum where decisions get revisited. Caveat: it is a two-host conversation without data, and it runs long in places.",
+   "lookFor": [
+    "Which of your current owners carries the blame for an outcome without control over the budget or people it needs?",
+    "Which decisions on your list do not need deciding now, and which really have a long lead time?",
+    "Where would an advice process, where the owner must ask but need not follow, beat a consensus meeting in your team?"
+   ],
+   "gist": "The hosts argue that RACI-style matrices try to fix roles for every future decision, are filled in once and then shelved or followed after reality has changed, and split responsibility from accountability so the named person absorbs blame for a system that never equipped them. Gaps in accountability usually come from unclear authority, resources or information. They suggest one accountable owner who gets real support, an advice process instead of compromise, a standing forum to adjust roles, breaking big decisions into smaller time-bound steps, and matching the decision method to the decision."
+  }
+ ],
+ "practice": {
+  "id": "1203-p",
+  "type": "Mental math",
+  "horizon": "now",
+  "minutes": 10,
+  "title": "Where next year's growth has to come from",
+  "prompt": "Pen and paper, 10 minutes, no calculator. A software company starts the year at 10.0 million in recurring revenue. Gross retention is 85 percent and expansion from existing customers adds 8 points. Step 1: what is net retention, and how much revenue do existing customers carry into year end? Step 2: the plan says 15 percent growth. How much new-customer revenue does that require? Step 3: new customer additions come in 20 percent below that. What growth do you report? Step 4: with no more new business, by how many points would net retention have to rise to still hit 15 percent? Step 5: a product with 74 percent net retention needs what share of its starting revenue in new business just to stay flat?",
+  "reveal": "Step 1: net retention 85 + 8 = 93 percent, so existing customers carry 9.3 million. Step 2: the target is 11.5 million, so new business must bring 11.5 - 9.3 = 2.2 million. Step 3: 2.2 x 0.8 = 1.76 million, so 9.3 + 1.76 = 11.06 million, or 10.6 percent growth. Step 4: existing customers must carry 11.5 - 1.76 = 9.74 million, so net retention of 97.4 percent, 4.4 points higher. Step 5: 100 - 74 = 26 percent of starting revenue before any growth at all. The lesson: a 20 percent shortfall in new business costs about 4.4 points of growth here, and closing it from retention takes a 4.4-point lift in net retention, which is easier to argue on a base that already retains well."
+ },
+ "cuts": [
+  {
+   "title": "Be brief. Be brilliant. Be gone.",
+   "source": "Lenny's Newsletter",
+   "reason": "A clear frame for asking executives for decisions, but career horizon, which is at its share this week, and yesterday's budget piece covered the same opening-with-the-ask lesson."
+  },
+  {
+   "title": "Is Your Forecast Just a Target in Disguise? | Alejandro Hellmund",
+   "source": "FP&A Today",
+   "reason": "On point for testing a top-down target against operating assumptions, but 54 minutes from a project-finance seat, further from a software revenue plan, and over a short edition."
+  },
+  {
+   "title": "AUA: How Do Leaders Stop Being The Decision Bottleneck?",
+   "source": "At Work with The Ready",
+   "reason": "Queued: an 8-minute episode with a useful one-week decision log, held because today's longer episode from the same hosts covers the ground in more depth."
+  },
+  {
+   "title": "SaaStr 888: The Agents Are Routing Around You. Here's What They Actually Pick.",
+   "source": "The Official SaaStr Podcast",
+   "reason": "Claims about what current AI agents choose, likely to date within weeks."
+  },
+  {
+   "title": "Inside Ramp's AI Transformation",
+   "source": "The Pragmatic Engineer",
+   "reason": "Judged by subject only: one company's AI rollout, engineering-led and likely to date fast."
+  },
+  {
+   "title": "The “best practices” corrupting business, with Eric Ries and Krista Tippett",
+   "source": "Masters of Scale",
+   "reason": "Queued: a career piece on governance and scale, held while career picks sit at their share."
+  }
+ ]
+}
