@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02",
- "window": "cumulative since 16.09.2026; last sweep 02.12.2026",
+ "updated": "2026-12-03",
+ "window": "cumulative since 16.09.2026; last sweep 03.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 695,
+   "scanned": 699,
    "picked": 21
   },
   {
@@ -14,7 +14,7 @@
   },
   {
    "name": "The Signal",
-   "scanned": 25,
+   "scanned": 26,
    "picked": 5
   },
   {
@@ -24,12 +24,12 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 115,
+   "scanned": 116,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 117,
+   "scanned": 118,
    "picked": 0
   },
   {
@@ -39,12 +39,12 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 104,
-   "picked": 4
+   "scanned": 108,
+   "picked": 5
   },
   {
    "name": "Big Think",
-   "scanned": 34,
+   "scanned": 36,
    "picked": 0
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "name": "SaaSiest",
-   "scanned": 13,
+   "scanned": 17,
    "picked": 0
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "name": "The Pragmatic Engineer",
-   "scanned": 22,
+   "scanned": 24,
    "picked": 0
   },
   {
@@ -114,32 +114,32 @@
   },
   {
    "name": "Growth Unhinged",
-   "scanned": 26,
+   "scanned": 27,
    "picked": 5
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 63,
+   "scanned": 64,
    "picked": 4
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 61,
+   "scanned": 62,
    "picked": 2
   },
   {
    "name": "EconTalk",
-   "scanned": 73,
+   "scanned": 74,
    "picked": 2
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 57,
+   "scanned": 58,
    "picked": 1
   },
   {
    "name": "Masters of Scale",
-   "scanned": 171,
+   "scanned": 175,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 56,
+   "scanned": 57,
    "picked": 16
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 191,
+   "scanned": 194,
    "picked": 15
   },
   {
@@ -204,7 +204,7 @@
   },
   {
    "name": "Worklife with Molly Graham",
-   "scanned": 60,
+   "scanned": 62,
    "picked": 3
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 198,
+   "scanned": 202,
    "picked": 7
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 71,
+   "scanned": 73,
    "picked": 6
   },
   {
@@ -259,17 +259,17 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 103,
+   "scanned": 104,
    "picked": 0
   },
   {
    "name": "Sean Carroll's Mindscape",
-   "scanned": 43,
+   "scanned": 44,
    "picked": 0
   },
   {
    "name": "Prof G Markets",
-   "scanned": 276,
+   "scanned": 282,
    "picked": 1
   },
   {
@@ -279,7 +279,7 @@
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 45,
+   "scanned": 46,
    "picked": 0
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 57,
+   "scanned": 58,
    "picked": 0
   },
   {
@@ -329,7 +329,7 @@
   },
   {
    "name": "LinkedIn newsletters",
-   "scanned": 9,
+   "scanned": 10,
    "picked": 0
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 295,
+   "scanned": 303,
    "picked": 0
   },
   {
@@ -364,12 +364,12 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 74,
+   "scanned": 76,
    "picked": 0
   },
   {
    "name": "SPEAK LIKE A CEO",
-   "scanned": 34,
+   "scanned": 35,
    "picked": 2
   },
   {
@@ -409,7 +409,7 @@
   },
   {
    "name": "Kassenzone CEO Interviews",
-   "scanned": 26,
+   "scanned": 29,
    "picked": 0
   },
   {
@@ -454,7 +454,7 @@
   },
   {
    "name": "In Our Time (BBC Radio 4)",
-   "scanned": 12,
+   "scanned": 15,
    "picked": 0
   },
   {
@@ -509,7 +509,7 @@
   },
   {
    "name": "Aakash Gupta",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
@@ -519,7 +519,7 @@
   },
   {
    "name": "Sam Harris",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
@@ -559,8 +559,8 @@
   },
   {
    "name": "At Work with The Ready",
-   "scanned": 14,
-   "picked": 1
+   "scanned": 16,
+   "picked": 2
   },
   {
    "name": "FP&A Today",

@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-04",
+ "thesis": "Make your numbers argue one point, and stop deciding for others.",
+ "scanned": 104,
+ "sourcesScanned": 63,
+ "picks": [
+  {
+   "id": "1204-data",
+   "title": "346. Rethinks: Use Data to Influence and Inspire",
+   "source": "Think Fast Talk Smart",
+   "author": "Matt Abrahams with Miro Kazakoff",
+   "url": "https://www.fastersmarter.io/346-rethinks-use-data-to-influence-and-inspire/",
+   "spotifyUrl": "https://open.spotify.com/episode/7svBLw7qD4lhVu5RrRwUGq",
+   "published": "2026-12-03",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 35,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Board communication",
+   "score": 70,
+   "why": "If you are about to send a board deck full of numbers, this is the most useful half hour you can spend on it: an MIT Sloan lecturer on managerial communication explains how to pick the data a decision-maker needs, how to orient a reader through a chart before stating the point, and how to write a headline the data actually supports. Caveat: it is a rebroadcast of an episode first aired in March 2025, and the advice is practitioner method without research cited.",
+   "lookFor": [
+    "Which of your slides would a reader explain differently from your headline if they saw the chart alone?",
+    "Where does your deck give context nobody has agreed on yet, far away from the number it is meant to explain?",
+    "Which number carries a claim that goes further than the data, and how would you state the uncertainty instead?"
+   ],
+   "gist": "Kazakoff argues that persuasion with data starts with the audience: ask what decisions they make and what would change them, instead of what they want to see. The curse of knowledge makes experts show too much, so test a slide on someone outside the work. Senior audiences get graphs over tables, a clear reference point for magnitude, and a walk through the axes and colours before the takeaway. Structure the logic first with a pyramid of main point and evidence, add stories afterwards, label uncertainty honestly and write headlines that state what the data shows and no more."
+  },
+  {
+   "id": "1204-bottleneck",
+   "title": "AUA: How Do Leaders Stop Being The Decision Bottleneck?",
+   "source": "At Work with The Ready",
+   "author": "Rodney Evans and Sam Spurlin",
+   "url": "https://www.theready.com/podcast/episodes/aua-how-leaders-stop-being-the-decision-bottleneck",
+   "spotifyUrl": "https://open.spotify.com/episode/5fSgSGiRGRQeiUyW5hKQSP",
+   "published": "2026-08-31",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 8,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Leadership leverage",
+   "score": 64,
+   "why": "A short follow-up to yesterday's episode on decision ownership, aimed at the leader instead of the chart: three tells that you have become the place where decisions wait, and a one-week decision log that turns that feeling into a list you can act on. It serves the move from deciding well yourself to building leaders who decide without you. Caveat: eight minutes of two hosts answering a listener question, so it gives a practice and a lens, not evidence.",
+   "lookFor": [
+    "When were you last surprised by a decision your team made without you?",
+    "Of the decisions people brought you this week, which stalled on missing information and which on missing skill?",
+    "Where do you soften the consequences of a report's call so much that they never learn from it?"
+   ],
+   "gist": "The hosts name three tells: you feel you are doing work a level or two below yours, you know so much tactical detail that you shape decisions without being asked, and nothing your team does surprises you anymore. They describe a philosophy of giving people as much freedom as possible and letting them live with the consequences, upside and downside. The practice: log every decision you are asked to make for one week, review the patterns with your team or a coach, decide which to keep, and diagnose whether each handed-back decision needs better information or more skill."
+  }
+ ],
+ "practice": {
+  "id": "1204-p",
+  "type": "Estimate",
+  "horizon": "career",
+  "minutes": 12,
+  "title": "Estimate what your decision queue costs",
+  "prompt": "Pen and paper, 12 minutes. Write down every decision people asked you to make in the last five working days. If your memory runs short, use these illustrative numbers: 30 decisions a week, each costing you 12 minutes on average including getting up to speed. Step 1: how many hours a week does that queue cost you? Step 2: sort the list into three groups: only you can decide, someone else could decide with better information, someone else could decide after building a skill. With the illustrative numbers use one third, one half and one sixth. How many decisions land in each group? Step 3: assume every decision that waits for you costs the asker one working day. How many person-days of waiting do the movable decisions create per week? Step 4: the information group falls into three recurring types, and fixing the information for one type costs you two hours once. After how many weeks has that paid back in your own time alone? Step 5: name the first decision type you would hand back and what the person needs: information or skill.",
+  "reveal": "Step 1: 30 x 12 = 360 minutes, so 6 hours a week. Step 2: 10 stay with you, 15 need better information, 5 need a skill. Step 3: 15 + 5 = 20 movable decisions, so 20 person-days of waiting per week, more than you lose yourself. Step 4: setup is 3 x 2 = 6 hours once; the 15 information decisions free 15 x 12 = 180 minutes, so 3 hours a week, and the fix pays back in 2 weeks. The lesson: the largest cost of a decision queue sits with the people waiting, and the information fixes are the cheap first move; the skill group needs coaching time, which is a separate and slower investment."
+ },
+ "cuts": [
+  {
+   "title": "What happens after the acquisition? Lessons from 180+ companies at Visma",
+   "source": "SaaSiest",
+   "reason": "Queued: still the strongest career piece on buy-and-build, held because its 49 minutes do not fit a shortened edition; a weekend slot suits it."
+  },
+  {
+   "title": "How AI Changes the P&L - Part 1 of 3",
+   "source": "Mostly Metrics",
+   "reason": "Judged by subject only: the first part of a series on current AI costs, likely to date fast and better judged once all three parts are out."
+  },
+  {
+   "title": "How Decagon's sales team actually uses AI",
+   "source": "The Signal",
+   "reason": "Judged by subject only: one company's current AI tooling in sales, likely to date within weeks."
+  },
+  {
+   "title": "Innovation Summit 2026: HCLTech's C Vijayakumar on Pivoting for the AI Era",
+   "source": "HBR IdeaCast",
+   "reason": "A conference talk on a services firm's AI pivot, further from a software revenue leader's job than today's picks."
+  },
+  {
+   "title": "Ezra Klein on Bottlenecks and the AI Boom",
+   "source": "Odd Lots",
+   "reason": "A 62-minute economics listen; weekday editions stay professional and this one is about this year's AI build-out, which moves fast."
+  }
+ ]
+}
