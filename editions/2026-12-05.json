@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-05",
+ "thesis": "Buy companies you can leave alone, and stop leaking paid-for leads.",
+ "scanned": 96,
+ "sourcesScanned": 49,
+ "picks": [
+  {
+   "id": "1205-visma",
+   "title": "218. Ari-Pekka Salovaara, Chief Growth Officer at Visma - What happens after the acquisition? Lessons from 180+ companies at Visma",
+   "source": "The SaaSiest Podcast",
+   "author": "Daniel Nackovski and Thomas Sjöberg with Ari-Pekka Salovaara",
+   "url": "https://saasnordic.podbean.com/e/what-happens-after-the-acquisition-lessons-from-180-companies-at-visma/",
+   "spotifyUrl": "https://open.spotify.com/episode/6EvV5RIiGIXptjVl52uv1X",
+   "published": "2026-11-23",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 49,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Buy-and-build and integration",
+   "score": 68,
+   "why": "Queued from earlier cuts and fitted to a weekend slot: the growth chief of a European software group with more than 180 acquired companies, who sold his own company into it and stayed 16 years, explains why the group keeps acquired businesses decentralised, what it looks for and rejects in a target, and why AI makes some low-friction SaaS businesses less attractive to buyers. It serves anyone who wants to run or integrate acquired software businesses later in a career. Caveat: judged from the show notes; it is one acquirer's model, and decentralisation suits a group of many small, independent products more than a single platform merger.",
+   "lookFor": [
+    "Which decisions does the group take away from an acquired company on day one, and which does it deliberately leave with the local CEO?",
+    "What makes a SaaS business easy to buy but hard to grow afterwards, and how would your own company score on that test?",
+    "Why would AI lower the value of a frictionless product to an acquirer, and what kind of moat survives that?"
+   ],
+   "gist": "Per the show notes, the conversation covers what separates acquisitions that accelerate growth from those that stall, how the group runs more than 180 companies while keeping them entrepreneurial and independent, the criteria and red flags it uses when buying, how founders can prepare so due diligence does not take six months, and why AI is making previously attractive, frictionless SaaS businesses less appealing to acquirers. The guest has seen M&A from both sides, as a seller and as a long-time executive inside the buyer."
+  },
+  {
+   "id": "1205-pipeline",
+   "title": "The Cheapest Pipeline Is the One You Already Paid For",
+   "source": "GTM Strategist",
+   "author": "Maja Voje with Andy Cabasso",
+   "url": "https://knowledge.gtmstrategist.com/p/clickup-pipeline-recovery-speed-to-lead",
+   "published": "2026-12-04",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 9,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Sales operations in a demand spike",
+   "score": 69,
+   "why": "When demand spikes, busy reps drop balls, and every unanswered positive reply is pipeline you already paid for. This case from a large product-led software company shows two cheap fixes: a daily recovery list of positive replies with no meeting booked and prospects gone quiet, and a daily speed-to-lead report that turns response time into a coaching conversation. Caveat: the 25 percent lift came from several changes together, and the piece sits inside a sponsored newsletter.",
+   "lookFor": [
+    "How many positive replies last month never turned into a booked meeting, and who would know?",
+    "Is your speed-to-lead rule stated in working minutes, and does anyone see a daily report on it?",
+    "Where are you paying an AI agent to apply fixed rules that a plain script would apply more reliably?"
+   ],
+   "gist": "The piece argues pipeline leaks because reps juggle too much, and that hyper-demand makes it worse. A daily workflow pulls open leads, checks who wrote last and flags positive replies without a meeting and follow-ups that went unanswered for four or five days. A daily report shows every inbound lead against a 30-working-minute call-back rule, excluding self-booked meetings, and slow reps sometimes turn out to be the ones with the fullest calendars, which points to rebalancing routing by capacity. The first agent version gave inconsistent output, so the team replaced it with a rules-based script and kept AI only for summarising."
+  }
+ ],
+ "practice": {
+  "id": "1205-p",
+  "type": "Teach-back",
+  "horizon": "now",
+  "minutes": 10,
+  "title": "Teach the leak audit to a sales lead",
+  "prompt": "Pen and paper, 10 minutes. Imagine a sales lead who believes the answer to a demand spike is more leads and more reps. In at most 150 words, explain to them why the cheapest pipeline is the one already in the CRM. Cover three things: the four ways pipeline leaks when calendars fill up, the two flags a daily recovery list should raise, and why a response-time report should drive routing as well as coaching. End with the one number you would ask them to bring to next week's pipeline meeting.",
+  "reveal": "A strong version names the leaks (forgotten follow-ups, admin that slips, no-shows nobody re-engages, bad contact data), the two flags (positive reply with no meeting booked; rep followed up and the prospect went quiet for four or five days) and the routing point: if the slowest responders are the ones with the most meetings, the fix is to send new leads to emptier calendars and leave the busy reps to their meetings. The number to ask for: positive replies in the last 30 days without a booked meeting. If it does not exist yet, building that query is the first task."
+ },
+ "cuts": [
+  {
+   "title": "How A.I. Is Transforming Mathematics",
+   "source": "Hard Fork",
+   "reason": "A strong science conversation with Terence Tao, dropped because its episode page could not be verified in this run."
+  },
+  {
+   "title": "217. Nils Vold, Partner, Verdane - The next SaaS crisis isn't the agents, it's pricing pressure",
+   "source": "The SaaSiest Podcast",
+   "reason": "Queued: an investor's view on pricing pressure in software, a candidate for a later year-horizon slot on pricing."
+  },
+  {
+   "title": "Nvidia's Board Failed - Here's What Good Boards Actually Do",
+   "source": "Prof G Markets",
+   "reason": "Useful board lessons wrapped in an hour of commentary on one news story; too much news for the minutes."
+  },
+  {
+   "title": "SaaStr 888: The Agents Are Routing Around You",
+   "source": "The Official SaaStr Podcast",
+   "reason": "One company's current agent stack in outbound, likely to date within weeks."
+  },
+  {
+   "title": "Coding is solved - now what do we do?",
+   "source": "Lenny's Podcast",
+   "reason": "A 74-minute conversation about software engineering, further from a revenue leader's job."
+  }
+ ]
+}

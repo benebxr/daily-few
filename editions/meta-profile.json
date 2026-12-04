@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -16,6 +16,7 @@
   "Correcting your own number in front of the CEO, reading calendar ratios against cohort conversion during a demand spike, and reading a promotion week without mistaking pulled-forward demand for better conversion",
   "Structuring churn by customer-lifecycle moment, setting individual retention targets on controllable impact measured against control groups, separating involuntary churn from the target, and presenting a retention story to a board without overclaiming",
   "Board chapters that separate market demand from the effect of management's own measures, with early results shown as ranges with named assumptions",
+  "Checking every board claim against the evidence before the deck goes out: like-for-like calendar windows for promotion weeks and dropping claims the data does not carry",
   "Fixing billing friction that drives churn without giving away revenue",
   "Steering a team by shipped actions with one place where progress counts, meeting cadences that produce decisions and follow-through that runs without the leader, and holding senior direct reports accountable without taking the work over",
   "Working with a new product leader: one intake between product and go-to-market, a shared ICP, a joint activation definition and one cohort conversion metric, and packaging experiments that limit a free plan; onboarding a new growth and AI lead with a few bounded, measurable projects, narrowing a fast report to three results a week and getting existing owners to adopt the new pace",
@@ -24,6 +25,7 @@
   "Turning aggregated product data into a press story around a regulatory deadline",
   "Pipeline hygiene and forecast commits in a demo-led B2B sale",
   "Technology partnerships with ERP vendors: from a listing to referrals and co-selling",
+  "Scoping the first version of a partner portal by its effect on new customers rather than by process steps, with partner tiers fitted to the real distribution",
   "Channel portfolio: measurable partner channels, referral and AI search after their tests",
   "Growing a personal multi-agent system into a strategic partner for a commercial team: least-privilege tool access, approval per task or by checklist, and quality-gated rollout",
   "A commercial organisation that runs without its leader",

@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-07",
+ "thesis": "Know what EBITDA hides, and build only what customers need.",
+ "scanned": 96,
+ "sourcesScanned": 49,
+ "picks": [
+  {
+   "id": "1207-ebitda",
+   "title": "Mostly Classics | A History of EBITDA",
+   "source": "Run the Numbers",
+   "author": "CJ Gustafson",
+   "url": "https://creators.spotify.com/pod/profile/cjgustafson222/episodes/Mostly-Classics--A-History-of-EBITDA-e3sv616",
+   "spotifyUrl": "https://open.spotify.com/episode/4whus4812Uu8AjT8fcuMY2",
+   "published": "2026-11-26",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 29,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Finance fluency",
+   "score": 70,
+   "why": "If you have to show a board profit before and after a growth investment, you should know where the number came from and how it gets stretched. A CFO traces EBITDA from cable-TV financing through private equity to SaaS, and shows how adjusted EBITDA can clarify a business or flatter it. Caveat: a rebroadcast of an episode first released in February 2026; lenders have tightened caps on add-backs since then, so check current practice before quoting any rule of thumb.",
+   "lookFor": [
+    "Why was EBITDA invented, and which kind of business does it describe well and which badly?",
+    "Which adjustments in your own reporting would a sceptical investor strike out first?",
+    "How would you show an investment that depresses EBITDA this year without it reading as an add-back?"
+   ],
+   "gist": "CJ Gustafson tells the history of EBITDA from John Malone and the cable industry, where a metric was needed to justify debt against businesses with large depreciation and little reported profit, to its spread through private equity, SaaS and the AI boom. He explains how it became the default language of valuation, and how adjusted EBITDA can both clarify and distort the truth about a business."
+  },
+  {
+   "id": "1207-build",
+   "title": "219. Shannon Vettes, CEO, Usersnap - How to avoid building AI products that nobody needs",
+   "source": "The SaaSiest Podcast",
+   "author": "Daniel Nackovski and Thomas Sjöberg with Shannon Vettes",
+   "url": "https://saasnordic.podbean.com/e/219-shannon-vettes-ceo-usersnap-how-to-avoid-building-ai-products-that-nobody-needs/",
+   "spotifyUrl": "https://open.spotify.com/episode/08IALf9bLjBaeIW6bcnwQl",
+   "published": "2026-12-03",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 42,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Steering product investment",
+   "score": 62,
+   "why": "Any general-manager role means owning product investment trade-offs, and AI makes building cheap enough that saying no gets harder. A CEO who also runs product for a company inside a software group talks about what not to build, how she reorganised her product team, the hidden cost of rebuilding existing SaaS in-house, and why distribution and adoption matter more as building gets easier. Caveat: judged from the show notes; her positioning framework could not be found in print, so take it as one operator's opinion.",
+   "lookFor": [
+    "Which item on your product roadmap would you cut if building it cost nothing and only adoption counted?",
+    "Where is your company rebuilding something it could buy, and what is the full cost of owning it?",
+    "Which decisions does she keep with human judgment, and would you draw the line in the same place?"
+   ],
+   "gist": "Per the show notes, the conversation covers four quadrants for positioning AI products and where SaaS companies should aim, how to prioritise what to build and what to leave out, how AI changes the size, composition and structure of a product team, where AI should take over and where human judgment stays essential, the hidden costs and risks of building your own AI-powered solutions, and three dos and don'ts for product leaders. The episode argues that distribution, product marketing and adoption grow in importance as software becomes easier to build."
+  }
+ ],
+ "practice": {
+  "id": "1207-p",
+  "type": "First principles",
+  "horizon": "career",
+  "minutes": 12,
+  "title": "Rebuild EBITDA from what a lender would accept",
+  "prompt": "Pen and paper, 12 minutes. Take an illustrative software company: revenue 50, cost of revenue 12, sales and marketing 20, R&D 10, G&A 6, depreciation and amortisation 3, interest 2, tax 1. Management also proposes four adjustments: a one-off restructuring cost of 1.5, stock-based compensation of 2, a launch campaign of 2.5 described as non-recurring, and projected savings of 1 from a hiring freeze that starts next quarter. Step 1: compute net income and EBITDA from the numbers. Step 2: compute management's adjusted EBITDA. Step 3: for each adjustment, decide from first principles whether a sceptical lender would accept it, and why. Step 4: state the adjusted EBITDA you would defend and the margin it implies.",
+  "reveal": "Step 1: operating costs 12 + 20 + 10 + 6 = 48, so EBITDA is 50 - 48 = 2. Net income = 2 - 3 - 2 - 1 = -4. Step 2: adjusted EBITDA = 2 + 1.5 + 2 + 2.5 + 1 = 9, a margin of 18 percent against 4 percent unadjusted. Step 3: the one-off restructuring is the most defensible if it really does not recur. Stock-based compensation is a real cost of paying people and many investors add it back reluctantly. A launch campaign is ordinary marketing; calling it non-recurring is the classic stretch. Projected savings have not happened yet, so a careful lender caps or refuses them. Step 4: accepting only the restructuring gives 3.5, a 7 percent margin; adding stock-based compensation gives 5.5, 11 percent. The lesson: the gap between 4 and 18 percent is made of judgment calls, so show growth investment as its own visible line rather than burying it in adjustments."
+ },
+ "cuts": [
+  {
+   "title": "How AI Is Changing the P&L: Budgeting Lessons from Figma, Confluent and a16z",
+   "source": "Run the Numbers",
+   "reason": "Part one of a series on current AI costs; better judged once the series is complete."
+  },
+  {
+   "title": "GaapSavvy's Founder on Anthropic's S-1 and the Token Economy",
+   "source": "Run the Numbers",
+   "reason": "Revenue recognition for usage and token pricing, further from a subscription business and tied to one filing."
+  },
+  {
+   "title": "AI is changing the way consumers shop. Are CMOs ready?",
+   "source": "The McKinsey Podcast",
+   "reason": "Consumer-marketing research framed for large B2C brands."
+  },
+  {
+   "title": "Ezra Klein on Bottlenecks and the AI Boom",
+   "source": "Odd Lots",
+   "reason": "A year-in-review economics listen on the AI build-out, which moves fast; weekday editions stay professional."
+  },
+  {
+   "title": "How to Control the Conversation & Get What You Want",
+   "source": "SPEAK LIKE A CEO",
+   "reason": "A nine-minute framework at beginner level."
+  }
+ ]
+}

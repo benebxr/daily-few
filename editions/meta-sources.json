@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03",
- "window": "cumulative since 16.09.2026; last sweep 03.12.2026",
+ "updated": "2026-12-04",
+ "window": "cumulative since 16.09.2026; last sweep 04.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 699,
+   "scanned": 711,
    "picked": 21
   },
   {
@@ -24,12 +24,12 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 116,
+   "scanned": 117,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 118,
+   "scanned": 120,
    "picked": 0
   },
   {
@@ -54,8 +54,8 @@
   },
   {
    "name": "GTM Strategist",
-   "scanned": 17,
-   "picked": 2
+   "scanned": 18,
+   "picked": 3
   },
   {
    "name": "Lenny's Newsletter",
@@ -119,12 +119,12 @@
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 64,
+   "scanned": 65,
    "picked": 4
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 62,
+   "scanned": 63,
    "picked": 2
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 58,
+   "scanned": 59,
    "picked": 1
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 57,
+   "scanned": 58,
    "picked": 16
   },
   {
@@ -189,8 +189,8 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 194,
-   "picked": 15
+   "scanned": 197,
+   "picked": 16
   },
   {
    "name": "BenAI",
@@ -199,8 +199,8 @@
   },
   {
    "name": "In Our Time",
-   "scanned": 103,
-   "picked": 6
+   "scanned": 106,
+   "picked": 7
   },
   {
    "name": "Worklife with Molly Graham",
@@ -239,7 +239,7 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 202,
+   "scanned": 207,
    "picked": 7
   },
   {
@@ -259,17 +259,17 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 104,
+   "scanned": 105,
    "picked": 0
   },
   {
    "name": "Sean Carroll's Mindscape",
-   "scanned": 44,
+   "scanned": 45,
    "picked": 0
   },
   {
    "name": "Prof G Markets",
-   "scanned": 282,
+   "scanned": 289,
    "picked": 1
   },
   {
@@ -279,7 +279,7 @@
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 46,
+   "scanned": 47,
    "picked": 0
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 58,
+   "scanned": 60,
    "picked": 0
   },
   {
@@ -369,7 +369,7 @@
   },
   {
    "name": "SPEAK LIKE A CEO",
-   "scanned": 35,
+   "scanned": 36,
    "picked": 2
   },
   {
@@ -559,13 +559,18 @@
   },
   {
    "name": "At Work with The Ready",
-   "scanned": 16,
-   "picked": 2
+   "scanned": 18,
+   "picked": 3
   },
   {
    "name": "FP&A Today",
    "scanned": 1,
    "picked": 0
+  },
+  {
+   "name": "The SaaSiest Podcast",
+   "scanned": 3,
+   "picked": 2
   }
  ]
 }

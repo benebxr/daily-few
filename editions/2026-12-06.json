@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-06",
+ "thesis": "Treat strategy as what you run now, and see how cells got complex.",
+ "scanned": 96,
+ "sourcesScanned": 49,
+ "picks": [
+  {
+   "id": "1206-strategy",
+   "title": "56. Your Strategy is a Work of Fiction",
+   "source": "At Work with The Ready",
+   "author": "Rodney Evans and Sam Rothkopf",
+   "url": "https://www.theready.com/podcast/episodes/awwtr56-your-strategy-is-a-work-of-fiction",
+   "spotifyUrl": "https://open.spotify.com/episode/4DBAjXOIbt3CFOrZtGJwXN",
+   "published": "2026-09-07",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 55,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Strategy and operating rhythm",
+   "score": 67,
+   "why": "Planning season ends with a deck; this episode is about what happens next. It defines strategy as what you are executing now, splits it by altitude (a 12 to 18 month intent at the top, six-month outcomes with explicit trade-offs for the executive team, sprints below) and describes four meetings that keep it alive: a quarterly look back, a prioritisation session, a separate resource allocation session and a standing decision forum. It replaces the same show's 2024 episode on strategy decks, which was rebroadcast this week. Caveat: consultants' practice, no evidence cited.",
+   "lookFor": [
+    "Which of next year's goals would your team fail to find themselves in if they read the plan cold?",
+    "When did your organisation last deprioritise something explicitly, in a meeting built for that purpose?",
+    "Which trade-offs (this even over that) do your six-month outcomes state, and which are left implicit?"
+   ],
+   "gist": "The hosts argue that strategy should read as non-fiction people can see themselves in, and that changing it is a sign of good leadership. It needs to be legible, to have explicit recalibration mechanisms and to be treated as an experiment. The top sets one time-bound essential intent for 12 to 18 months, the executive team sets six-month outcomes with even-over statements, and teams below work in projects and sprints. Four meetings keep it alive: a quarterly retrospective with external scanning, a roughly 90-minute prioritisation meeting that decides what to stop, a separate resource allocation meeting, and a decision forum where written proposals get consent. They expect the rhythm to feel like overhead for about six months before it pays off."
+  },
+  {
+   "id": "1206-cell",
+   "title": "Archive: The Cell",
+   "source": "In Our Time (BBC Radio 4)",
+   "author": "Melvyn Bragg with Steve Jones, Nick Lane and Cathie Martin",
+   "url": "https://www.bbc.co.uk/programmes/p0pkv1j3",
+   "spotifyUrl": "https://open.spotify.com/episode/7qQY3K6jE5FHNBO39KhvUH",
+   "published": "2012-09-13",
+   "shelf": "evergreen",
+   "holds": "The core story holds: cells first appeared around three and a half billion years ago, and complex cells arose once, with mitochondria descended from engulfed bacteria. What has aged is the host side: since 2015 Asgard archaea have been found and are now widely treated as the closest known relatives of complex cells, which sharpens the picture this 2012 discussion could only sketch.",
+   "mode": "listen",
+   "minutes": 44,
+   "track": "personal",
+   "domain": "Science and how things work",
+   "score": 64,
+   "why": "A Sunday listen on the most basic unit of life, from its first observation in 1665 to the jump from bacteria-like cells to the specialised cells of a human body. Nick Lane, one of the three guests, is known for the argument that energy from mitochondria is what made complex life possible. Reissued as an archive episode this week; the 2012 recording predates the Asgard archaea findings, noted under holds.",
+   "lookFor": [
+    "Why did life stay single-celled for so long before complex cells appeared?",
+    "What did the merger with the ancestor of mitochondria make possible that a bigger bacterium could not do alone?",
+    "Which open question about the first cell did the guests disagree on?"
+   ],
+   "gist": "Melvyn Bragg and three biologists discuss the origins and structure of the cell, first observed by Robert Hooke in 1665. The first life on Earth is thought to have been single-celled and bacteria-like, appearing about three and a half billion years ago, and later gave rise to complex and multicellular organisms. The programme asks how the first cell appeared and how that prototype evolved into the specialised cells of the human body, of which there are up to a hundred trillion."
+  }
+ ],
+ "practice": {
+  "id": "1206-p",
+  "type": "Argument",
+  "horizon": "year",
+  "minutes": 12,
+  "title": "Argue for a quarterly reset of next year's plan",
+  "prompt": "Pen and paper, 12 minutes. Your company has just approved next year's plan. A finance partner argues that once a plan is approved, it should be held fixed for the year so that performance can be judged against it. Write the strongest case for their view in three sentences. Then write the strongest case for a quarterly retrospective plus a separate prioritisation meeting that may stop or reallocate work, in three sentences. Finally write one rule that keeps the benefits of both: what may change each quarter, what may not, and who decides.",
+  "reveal": "Their case: a fixed plan makes accountability readable, stops goal-posts moving after bad news and protects budgets from the loudest voice. The case for the reset: markets and evidence move within a year, so a fixed plan rewards executing against stale assumptions, and stopping work is the only way to free capacity for what is now working. A rule that holds both: the annual targets and the total budget stay fixed and are reported against all year; the allocation of money and people between initiatives may change each quarter, on written evidence, decided in a named forum and recorded with the reason, so that every change is visible and nobody can rewrite the original target."
+ },
+ "cuts": [
+  {
+   "title": "Your Powerpoint Deck is Not a Strategy [Rebroadcast]",
+   "source": "At Work with The Ready",
+   "reason": "Replaced by the same show's newer and more concrete treatment of strategy rhythm."
+  },
+  {
+   "title": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
+   "source": "Sean Carroll's Mindscape",
+   "reason": "A 75-minute brain-science conversation; too long for a shortened edition and the brain-science slot is used sparingly."
+  },
+  {
+   "title": "Bing Gordon on the Gamification of Everything",
+   "source": "Odd Lots",
+   "reason": "An entertaining career story with less on how things work than today's science pick."
+  },
+  {
+   "title": "CalPERS $250 Billion Private Equity Turnaround - Anton Orlich (EP.530)",
+   "source": "Capital Allocators",
+   "reason": "Seen from the investor's side of private equity, 69 minutes, further from an operator's questions."
+  },
+  {
+   "title": "How to Persuade Like David Ogilvy",
+   "source": "The Knowledge Project",
+   "reason": "Solid copywriting lessons that overlap with recent picks on making a clear point to an audience."
+  }
+ ]
+}
