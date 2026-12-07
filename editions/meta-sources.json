@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04",
- "window": "cumulative since 16.09.2026; last sweep 04.12.2026",
+ "updated": "2026-12-07",
+ "window": "cumulative since 16.09.2026; last sweep 07.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 711,
+   "scanned": 751,
    "picked": 21
   },
   {
@@ -24,12 +24,12 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 117,
+   "scanned": 120,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 120,
+   "scanned": 122,
    "picked": 0
   },
   {
@@ -39,12 +39,12 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 108,
+   "scanned": 110,
    "picked": 5
   },
   {
    "name": "Big Think",
-   "scanned": 36,
+   "scanned": 37,
    "picked": 0
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "name": "Lenny's Newsletter",
-   "scanned": 41,
+   "scanned": 42,
    "picked": 0
   },
   {
@@ -114,32 +114,32 @@
   },
   {
    "name": "Growth Unhinged",
-   "scanned": 27,
-   "picked": 5
+   "scanned": 28,
+   "picked": 6
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 65,
+   "scanned": 66,
    "picked": 4
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 63,
+   "scanned": 65,
    "picked": 2
   },
   {
    "name": "EconTalk",
-   "scanned": 74,
+   "scanned": 76,
    "picked": 2
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 59,
+   "scanned": 60,
    "picked": 1
   },
   {
    "name": "Masters of Scale",
-   "scanned": 175,
+   "scanned": 177,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 58,
+   "scanned": 59,
    "picked": 16
   },
   {
@@ -164,7 +164,7 @@
   },
   {
    "name": "Sifted",
-   "scanned": 36,
+   "scanned": 37,
    "picked": 0
   },
   {
@@ -189,8 +189,8 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 197,
-   "picked": 16
+   "scanned": 201,
+   "picked": 17
   },
   {
    "name": "BenAI",
@@ -204,7 +204,7 @@
   },
   {
    "name": "Worklife with Molly Graham",
-   "scanned": 62,
+   "scanned": 64,
    "picked": 3
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 207,
+   "scanned": 211,
    "picked": 7
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 73,
+   "scanned": 75,
    "picked": 6
   },
   {
@@ -259,27 +259,27 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 105,
+   "scanned": 107,
    "picked": 0
   },
   {
    "name": "Sean Carroll's Mindscape",
-   "scanned": 45,
+   "scanned": 47,
    "picked": 0
   },
   {
    "name": "Prof G Markets",
-   "scanned": 289,
+   "scanned": 297,
    "picked": 1
   },
   {
    "name": "Coaching Real Leaders",
-   "scanned": 26,
+   "scanned": 27,
    "picked": 0
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 47,
+   "scanned": 48,
    "picked": 0
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 60,
+   "scanned": 61,
    "picked": 0
   },
   {
@@ -344,7 +344,7 @@
   },
   {
    "name": "Kassenzone",
-   "scanned": 8,
+   "scanned": 10,
    "picked": 1
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 303,
+   "scanned": 316,
    "picked": 0
   },
   {
@@ -364,12 +364,12 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 76,
+   "scanned": 78,
    "picked": 0
   },
   {
    "name": "SPEAK LIKE A CEO",
-   "scanned": 36,
+   "scanned": 37,
    "picked": 2
   },
   {
@@ -454,7 +454,7 @@
   },
   {
    "name": "In Our Time (BBC Radio 4)",
-   "scanned": 15,
+   "scanned": 18,
    "picked": 0
   },
   {
@@ -504,7 +504,7 @@
   },
   {
    "name": "20VC Newsletter",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
@@ -534,7 +534,7 @@
   },
   {
    "name": "The Polymath Investor",
-   "scanned": 3,
+   "scanned": 5,
    "picked": 0
   },
   {
@@ -559,7 +559,7 @@
   },
   {
    "name": "At Work with The Ready",
-   "scanned": 18,
+   "scanned": 19,
    "picked": 3
   },
   {
@@ -569,7 +569,7 @@
   },
   {
    "name": "The SaaSiest Podcast",
-   "scanned": 3,
+   "scanned": 4,
    "picked": 2
   }
  ]

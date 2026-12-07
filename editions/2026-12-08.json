@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-08",
+ "thesis": "Know how investors trade growth for cash, and test cheaper reach.",
+ "scanned": 121,
+ "sourcesScanned": 47,
+ "picks": [
+  {
+   "id": "1208-valuation",
+   "title": "Meritech's Alex Clayton on the State of Public Software Valuations",
+   "source": "Run the Numbers",
+   "author": "CJ Gustafson with Alex Clayton",
+   "url": "https://creators.spotify.com/pod/profile/cjgustafson222/episodes/Meritechs-Alex-Clayton-on-the-State-of-Public-Software-Valuations-e3tio2t",
+   "spotifyUrl": "https://open.spotify.com/episode/1HleYHcScNFajPYctJzGIo",
+   "published": "2026-12-07",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 48,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Finance fluency",
+   "score": 72,
+   "why": "When an owner asks for both the revenue target and strong profit growth, you need to know how investors actually price the trade between them. A growth-stage investor who tracks public software multiples explains why markets now value one point of revenue growth at roughly five points of free cash flow, and what AI does to ARR as a metric. Caveat: public-market multiples move monthly and a private or PE-owned company is valued differently, so take the ratio as a lens, not a rule.",
+   "lookFor": [
+    "Why is one point of growth worth several points of cash margin, and when would that ratio flip?",
+    "Which of your plan's growth investments would survive that test, and which only look good on profit?",
+    "What does he say makes ARR less trustworthy now, and does any of it apply to your own reporting?"
+   ],
+   "gist": "Per the show notes, Alex Clayton of Meritech Capital returns to discuss why public markets now value one point of revenue growth at roughly five points of free cash flow, whether ARR still means anything in the age of AI, and why some investors accept negative gross margins. He also covers the performance gap between software companies with AI tailwinds and those without, retail IPO allocations and return on compute. A search for newer data found Meritech and ICONIQ analyses through 2026 that also weight growth well above cash margin, with the size of the premium varying by source."
+  },
+  {
+   "id": "1208-meta",
+   "title": "Meta Ads for B2B: Inside Clay's $10 Cost-Per-Lead Playbook",
+   "source": "Growth Unhinged",
+   "author": "Kyle Poyar",
+   "url": "https://www.growthunhinged.com/p/b2b-meta-ad-playbook",
+   "published": "2026-12-06",
+   "shelf": "fast",
+   "mode": "read",
+   "minutes": 8,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Channel portfolio",
+   "score": 62,
+   "why": "If paid search gets more expensive and you need new channels to pass their gates, social ads aimed at your own target list are one candidate worth a structured test. The piece walks through one software company's four steps: bring your own audience, offer something other than a demo, ship many creative variants, and follow up within the hour. Caveat: the issue is sponsored by the company it profiles and the author is a partner, and cost per lead says little until you read it against qualified pipeline and purchases.",
+   "lookFor": [
+    "Which conversion event would you send back to the platform first, and how fast would you move it down the funnel?",
+    "What would a gate for this channel look like if you judged it on purchases instead of cost per lead?",
+    "Why does the author think creator content works best for self-serve products, and does your funnel fit that?"
+   ],
+   "gist": "Kyle Poyar argues that B2B buyers spend far more time on Instagram and Facebook than on LinkedIn, and that better targeting now makes them reachable. Clay uploads its target accounts enriched with personal emails, excludes customers and its own ecosystem automatically, expands with lookalikes and feeds conversion events back to the platform, moving from qualified leads to closed deals as volume grows. Most of its spend goes to webinars and lead magnets rather than demo requests, with many short video ads made from organic content, and inbound leads get a rep's call within the first hour."
+  }
+ ],
+ "practice": {
+  "id": "1208-p",
+  "type": "Mental math",
+  "horizon": "now",
+  "minutes": 10,
+  "title": "Price a growth investment the way the market does",
+  "prompt": "Pen and paper, 10 minutes, no calculator. Take two illustrative plans for a software company. Plan A grows revenue 20 percent with a free-cash-flow margin of 10 percent. Plan B grows 16 percent with a margin of 25 percent. Step 1: score both on the Rule of 40 (growth plus margin). Step 2: score both with growth weighted five times, as the episode suggests (5 x growth + margin). Step 3: in Plan A, a growth investment would add 3 points of growth and cost 9 points of margin. Score the change under both rules. Step 4: state the most margin you could give up for one extra point of growth before the weighted score falls, and write one sentence on when you would not trust this weighting.",
+  "reveal": "Step 1: A = 20 + 10 = 30, B = 16 + 25 = 41, so the Rule of 40 prefers B. Step 2: A = 100 + 10 = 110, B = 80 + 25 = 105, so the growth-weighted score prefers A. Step 3: A becomes 23 growth and 1 margin. Rule of 40: 24, down 6. Weighted: 115 + 1 = 116, up 6. The same investment looks bad on one lens and good on the other. Step 4: just under 5 points of margin per point of growth; at exactly 5 the score is flat. When not to trust it: when the business is valued or financed on profit, for example by lenders with covenants or an owner who exits on an earnings multiple, the weighting shifts toward margin, so name the lens before you argue for the investment."
+ },
+ "cuts": [
+  {
+   "title": "Best of CRL: How Do I Handle Disillusionment with My Executive Team?",
+   "source": "Coaching Real Leaders",
+   "reason": "A rerun about values conflict with senior leaders, further from today's problems than the picks."
+  },
+  {
+   "title": "Inside tech's fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul",
+   "source": "Lenny's Podcast",
+   "reason": "94 minutes on an engineering role, far over a short edition."
+  },
+  {
+   "title": "347. Less Me, More Meaning: Transform Self-Doubt Into a Communication Strength",
+   "source": "Think Fast Talk Smart",
+   "reason": "General confidence advice, thin for a senior operator."
+  },
+  {
+   "title": "The risk of not taking risks, w/ Acumen's Jacqueline Novogratz",
+   "source": "Masters of Scale",
+   "reason": "Impact investing and personal risk-taking, a weak line to a live problem."
+  },
+  {
+   "title": "Help me negotiate my first CFO equity grant!?!",
+   "source": "Mostly Metrics",
+   "reason": "Judged by subject and snippet only: one executive's pay negotiation, off today's problems."
+  },
+  {
+   "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+   "source": "Odd Lots",
+   "reason": "A good how-things-work listen, held because weekday editions stay professional."
+  }
+ ]
+}
