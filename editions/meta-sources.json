@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07",
- "window": "cumulative since 16.09.2026; last sweep 07.12.2026",
+ "updated": "2026-12-08",
+ "window": "cumulative since 16.09.2026; last sweep 08.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 751,
-   "picked": 21
+   "scanned": 767,
+   "picked": 22
   },
   {
    "name": "MKT1 Newsletter",
@@ -24,12 +24,12 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 120,
+   "scanned": 122,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 122,
+   "scanned": 125,
    "picked": 0
   },
   {
@@ -39,7 +39,7 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 110,
+   "scanned": 112,
    "picked": 5
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "name": "The Diff",
-   "scanned": 25,
+   "scanned": 26,
    "picked": 0
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "name": "Lenny's Newsletter",
-   "scanned": 42,
+   "scanned": 43,
    "picked": 0
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 60,
+   "scanned": 62,
    "picked": 1
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 59,
+   "scanned": 60,
    "picked": 16
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 201,
+   "scanned": 205,
    "picked": 17
   },
   {
@@ -244,7 +244,7 @@
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 75,
+   "scanned": 78,
    "picked": 6
   },
   {
@@ -359,7 +359,7 @@
   },
   {
    "name": "At The Table with Patrick Lencioni",
-   "scanned": 15,
+   "scanned": 16,
    "picked": 0
   },
   {
@@ -569,8 +569,8 @@
   },
   {
    "name": "The SaaSiest Podcast",
-   "scanned": 4,
-   "picked": 2
+   "scanned": 8,
+   "picked": 3
   }
  ]
 }

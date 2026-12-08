@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -10,8 +10,8 @@
   "Defending a top-down outlook beyond the planned initiatives: naming the operating-leverage bet openly, keeping growth model and finance model in step, and building the next initiative pipeline",
   "Countering misleading unit-economics framings in board reporting, such as marginal marketing cost read against entry revenue only",
   "Showing EBITDA before and after a growth investment when revenue and profit expectations conflict",
-  "Capping a paid channel that is incremental but expensive after a holdout test, and checking agency attribution against incrementality",
-  "Launching a referral programme fast after taking it over mid-flight: consent versus legitimate interest for client-side tracking, documenting a residual legal risk as a management decision, one technical owner for a cross-team launch, abuse controls when widening eligibility, separating launch blockers from post-launch work and holding a vendor to the agreed scope",
+  "Steering paid channels by direction and a quarterly review instead of fixed caps: incremental cost per channel, a payback guardrail and a review that works as a real brake",
+  "After a referral programme's soft launch: verifying the live flow, privacy by design in referral flows, asking at moments of customer success, abuse controls, and reading the effect without a control group",
   "Rolling out a new commission model, closing habits in onboarding calls and discount governance before a demand spike, while moving the purchase path to self-serve with sales stepping in only where it fails",
   "Operational readiness for a regulation-driven demand spike: conversion lag versus capacity limits, lifecycle messaging audits, escalation triggers and a CRM with one record per customer",
   "Correcting your own number in front of the CEO, reading calendar ratios against cohort conversion during a demand spike, and reading a promotion week without mistaking pulled-forward demand for better conversion",
@@ -24,14 +24,16 @@
   "North-star metrics, activation definitions, KPI trees rolled out to teams, and kill reviews",
   "Free-to-paid conversion: reverse trials, activation in the first two weeks and paid entry tiers",
   "Turning aggregated product data into a press story around a regulatory deadline",
-  "Pipeline hygiene and forecast commits in a demo-led B2B sale",
+  "Pipeline hygiene and forecast commits in a demo-led B2B sale, and plan-versus-actual bridges by volume and deal size",
   "Technology partnerships with ERP vendors: from a listing to referrals and co-selling",
   "Scoping the first version of a partner portal by its effect on new customers rather than by process steps, with partner tiers fitted to the real distribution",
   "Channel portfolio: measurable partner channels, referral and AI search after their tests",
   "Growing a personal multi-agent system into a strategic partner for a commercial team: least-privilege tool access, approval per task or by checklist, and quality-gated rollout",
   "A commercial organisation that runs without its leader",
   "Privacy governance in a fast-moving go-to-market team: pre-launch privacy checks, consent for calling new B2B sign-ups, processor data in sales tools, sub-processor lists and rationing scarce expert capacity",
-  "Organising sales and support for the next year: options with their effect on growth, cost and targets"
+  "Organising sales and support for the next year: options with their effect on growth, cost and targets",
+  "Speaking publicly about a young programme: sharing decisions and lessons without sharing numbers or implying results",
+  "Getting a board to approve a budget frame while the detailed P&L is still moving"
  ],
  "personal": [
   "Science and how things work",

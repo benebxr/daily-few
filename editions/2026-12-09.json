@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-09",
+ "thesis": "Hire only for demand you can prove, and price for cheap software.",
+ "scanned": 88,
+ "sourcesScanned": 44,
+ "picks": [
+  {
+   "id": "1209-capacity",
+   "title": "Is It a Pipeline Problem or a Capacity Problem?",
+   "source": "The RVNU Newsletter",
+   "author": "Laura Wheeler",
+   "url": "https://rvnu.substack.com/p/is-it-a-pipeline-problem-or-a-capacity",
+   "published": "2025-12-16",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 7,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Sales capacity",
+   "score": 64,
+   "why": "When demand spikes, the reflex is to hire reps, and the reflex is often wrong in both directions. This short piece gives one equation for capacity, a hiring lag of about two quarters and a three-part trigger that separates a real capacity gap from a demand or qualification problem. Caveat: it is written for a sales-led motion with quotas, so a self-serve funnel needs its own inputs, which the author names but does not work through.",
+   "lookFor": [
+    "Which of the three trigger conditions could you prove today, and which one rests on a hunch?",
+    "If your reps are busy but win rates are falling, is that a capacity signal or a qualification signal?",
+    "What does the author say a PE-backed company should do before it hires, and do you agree?"
+   ],
+   "gist": "Capacity is ramped reps times quota times expected attainment, and hiring plus ramp often takes about six months, so a hire for a peak has to be decided two quarters earlier. Hire only when the capacity gap two quarters out passes a threshold such as 20 percent, existing reps are 80 to 90 percent busy on qualified work, and pipeline and win-rate trends support the target. The inputs shift with the growth motion and the capital structure, and the model should run weekly, monthly and quarterly instead of once a year."
+  },
+  {
+   "id": "1209-pricing",
+   "title": "217. Nils Vold, Partner, Verdane - The next SaaS crisis isn’t the agents, it’s pricing pressure",
+   "source": "The SaaSiest Podcast",
+   "author": "Daniel Nackovski and Thomas Sjöberg with Nils Vold",
+   "url": "https://saasnordic.podbean.com/e/217-nils-vold-partner-verdane-the-next-saas-crisis-isn-t-the-agents-it-s-pricing-pressure/",
+   "spotifyUrl": "https://open.spotify.com/episode/69zvVKxBolI71WCzvZUcmz",
+   "published": "2026-11-12",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 51,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Pricing and packaging",
+   "score": 65,
+   "why": "A growth investor who sits on many software boards argues that customers paying less threatens your revenue plan more than agents replacing you do. That changes how you defend price, what you put in each package and which revenue you can count on in a multi-year plan. Queued from last week. A search for newer analysis found consultancy work from late 2025 and October 2026 that points the same way, with most vendors moving to hybrid seat-plus-usage models rather than dropping seats.",
+   "lookFor": [
+    "What does he say makes a software company defensible once building software gets cheap, and how much of that do you have?",
+    "Which customers in your base are most likely to push on price or build a substitute, and what would you see first?",
+    "Does he expect seat pricing to disappear, or to be topped up with something else?"
+   ],
+   "gist": "Per the show notes, Nils Vold of the growth investor Verdane explains why pricing pressure may hurt software companies more than AI agents, as software becomes easier and cheaper to build and customers gain bargaining power. He shares what Verdane sees across its portfolio on customer behaviour, whether customers start building instead of buying, what makes a vendor defensible, whether seat-based pricing is dying and how to protect revenue and charge for AI capabilities."
+  }
+ ],
+ "practice": {
+  "id": "1209-p",
+  "type": "Estimate",
+  "horizon": "year",
+  "minutes": 10,
+  "title": "Estimate when your customer would rather build",
+  "prompt": "Pen and paper, 10 minutes, illustrative numbers. A customer pays 50 per seat per month for 40 seats of your tool. Their operations lead says they could rebuild it with AI coding tools. Step 1: work out their three-year subscription cost. Step 2: estimate their three-year cost to build and run their own version, using 300 hours to build, 15 hours a month to maintain, 80 per hour, and 300 a month for hosting and AI usage. Step 3: find the price per seat at which building becomes cheaper on paper. Step 4: name two costs their estimate probably leaves out, and say which one you would put in front of them.",
+  "reveal": "Step 1: 40 x 50 = 2,000 a month, x 36 = 72,000. Step 2: build 300 x 80 = 24,000; maintenance 15 x 36 = 540 hours x 80 = 43,200; hosting 300 x 36 = 10,800; total 78,000. Step 3: 78,000 / (40 x 36 = 1,440 seat-months) = about 54 per seat, so a price rise of under 10 percent puts building level on paper. Step 4: legal and security updates, support for users, the key-person risk when the one builder leaves, data migration and the operations lead's time that no longer goes to operations. The lesson: maintenance is most of the cost and the build is the small part, so your defence is everything you keep current that they would have to keep current themselves, and price rises close to that line invite the build."
+ },
+ "cuts": [
+  {
+   "title": "The management training you never got",
+   "source": "Lenny's Newsletter",
+   "reason": "A clear manager diagnostic, but everything past the first four of nine skills sits behind a paywall."
+  },
+  {
+   "title": "How Usage-Based Pricing Changes Finance",
+   "source": "Run the Numbers",
+   "reason": "Queued: a sharp 20 minutes on why a booking, a bill and recognised revenue diverge on metered contracts, held because career picks are above their share this week."
+  },
+  {
+   "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
+   "source": "HBR IdeaCast",
+   "reason": "A founder's story about one unusual company, a weaker line to today's problems than the picks."
+  },
+  {
+   "title": "Building the Apple Store with Steve Jobs | Ron Johnson",
+   "source": "The Knowledge Project",
+   "reason": "76 minutes on retail design, far over a short edition."
+  },
+  {
+   "title": "The 5 Steps to Read Customer Reaction to a Price Increase",
+   "source": "Enterpret",
+   "reason": "Useful checks on complaint data, but a vendor guide with no publication date that leaves out downgrades."
+  },
+  {
+   "title": "283. Corruption vs. Dysfunction",
+   "source": "At The Table with Patrick Lencioni",
+   "reason": "A thin distinction for a senior operator, and team health was covered last week."
+  }
+ ]
+}
