@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08",
- "window": "cumulative since 16.09.2026; last sweep 08.12.2026",
+ "updated": "2026-12-09",
+ "window": "cumulative since 16.09.2026; last sweep 09.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 767,
+   "scanned": 777,
    "picked": 22
   },
   {
@@ -19,37 +19,37 @@
   },
   {
    "name": "Tomasz Tunguz",
-   "scanned": 28,
+   "scanned": 29,
    "picked": 2
   },
   {
    "name": "Superhuman AI",
-   "scanned": 122,
+   "scanned": 124,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 125,
+   "scanned": 127,
    "picked": 0
   },
   {
    "name": "Doomberg",
-   "scanned": 17,
+   "scanned": 18,
    "picked": 0
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 112,
+   "scanned": 114,
    "picked": 5
   },
   {
    "name": "Big Think",
-   "scanned": 37,
+   "scanned": 40,
    "picked": 0
   },
   {
    "name": "The Diff",
-   "scanned": 26,
+   "scanned": 27,
    "picked": 0
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "name": "Lenny's Newsletter",
-   "scanned": 43,
+   "scanned": 45,
    "picked": 0
   },
   {
@@ -114,17 +114,17 @@
   },
   {
    "name": "Growth Unhinged",
-   "scanned": 28,
-   "picked": 6
+   "scanned": 29,
+   "picked": 7
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 66,
+   "scanned": 68,
    "picked": 4
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 65,
+   "scanned": 66,
    "picked": 2
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "name": "Masters of Scale",
-   "scanned": 177,
+   "scanned": 179,
    "picked": 0
   },
   {
@@ -189,8 +189,8 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 205,
-   "picked": 17
+   "scanned": 208,
+   "picked": 18
   },
   {
    "name": "BenAI",
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 211,
+   "scanned": 215,
    "picked": 7
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 78,
+   "scanned": 80,
    "picked": 6
   },
   {
@@ -269,7 +269,7 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 297,
+   "scanned": 305,
    "picked": 1
   },
   {
@@ -284,7 +284,7 @@
   },
   {
    "name": "Worklife",
-   "scanned": 2,
+   "scanned": 4,
    "picked": 0
   },
   {
@@ -344,7 +344,7 @@
   },
   {
    "name": "Kassenzone",
-   "scanned": 10,
+   "scanned": 12,
    "picked": 1
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 316,
+   "scanned": 331,
    "picked": 0
   },
   {
@@ -364,12 +364,12 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 78,
+   "scanned": 80,
    "picked": 0
   },
   {
    "name": "SPEAK LIKE A CEO",
-   "scanned": 37,
+   "scanned": 39,
    "picked": 2
   },
   {
@@ -554,7 +554,7 @@
   },
   {
    "name": "Coaching Real Leaders (HBR)",
-   "scanned": 3,
+   "scanned": 4,
    "picked": 1
   },
   {
@@ -571,6 +571,16 @@
    "name": "The SaaSiest Podcast",
    "scanned": 8,
    "picked": 3
+  },
+  {
+   "name": "Pragmatic Engineer",
+   "scanned": 1,
+   "picked": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "scanned": 1,
+   "picked": 0
   }
  ]
 }

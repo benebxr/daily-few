@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -7,15 +7,15 @@
  },
  "pro": [
   "Building an annual plan and budget against an investor's stretch target, dropping a budget reserve in favour of higher planned profit and owning the residual risk, a role-based personnel plan and a list of deferrable costs for covenant pressure",
-  "Defending a top-down outlook beyond the planned initiatives: naming the operating-leverage bet openly, keeping growth model and finance model in step, and building the next initiative pipeline",
+  "Defending a top-down growth line for new products and markets beyond the planned initiatives: credible candidates behind it, naming the operating-leverage bet openly, and keeping growth model and finance model in step",
   "Countering misleading unit-economics framings in board reporting, such as marginal marketing cost read against entry revenue only",
   "Showing EBITDA before and after a growth investment when revenue and profit expectations conflict",
-  "Steering paid channels by direction and a quarterly review instead of fixed caps: incremental cost per channel, a payback guardrail and a review that works as a real brake",
+  "Steering paid channels by direction and a frequent channel review instead of fixed caps: incremental cost per channel, a payback guardrail and a review that works as a real brake",
   "After a referral programme's soft launch: verifying the live flow, privacy by design in referral flows, asking at moments of customer success, abuse controls, and reading the effect without a control group",
   "Rolling out a new commission model, closing habits in onboarding calls and discount governance before a demand spike, while moving the purchase path to self-serve with sales stepping in only where it fails",
   "Operational readiness for a regulation-driven demand spike: conversion lag versus capacity limits, lifecycle messaging audits, escalation triggers and a CRM with one record per customer",
   "Correcting your own number in front of the CEO, reading calendar ratios against cohort conversion during a demand spike, and reading a promotion week without mistaking pulled-forward demand for better conversion",
-  "Structuring churn by customer-lifecycle moment, setting individual retention targets on controllable impact measured against control groups, separating involuntary churn from the target, and presenting a retention story to a board without overclaiming",
+  "Structuring churn by customer-lifecycle moment, presenting downgrades as the planned outlet of a price increase, setting individual retention targets on controllable impact measured against control groups, and telling a board the retention story without overclaiming",
   "Board chapters that separate market demand from the effect of management's own measures, with early results shown as ranges with named assumptions",
   "Checking every board claim against the evidence before the deck goes out: like-for-like calendar windows for promotion weeks and dropping claims the data does not carry",
   "Fixing billing friction that drives churn without giving away revenue",
@@ -24,7 +24,7 @@
   "North-star metrics, activation definitions, KPI trees rolled out to teams, and kill reviews",
   "Free-to-paid conversion: reverse trials, activation in the first two weeks and paid entry tiers",
   "Turning aggregated product data into a press story around a regulatory deadline",
-  "Pipeline hygiene and forecast commits in a demo-led B2B sale, and plan-versus-actual bridges by volume and deal size",
+  "Pipeline hygiene and forecast commits in a demo-led B2B sale, plan-versus-actual bridges by volume and deal size, and a monthly pipeline report a board can rely on",
   "Technology partnerships with ERP vendors: from a listing to referrals and co-selling",
   "Scoping the first version of a partner portal by its effect on new customers rather than by process steps, with partner tiers fitted to the real distribution",
   "Channel portfolio: measurable partner channels, referral and AI search after their tests",
@@ -33,7 +33,8 @@
   "Privacy governance in a fast-moving go-to-market team: pre-launch privacy checks, consent for calling new B2B sign-ups, processor data in sales tools, sub-processor lists and rationing scarce expert capacity",
   "Organising sales and support for the next year: options with their effect on growth, cost and targets",
   "Speaking publicly about a young programme: sharing decisions and lessons without sharing numbers or implying results",
-  "Getting a board to approve a budget frame while the detailed P&L is still moving"
+  "Getting a board to approve a budget frame while the detailed P&L is still moving",
+  "Turning demand signals into a weekly loop of content, search and sales actions, with a rule for stopping topics that do not move"
  ],
  "personal": [
   "Science and how things work",

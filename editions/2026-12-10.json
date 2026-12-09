@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-10",
+ "thesis": "Credit a channel you cannot track, and see what metering breaks.",
+ "scanned": 86,
+ "sourcesScanned": 49,
+ "picks": [
+  {
+   "id": "1210-creators",
+   "title": "Creator Marketing Playbook: How Gamma Drives 1 in 3 Signups",
+   "source": "Growth Unhinged",
+   "author": "Kristin Fracchia (guest post, edited by Kyle Poyar)",
+   "url": "https://www.growthunhinged.com/p/gamma-creator-playbook",
+   "published": "2026-12-09",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 10,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Attribution and channel mix",
+   "score": 68,
+   "why": "Any channel that lives on word of mouth, referrals or creators resists clean tracking, and you still have to say what it is worth. This piece shows how one fast-growing software company credits a channel it cannot trace link by link: a required, randomised onboarding survey stored all the way to revenue, explicit crediting rules and budgeting by cohort instead of by post. Caveat: the product is visual, freemium and easy to show in a short video, and the author says herself that the mechanics will not fix a bad fit.",
+   "lookFor": [
+    "Which crediting assumption in the piece would you challenge first, and what evidence would you ask for?",
+    "Why did spend that looked right on signups look wrong on paying customers, and where could the same gap hide in your own channel mix?",
+    "How do they make a self-reported survey answer reliable enough to carry budget decisions?"
+   ],
+   "gist": "Creators became the company's largest acquisition channel and take about a third of its marketing budget, but creator signups convert to paid at roughly 60 percent of the rate of search signups. Measurement triangulates last-touch source, media mix modelling and a required 'how did you hear about us' question, with explicit rules for which answers count toward creators. Budgets are judged by monthly cohorts because post performance is extremely skewed, and moving money between platforms followed cost per paying subscriber instead of cost per signup."
+  },
+  {
+   "id": "1210-usage",
+   "title": "How Usage-Based Pricing Changes Finance",
+   "source": "Run the Numbers",
+   "author": "CJ Gustafson",
+   "url": "https://creators.spotify.com/pod/profile/cjgustafson222/episodes/How-Usage-Based-Pricing-Changes-Finance-e3to83r",
+   "spotifyUrl": "https://open.spotify.com/episode/14lcZ3mcMDwvwR243UDFvM",
+   "published": "2026-12-08",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 20,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Pricing and planning",
+   "score": 64,
+   "why": "Once part of what you sell is metered, from AI credits to overages, the number a rep is paid on, the bill and the revenue you can recognise stop matching, and your plan and commission design have to cope. A finance writer walks one example contract through comp, forecasting a ramping account, what ARR means for consumption and the annual plan. Queued from yesterday. Caveat: the episode is part of a sponsored series with a finance software vendor, and it is a 20-minute walkthrough, so expect frameworks more than depth.",
+   "lookFor": [
+    "Which of the three numbers would you pay a salesperson on for a metered contract, and what behaviour does each choice reward?",
+    "How does he suggest forecasting an account whose usage ramps, and what would that do to a monthly plan-versus-actual bridge?",
+    "What does ARR still mean when part of the revenue is consumption, and how would you explain the difference to a board?"
+   ],
+   "gist": "Per the show notes, the episode uses a 120,000 annual commit with overages and expiring capacity to show why the booking, the invoice and recognised revenue can all differ. It covers how five teams touch one contract, comp plans and incentives, forecasting a ramping account, using the annual plan as a framework, metering and billing, four ways the contract year can play out, and why accounting and engineering end up in the same meeting."
+  }
+ ],
+ "practice": {
+  "id": "1210-p",
+  "type": "Teach-back",
+  "horizon": "now",
+  "minutes": 10,
+  "title": "Teach how to credit a channel with no control group",
+  "prompt": "Pen and paper, 10 minutes, illustrative numbers. A referral channel went live six weeks ago with no holdout group. Before launch, 8 percent of 1,800 monthly signups answered 'a friend or colleague' in the onboarding survey. Last month, 12 percent of 2,000 signups did, and the programme's own referral links flagged 60 signups. Step 1: work out the naive lift in friend-or-colleague signups. Step 2: correct it for the rise in total signups. Step 3: in five sentences a team lead could repeat, explain what range you would credit to the programme and why the two sources disagree. Step 4: name one check that would narrow the range next month.",
+  "reveal": "Step 1: before 8% x 1,800 = 144, now 12% x 2,000 = 240, naive lift 96. Step 2: had the share stayed at 8%, 2,000 signups give 160, so the corrected lift is 240 - 160 = 80. Step 3: credit a range of 60 to 80. The 60 flagged links are a floor, since some referred people sign up without the link; the 80 is a ceiling, since the survey also picks up word of mouth the programme did not cause and the launch itself may have made people more likely to tick that answer. Step 4: compare the share in segments or months where the programme was not promoted, or check how many flagged signups also chose that survey answer, to see how far the two sources overlap. The lesson: without a control group you report a range bounded by two imperfect sources and state the assumptions, instead of picking the bigger number."
+ },
+ "cuts": [
+  {
+   "title": "SaaStr 889: It Took Us 1,600 Hours to Build 10K. Now it runs go-to-market, finance, and sales. (The Agents #20)",
+   "source": "The Official SaaStr Podcast",
+   "reason": "65 minutes on one company's internal agent build, over a short edition and likely to date fast."
+  },
+  {
+   "title": "SaaStr 888: The Agents Are Routing Around You. Here's What They Actually Pick.",
+   "source": "The Official SaaStr Podcast",
+   "reason": "Claims about what buying agents choose today, a fast item with little you could act on this month."
+  },
+  {
+   "title": "How Prices Change with User Sophistication in AI",
+   "source": "Tomasz Tunguz",
+   "reason": "A short note resting on current inference prices, which will move within weeks."
+  },
+  {
+   "title": "What to Say When It's Your Fault",
+   "source": "SPEAK LIKE A CEO",
+   "reason": "A public crisis-response formula, thin for owning a mistake in front of your own leadership."
+  },
+  {
+   "title": "Inside tech's fastest-growing role: Why everyone is hiring forward deployed engineers",
+   "source": "Lenny's Podcast",
+   "reason": "94 minutes on an engineering role, a weak line to commercial leadership."
+  },
+  {
+   "title": "Ezra Klein on Bottlenecks and the AI Boom",
+   "source": "Odd Lots",
+   "reason": "Queued: a strong personal-track listen on economics, better placed in a weekend edition."
+  }
+ ]
+}
