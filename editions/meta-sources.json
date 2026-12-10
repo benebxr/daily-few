@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09",
- "window": "cumulative since 16.09.2026; last sweep 09.12.2026",
+ "updated": "2026-12-10",
+ "window": "cumulative since 16.09.2026; last sweep 10.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 777,
+   "scanned": 783,
    "picked": 22
   },
   {
    "name": "MKT1 Newsletter",
-   "scanned": 10,
+   "scanned": 11,
    "picked": 2
   },
   {
    "name": "The Signal",
-   "scanned": 26,
+   "scanned": 27,
    "picked": 5
   },
   {
@@ -24,27 +24,27 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 124,
+   "scanned": 126,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 127,
+   "scanned": 129,
    "picked": 0
   },
   {
    "name": "Doomberg",
-   "scanned": 18,
+   "scanned": 19,
    "picked": 0
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 114,
-   "picked": 5
+   "scanned": 115,
+   "picked": 6
   },
   {
    "name": "Big Think",
-   "scanned": 40,
+   "scanned": 43,
    "picked": 0
   },
   {
@@ -64,12 +64,12 @@
   },
   {
    "name": "SaaSiest",
-   "scanned": 17,
+   "scanned": 18,
    "picked": 0
   },
   {
    "name": "AI by Aakash",
-   "scanned": 13,
+   "scanned": 14,
    "picked": 0
   },
   {
@@ -79,12 +79,12 @@
   },
   {
    "name": "The Anthropic Stack",
-   "scanned": 25,
+   "scanned": 26,
    "picked": 0
   },
   {
    "name": "The Pragmatic Engineer",
-   "scanned": 24,
+   "scanned": 26,
    "picked": 0
   },
   {
@@ -129,17 +129,17 @@
   },
   {
    "name": "EconTalk",
-   "scanned": 76,
+   "scanned": 77,
    "picked": 2
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 62,
+   "scanned": 63,
    "picked": 1
   },
   {
    "name": "Masters of Scale",
-   "scanned": 179,
+   "scanned": 182,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 60,
+   "scanned": 61,
    "picked": 16
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 208,
+   "scanned": 209,
    "picked": 18
   },
   {
@@ -199,12 +199,12 @@
   },
   {
    "name": "In Our Time",
-   "scanned": 106,
+   "scanned": 109,
    "picked": 7
   },
   {
    "name": "Worklife with Molly Graham",
-   "scanned": 64,
+   "scanned": 66,
    "picked": 3
   },
   {
@@ -239,13 +239,13 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 215,
+   "scanned": 220,
    "picked": 7
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 80,
-   "picked": 6
+   "scanned": 83,
+   "picked": 7
   },
   {
    "name": "SaaStr blog",
@@ -269,17 +269,17 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 305,
+   "scanned": 313,
    "picked": 1
   },
   {
    "name": "Coaching Real Leaders",
-   "scanned": 27,
+   "scanned": 28,
    "picked": 0
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 48,
+   "scanned": 50,
    "picked": 0
   },
   {
@@ -354,12 +354,12 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 331,
+   "scanned": 348,
    "picked": 0
   },
   {
    "name": "At The Table with Patrick Lencioni",
-   "scanned": 16,
+   "scanned": 17,
    "picked": 0
   },
   {
@@ -409,7 +409,7 @@
   },
   {
    "name": "Kassenzone CEO Interviews",
-   "scanned": 29,
+   "scanned": 32,
    "picked": 0
   },
   {

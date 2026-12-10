@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-11",
+ "thesis": "Be clear where you cannot be certain, and keep promises that cost you.",
+ "scanned": 116,
+ "sourcesScanned": 55,
+ "picks": [
+  {
+   "id": "1211-clarity",
+   "title": "348. Quick Thinks: Turn Pushback Into Productive Communication",
+   "source": "Think Fast Talk Smart",
+   "author": "Matt Abrahams with Lisa Kay Solomon",
+   "url": "https://www.fastersmarter.io/348-quick-thinks-turn-pushback-into-productive-communication/",
+   "spotifyUrl": "https://open.spotify.com/episode/4Uoni6KfBQP6UhfYKFZqQd",
+   "published": "2026-12-10",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 13,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Board and leadership communication",
+   "score": 62,
+   "why": "Sooner or later you put a number in front of a board that rests on a bet you cannot prove yet, and you get pushback. This short episode gives you a usable stance for that moment: be clear about your principles and assumptions where certainty is impossible, sort options into must, should, could and won't before the meeting, and listen for the real source of a 'yeah, but'. Caveat: it is a highlights cut of a longer interview, so expect ideas more than a method, and the brain research it cites rests on a small study.",
+   "lookFor": [
+    "Which of your current assumptions could you state with clarity today, even though you cannot be certain about the outcome?",
+    "Of the three sources of 'yeah, but' she names, which one would you expect from a board or investor, and how would you hear it?",
+    "How would a must, should, could, won't sort change the way you present a list of options you are willing to give up?"
+   ],
+   "gist": "Lisa Kay Solomon contrasts reactive quick-fix thinking with long-horizon thinking and suggests ways to pull a group into the future, such as announcing a future focus in advance and setting an explicit time horizon. Her core line, borrowed from Bob Johansen, is that the future rewards clarity and punishes certainty, so leaders should be clear about values and principles and hold strong ideas loosely. She recommends sorting ideas into must, should, could and won't before high-stakes conversations, and names short-termism, politics and missing change skills as the roots of most pushback."
+  },
+  {
+   "id": "1211-chang",
+   "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
+   "source": "HBR IdeaCast",
+   "author": "Adi Ignatius and Alison Beard with Morris Chang",
+   "url": "https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
+   "spotifyUrl": "https://open.spotify.com/episode/15D6JlLrOt4ejyZGQHKvYm",
+   "published": "2026-12-08",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 31,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "CEO judgement",
+   "score": 66,
+   "why": "A founder who started his company in his mid-fifties, after being passed over for the top job twice, explains what he thinks a CEO is for. Listen for the trade-offs: a business model built on never competing with customers, honouring a loss-making order to keep trust, sharing penalties when the company falls short, and his view that layoffs should follow seniority and be decided by the board instead of being disguised as performance reviews. Caveat: it is a founder looking back at 95, so the lessons come with the benefit of hindsight and a semiconductor context.",
+   "lookFor": [
+    "Which of his three tests of a great CEO would your current track record pass, and which would it fail?",
+    "What did keeping a loss-making promise buy his company, and where would you accept a short-term loss for the same reason?",
+    "Do you agree that cost cuts in people should be decided by the board and follow seniority, and what would you change in that rule?"
+   ],
+   "gist": "Morris Chang describes founding a contract manufacturer that makes chips designed by others and never competes with its customers, a model incumbents did not pursue. He credits people and timing, close multi-level contact with customers, few formal contracts and a habit of owning failures, including finishing a loss-making order a rival had abandoned. He criticises a successor's layoffs framed as performance reviews, argues the board should decide necessary layoffs by seniority, and defines a great CEO as one who grows profits consistently, beats competitors and brings the outside world into the company."
+  }
+ ],
+ "practice": {
+  "id": "1211-p",
+  "type": "Argument",
+  "horizon": "career",
+  "minutes": 12,
+  "title": "Argue both sides of a rule for cutting people",
+  "prompt": "Pen and paper, 12 minutes. Take Chang's rule: if a company has to cut people, the board decides it and seniority guides who goes, instead of disguising cuts as performance reviews. Step 1: write the strongest three-sentence case for the rule. Step 2: write the strongest three-sentence case against it, from the view of a leader who has to keep the business growing. Step 3: write your own rule in two sentences that you would be willing to defend to a board and to the team that stays.",
+  "reveal": "One way to think about it. For: seniority is transparent and hard to game, it protects trust because nobody confuses a cost decision with a judgement of their work, and putting the decision with the board makes the owners carry what they ask for. Against: seniority can remove the people the growth plan depends on and keep roles the business no longer needs, and a board is far from the work and may cut by headcount instead of by capability. A defensible middle: decide the size and the roles at board level on business grounds, be honest that it is a cost decision, and choose people by explicit, published criteria tied to roles the plan still needs, with seniority as the tiebreaker. The test of any rule is whether the people who stay believe it was fair."
+ },
+ "cuts": [
+  {
+   "title": "How AI Changes the P&L - Part 2 of 3",
+   "source": "Mostly Metrics",
+   "reason": "The written version of yesterday's usage-pricing listen, so it would repeat the same lesson."
+  },
+  {
+   "title": "AI made you more productive. Has it made you any money?",
+   "source": "SaaSiest",
+   "reason": "A pricing piece, and pricing has had two slots this week while year-horizon picks are over their share."
+  },
+  {
+   "title": "Building the Apple Store with Steve Jobs | Ron Johnson",
+   "source": "The Knowledge Project",
+   "reason": "76 minutes, too long for a short edition next to a career listen."
+  },
+  {
+   "title": "How Calendly built a $3 billion business on its own terms",
+   "source": "Masters of Scale",
+   "reason": "A founder story with little an operator could act on this month."
+  },
+  {
+   "title": "283. Corruption vs. Dysfunction",
+   "source": "At The Table with Patrick Lencioni",
+   "reason": "About deciding whether to stay in an organisation, thin for running a team."
+  },
+  {
+   "title": "Ezra Klein on Bottlenecks and the AI Boom",
+   "source": "Odd Lots",
+   "reason": "Queued: still the strongest personal-track listen on economics, held for the weekend edition."
+  }
+ ]
+}
