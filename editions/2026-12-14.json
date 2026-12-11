@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-14",
+ "thesis": "Make the budget mean something, and know what gets scarce when doing is cheap.",
+ "scanned": 125,
+ "sourcesScanned": 59,
+ "picks": [
+  {
+   "id": "1214-budget",
+   "title": "5 Ways CFOs Can Build a Better Sales Engine with Paul Stansik",
+   "source": "Run the Numbers",
+   "author": "CJ Gustafson with Paul Stansik",
+   "url": "https://creators.spotify.com/pod/profile/cjgustafson222/episodes/5-Ways-CFOs-Can-Build-a-Better-Sales-Engine-with-Paul-Stansik-e3jeisv",
+   "published": "2026-05-21",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 43,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Planning and forecasting",
+   "score": 66,
+   "why": "Once a budget is approved, the job turns into monthly delivery, a forecast people believe and a finance partner who trusts your numbers. A private-equity operating partner gives five ways finance and sales can make that work: a budget that means something, better forecasting, sharper metrics, finance in the key revenue-operations moments and real trust between the two sides. Listen from the revenue side and note what you would want your finance partner to do. Caveat: no transcript was available, so this summary rests on the show notes; no verified Spotify link was found, so search the exact title in the app.",
+   "lookFor": [
+    "What does 'making the budget mean something' require from you, not from finance?",
+    "Which revenue-operations moments does he want finance in, and which of them are you keeping to yourself today?",
+    "What would your finance partner need to see from you each month to trust your forecast without rebuilding it?"
+   ],
+   "gist": "From the show notes: CJ Gustafson talks with ParkerGale operating partner Paul Stansik about five ways a CFO can help build a better sales engine. The five are making the budget mean something, improving forecasting, sharpening metrics, getting involved in key revenue-operations moments and building real trust with sales. Episode listings also mention segmenting the business and emotional intelligence for finance leaders."
+  },
+  {
+   "id": "1214-scarce",
+   "title": "Why OpenAI's chief economist is bullish on humans",
+   "source": "The McKinsey Podcast",
+   "author": "Lucia Rahilly with Ronnie Chatterji and Michael Chui",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/why-openai-s-chief-economist-is-bullish-on-humans",
+   "published": "2026-12-10",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 32,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "AI-native organisation",
+   "score": 61,
+   "why": "If execution gets cheap, what becomes valuable is the question behind every AI operating model a future CEO has to design. Listen for what distinguishes companies that capture outsized returns from AI and why the guests think critical thinking matters more. Caveat: the guest works for a model maker, so expect an optimistic frame, and claims about what today's models can do will date; a search found nothing yet that contradicts it, and no verified Spotify link was found.",
+   "lookFor": [
+    "What do the companies capturing outsized returns do differently, and is it about the technology or the organisation?",
+    "If execution is cheap in your team, which decisions become the bottleneck, and who makes them?",
+    "Which of his claims would you test against your own team's data before believing it?"
+   ],
+   "gist": "From the show notes: OpenAI chief economist Ronnie Chatterji and McKinsey senior fellow Michael Chui discuss the economics of AI with Lucia Rahilly. Chatterji's starting point is that when someone can produce more than ever, execution becomes cheap, which raises the question of what becomes more valuable. They cover what distinguishes companies capturing outsized returns and why the ability to think critically may matter more than before."
+  }
+ ],
+ "practice": {
+  "id": "1214-p",
+  "type": "Estimate",
+  "horizon": "career",
+  "minutes": 10,
+  "title": "Estimate what cheap execution frees up",
+  "prompt": "Pen and paper, 10 minutes. Take a commercial team of 40 people working about 40 hours a week. Step 1: estimate the share of those hours that is execution (drafting, reporting, list building, routine follow-up) versus judgement (deciding, prioritising, customer conversations, coaching). Step 2: if AI halves the cost of execution, how many hours a week are freed, and how many full-time people is that? Step 3: write where you would put that time and which two roles become more valuable. Step 4: name the one measure that would show the freed time turned into output rather than more meetings.",
+  "reveal": "A rough case: 40 x 40 = 1,600 hours a week. If about 55 percent is execution, that is 880 hours; halving it frees 440 hours, about 11 full-time people. The point is that the gain is only real if it is redeployed: more customer time, faster decisions or fewer people hired next year. Roles whose value rises are the ones that decide what to do and judge quality, such as team leads who coach and analysts who frame decisions; pure production roles lose value. A good measure is output per person on a result you already track, such as qualified pipeline or retained revenue per head, compared before and after, not hours saved."
+ },
+ "cuts": [
+  {
+   "title": "E13: A Startup CEO's Guide to Board Meetings, with Dave Kellogg",
+   "source": "Run the Numbers",
+   "reason": "A strong board guide, but first released in November 2023 and past the three-year limit for practice content."
+  },
+  {
+   "title": "How to Present an Operating Plan to your Board",
+   "source": "Kellblog",
+   "reason": "Published in 2022, past the age limit; a search found no newer treatment that replaces it."
+  },
+  {
+   "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
+   "source": "AI by Aakash",
+   "reason": "Product analytics for AI features, further from a revenue leader's week."
+  },
+  {
+   "title": "The Honest Math on Becoming a Founder as a Product Executive",
+   "source": "Lenny's Newsletter",
+   "reason": "A personal career choice, off today's problems."
+  },
+  {
+   "title": "Über 30 KI-Agenten: Wie LUQOM zur AI-First-Plattform wird",
+   "source": "Kassenzone",
+   "reason": "One retailer's agent stack, likely to date and far from a software business."
+  },
+  {
+   "title": "We're all trying to solve outbound the wrong way",
+   "source": "The Signal",
+   "reason": "Judged by subject and snippet only: outbound tactics, further from this week's planning problems."
+  }
+ ]
+}

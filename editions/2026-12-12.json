@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-12",
+ "thesis": "Build a brand where others pick for you, and ask what AI cannot speed up.",
+ "scanned": 125,
+ "sourcesScanned": 59,
+ "picks": [
+  {
+   "id": "1212-invisible",
+   "title": "What Tupperware, Cuties, and Intel can teach us about marketing agentic products",
+   "source": "MKT1 Newsletter",
+   "author": "Emily Kramer",
+   "url": "https://newsletter.mkt1.co/p/invisible-products-part-1",
+   "published": "2026-12-09",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 12,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Partner and ecosystem marketing",
+   "score": 65,
+   "why": "Part of your demand reaches you through someone else's choice: an adviser, a platform or soon an agent that picks the product for the end user. This piece sorts the five ways a product goes unseen and shows how six brands built preference anyway, mostly through ecosystem partners. Caveat: the cases are consumer and industrial history, so you have to do the translation to B2B software yourself, and part two with software examples is still to come.",
+   "lookFor": [
+    "Which of the five types of invisibility applies to your product today, and which one will agents add next year?",
+    "What did Intel give its distribution partners in exchange for showing its name, and what is your equivalent of co-op advertising?",
+    "Where are you marketing only to the person who picks, and where should you also make the end user ask for you by name?"
+   ],
+   "gist": "Kramer argues that agents will make many B2B products invisible because users stop logging in and agents start choosing and buying for them. She names five types of invisibility: inside another product, picked by someone else, an unknown category, a commodity, and the new agent case. Six case studies show remedies: Intel paid part of PC makers' ads to get its logo on them, Tyvek printed its name on the product, EpiPen won schools as an ecosystem partner, Tupperware built a selling community, Nathan's built an event and Cuties repositioned a commodity as a kids' snack."
+  },
+  {
+   "id": "1212-klein",
+   "title": "Ezra Klein on Bottlenecks and the AI Boom",
+   "source": "Odd Lots (Bloomberg)",
+   "author": "Joe Weisenthal and Tracy Alloway with Ezra Klein",
+   "url": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom",
+   "spotifyUrl": "https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu",
+   "published": "2026-12-03",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 62,
+   "track": "personal",
+   "domain": "Investing and economics",
+   "score": 64,
+   "why": "Held back four times for a weekend slot. The argument is a durable piece of economics: a model can get far better at thinking and still barely move measured productivity, because most output depends on changing the physical world, which stays slow. That is a useful check on any plan, yours included, that assumes AI capability turns into output on schedule. Caveat: it is a year-in-review conversation, so some of it is commentary on this year's AI trade and politics that will date quickly; a search found no correction or newer treatment that replaces it.",
+   "lookFor": [
+    "Which step in your own work is the physical or institutional bottleneck that a better model would not remove?",
+    "How does Klein separate capability from productivity, and where would his argument fail?",
+    "What does his 'human need for inefficiency' point imply for how you redesign work around AI?"
+   ],
+   "gist": "From the show notes: Ezra Klein looks back at 2026 with the hosts, including the swings of the AI trade. He argues that AI could become good enough to crack famous mathematical problems and still change measured productivity little, since progress depends on changing the physical world, which remains hard. The conversation also covers AI safety, why he sees Anthropic as resembling a Greek tragedy, German sociology and the human need for inefficiency."
+  }
+ ],
+ "practice": {
+  "id": "1212-p",
+  "type": "First principles",
+  "horizon": "year",
+  "minutes": 10,
+  "title": "Make the end user ask for you by name",
+  "prompt": "Pen and paper, 10 minutes. Your software is often chosen by an intermediary: an adviser recommends it to the businesses they serve, and soon an agent may pick it too. Step 1: write what the intermediary gains from recommending you and what they risk if you fail their client, in two lines each. Step 2: write what the end user would have to experience to ask for you by name, even when the intermediary suggests something else. Step 3: design one move in the spirit of Intel's co-op deal that makes the intermediary look good while your name reaches the end user. Name what you would measure to know it worked.",
+  "reveal": "The intermediary gains a smoother job, fewer errors and a reason to look competent to their clients; they risk their own reputation if you fail. The end user asks for you by name only if they feel a specific benefit they can describe, such as a task that used to take a day now taking minutes, and they can tell it came from you. A co-op style move: give intermediaries something branded that makes their own service better, such as a client-facing status view or report that carries both their name and yours, and pay for part of their client communication when it features you. Measure the share of new customers who name you before the intermediary does, and the retention gap between end users who chose you and those who were assigned you."
+ },
+ "cuts": [
+  {
+   "title": "Who Captures the Economic Value?",
+   "source": "Polymath Investor",
+   "reason": "Queued: three sharp investing mental models on replacement cycles and operating leverage, held because this weekend's investing slot went to the AI bottleneck listen."
+  },
+  {
+   "title": "How Expropriation Is Creating a New Age of State Capitalism",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "A 50-minute history of state seizures of property, further from how markets and companies work than today's economics pick."
+  },
+  {
+   "title": "Margaret Cavendish",
+   "source": "In Our Time (BBC Radio 4)",
+   "reason": "More literature and philosophy than how things work."
+  },
+  {
+   "title": "Building the Apple Store with Steve Jobs | Ron Johnson",
+   "source": "The Knowledge Project",
+   "reason": "76 minutes on retail design, still too long next to a one-hour weekend listen."
+  },
+  {
+   "title": "The Chips at the Center of Everything",
+   "source": "Hard Fork",
+   "reason": "A news episode on chips that will date within weeks."
+  }
+ ]
+}

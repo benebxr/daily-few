@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-13",
+ "thesis": "See how a price index is built, and find the moats AI cannot copy.",
+ "scanned": 125,
+ "sourcesScanned": 59,
+ "picks": [
+  {
+   "id": "1213-moats",
+   "title": "Stand Out in the Sea of AI Sameness",
+   "source": "GTM Strategist",
+   "author": "Maja Voje",
+   "url": "https://knowledge.gtmstrategist.com/p/differentiate-b2b-product-ai",
+   "published": "2026-12-11",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 10,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Strategy and positioning",
+   "score": 61,
+   "why": "When building software gets cheap, the question a board asks shifts from 'is there demand' to 'what stops someone copying this over a weekend'. The useful part for a future general manager is the moat check: which moats AI weakened (speed, hidden components) and which it strengthened (network effects, compounding data, owned distribution, brand, ecosystems), plus a list of things that look like moats in a deck and are not. Caveat: the messaging-test section leans on synthetic personas and a small blind test, so read it as a source of questions, not evidence.",
+   "lookFor": [
+    "Which two moats in your business would a well-funded competitor find most expensive to rebuild, and do they get deeper every time your team does the work?",
+    "Which items in your last strategy deck were results of a moat, such as revenue or awareness, rather than moats?",
+    "In the five-step narrative, what is the undeniable change your buyers face, said in their words?"
+   ],
+   "gist": "Voje argues that AI made building cheap and differentiation scarce, so the question is how expensive you make it for competitors to cross a moat, not whether one exists. Moats you do not control can vanish, novelty is not a moat, and moats stack, as in a company with ecosystem, habit and network-effect moats at once. She lists anti-patterns such as revenue, awareness, features and star employees, then walks through Andy Raskin's five-step strategic narrative and a messaging test that combines customer interviews with synthetic personas and validates with real buyers."
+  },
+  {
+   "id": "1213-prices",
+   "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+   "source": "Odd Lots (Bloomberg)",
+   "author": "Joe Weisenthal and Tracy Alloway with Anna Wong",
+   "url": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+   "spotifyUrl": "https://open.spotify.com/episode/35vpNmgchRMSy8WtAnnhQ4",
+   "published": "2026-12-10",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 44,
+   "track": "personal",
+   "domain": "Investing and economics",
+   "score": 63,
+   "why": "A Sunday listen on how a number everyone quotes is actually made: which prices go into an inflation index, how they are weighted, and why adjusting for quality is the hardest part. It is also a lesson in measurement you can reuse at work, since any index only redistributes or weights what you feed it. Caveat: the index launched last month and its readings will move, so listen for the method, not the latest figure; a search confirmed the launch and found nothing that contradicts it.",
+   "lookFor": [
+    "Which alternative data sources does the team use, and what bias could each one bring into the index?",
+    "What is the hedonics problem, and why is quality adjustment the place where reasonable people disagree?",
+    "Where does the new index differ from the official reading, and what would make you trust one over the other?"
+   ],
+   "gist": "From the show notes: Bloomberg Economics, led by chief US economist Anna Wong, launched the Bloomberg Price Project last month, an inflation index built from alternative data such as USDA surveys, vehicle transactions, rental listings and software and hardware purchases. It aims to show which parts of the economy are running hot and which are cooling. Recorded ahead of the official CPI release, the episode covers how the index was built, how it compares with CPI, the puzzle of hedonic quality adjustment and the situation at the Bureau of Labor Statistics."
+  }
+ ],
+ "practice": {
+  "id": "1213-p",
+  "type": "Mental math",
+  "horizon": "now",
+  "minutes": 10,
+  "title": "Phase an annual plan without changing the total",
+  "prompt": "Pen and paper, 10 minutes, no calculator. Your annual plan has 12,000 first purchases. A seasonal index, averaging 1.0, spreads them across months: Jan 1.1, Feb 0.7, Mar 1.0, Apr 0.9, May 0.9, Jun 0.8, Jul 0.7, Aug 0.7, Sep 1.2, Oct 1.3, Nov 1.4, Dec 1.3. (a) Check that the index sums to 12 and give the monthly plan for October. (b) What share of the year falls in September to December? (c) If September comes in at 1.0 instead of 1.2 and the gap is never recovered, how far does the year miss, in units and percent? (d) If the whole September to December stretch lands 15 percent below plan, what is the year? (e) A colleague measured 700 purchases in July and wants to use 700 as the monthly base before applying the index. What goes wrong?",
+  "reveal": "(a) 1.1+0.7+1.0+0.9+0.9+0.8+0.7+0.7+1.2+1.3+1.4+1.3 = 12.0, so each index point is 1,000 purchases; October is 1,300. (b) 1,200+1,300+1,400+1,300 = 5,200, which is 5,200/12,000 = about 43 percent of the year in four months. (c) 200 short: 11,800, about 1.7 percent below plan. (d) 15 percent of 5,200 is 780, so the year lands at 11,220, 6.5 percent below plan; a late or weak autumn hurts four times more than a weak month. (e) July already carries an index of 0.7, so 700 is the seasonal low, not the average. The right base is 700/0.7 = 1,000. Using 700 and applying the index again counts the weakness twice and understates the year by 30 percent (8,400 instead of 12,000)."
+ },
+ "cuts": [
+  {
+   "title": "Who Captures the Economic Value?",
+   "source": "Polymath Investor",
+   "reason": "Queued: still a strong investing read, held because the weekend already carries one personal-track pick per day."
+  },
+  {
+   "title": "When Someone Gets Defensive, Do This",
+   "source": "The Jefferson Fisher Podcast",
+   "reason": "Listener questions about personal relationships, too basic for leading senior people."
+  },
+  {
+   "title": "How AI Changes the P&L - Part 2 of 3",
+   "source": "Mostly Metrics",
+   "reason": "Repeats the usage-pricing lesson served earlier this week."
+  },
+  {
+   "title": "Innovation Summit 2026: IDEO's Mike Peng on How to Lead Innovation",
+   "source": "HBR IdeaCast",
+   "reason": "A conference talk on innovation culture with little an operator could act on this month."
+  },
+  {
+   "title": "TLDR: How to get what you want at work",
+   "source": "Worklife with Molly Graham",
+   "reason": "A 59-minute recap of a series rather than new material."
+  }
+ ]
+}
