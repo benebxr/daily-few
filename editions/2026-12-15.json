@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-15",
+ "thesis": "Own a mistake before the story owns you, and win the middle of the funnel.",
+ "scanned": 125,
+ "sourcesScanned": 60,
+ "picks": [
+  {
+   "id": "1215-fault",
+   "title": "What to Say When It's Your Fault",
+   "source": "SPEAK LIKE A CEO",
+   "author": "Oliver Aust",
+   "url": "https://podcasts.apple.com/us/podcast/what-to-say-when-its-your-fault/id1441419535?i=1000806581273",
+   "published": "2026-12-09",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 20,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Executive communication",
+   "score": 66,
+   "why": "Sooner or later you have to correct a number or a claim you already put in front of your CEO or board. This short episode gives a crisis communicator's checklist for that moment: say it early, own it, and say what changes. Caveat: the examples are corporate crises, so you translate them to a wrong figure on a slide; the framework is simple, and its value is in using it as a check before you speak. No verified Spotify link was found, so search the exact title in the app.",
+   "lookFor": [
+    "Which of deny, diminish and deflect do you slip into when your own number turns out wrong?",
+    "What would your holding statement be if you only knew half the facts today?",
+    "Who has to hear a correction first, and why does he argue for telling everyone else at the same time?"
+   ],
+   "gist": "Aust's formula is event plus reaction equals outcome: you cannot change what happened, only how you respond, and speed matters because a crisis is an evolving story where the question is who becomes the villain. He gives three steps for the first hour (evaluate facts and the story people tell, plan what to say and do, draft a holding statement) and warns against copied boilerplate. The three things to avoid are deny, diminish and deflect; the three to do are acknowledge, accountability and act, including what prevents a repeat. He blames bad responses on legal caution and on the fight, flight or freeze reflex, and recommends agreeing response lines before a crisis."
+  },
+  {
+   "id": "1215-aibuyer",
+   "title": "The B2B buyer journey with AI",
+   "source": "Growth Unhinged",
+   "author": "Kyle Poyar",
+   "url": "https://www.growthunhinged.com/p/the-b2b-buyer-journey-with-ai",
+   "published": "2026-11-18",
+   "shelf": "fast",
+   "mode": "read",
+   "minutes": 7,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Channel portfolio",
+   "score": 64,
+   "why": "If AI search is one of the channels you expect to carry growth next year, you need to know where in the buying process it actually acts. This piece classifies about 27,000 real buyer prompts about software and finds most of them in the middle of the funnel, where buyers compare and pressure-test a shortlist. Caveats: the prompt data comes from a vendor that sells AI-search tracking, the categories are mostly horizontal software, and the paid bonus section is locked; a search found no newer study that contradicts it, and an earlier buyer survey points the same way.",
+   "lookFor": [
+    "If most prompts sit mid-funnel, which of your pages and claims does an assistant need in order to recommend you over a named competitor?",
+    "What does tracking your rank in AI recommendations tell you that mention counts do not?",
+    "Which questions from your sales calls should become evaluation pages first?"
+   ],
+   "gist": "Poyar analyses 27,374 English-language buying prompts from a consumer panel dataset across six software categories. 57 percent are mid-funnel comparisons and evaluations, against about 15 percent top-of-funnel and 8 percent bottom-of-funnel, so he calls the shape a diamond; pricing, functional fit and compatibility are the most common concerns, and nearly 15 percent of commercial prompts ask directly for a recommendation, which buyers then test against their own criteria. His advice: create demand outside AI, write persona, industry and use-case pages for evaluation, keep the product description consistent everywhere, track rank in recommendations, and check that AI answers about your pricing and integrations are correct."
+  }
+ ],
+ "practice": {
+  "id": "1215-p",
+  "type": "Teach-back",
+  "horizon": "year",
+  "minutes": 10,
+  "title": "Teach the diamond funnel in three minutes",
+  "prompt": "Pen and paper, 10 minutes. You are briefing the person who owns AI search in your team. Step 1: in five sentences, explain why AI assistants act mostly in the middle of the buying process, using the diamond shape from today's read. Step 2: name the two things that change in how you measure the channel. Step 3: name one page or claim you would fix first and why. Step 4: read it aloud and cut every sentence that a listener would not repeat to a colleague.",
+  "reveal": "A tight version: buyers already know they need a tool when they ask an assistant, so most prompts compare named options and test them on price, fit and integrations; the assistant builds the shortlist and buyers check it. So the job is to be recommended and to survive the check: specific evaluation pages and consistent, correct facts about pricing and integrations. Measurement changes in two ways: track your rank when an assistant recommends tools in your category, not just how often you are mentioned, and measure it per product or use case rather than for the brand as a whole. The first fix is usually whatever an assistant currently gets wrong about your pricing or integrations, because a wrong fact loses the buyer at the check."
+ },
+ "cuts": [
+  {
+   "title": "Growth Is Worth 5x Profits",
+   "source": "Mostly Metrics",
+   "reason": "A sharp read on the changing mix inside the Rule of 40, left out because it is already in your reading this week."
+  },
+  {
+   "title": "A Procurement Crash Course with Datadog's Michelle Vita",
+   "source": "Run the Numbers",
+   "reason": "A clear tour of the buying side, 55 minutes and further from a revenue leader's week."
+  },
+  {
+   "title": "SaaStr 889: It Took Us 1,600 Hours to Build 10K. Now it runs go-to-market, finance, and sales. (The Agents #20)",
+   "source": "The Official SaaStr Podcast",
+   "reason": "Over an hour on one company's agent stack, describing tools in their current state more than a principle."
+  },
+  {
+   "title": "When Someone Gets Defensive, Do This",
+   "source": "The Jefferson Fisher Podcast",
+   "reason": "Useful moves for defensive conversations, but the examples are personal relationships rather than work."
+  },
+  {
+   "title": "Lina Khan on the Right Way to Regulate AI",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "Queued: a personal-track listen on economics and regulation, better placed in a weekend edition."
+  }
+ ]
+}

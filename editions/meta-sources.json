@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11",
- "window": "cumulative since 16.09.2026; last sweep 11.12.2026",
+ "updated": "2026-12-14",
+ "window": "cumulative since 16.09.2026; last sweep 14.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 797,
+   "scanned": 807,
    "picked": 22
   },
   {
    "name": "MKT1 Newsletter",
-   "scanned": 12,
+   "scanned": 18,
    "picked": 3
   },
   {
@@ -39,7 +39,7 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 118,
+   "scanned": 121,
    "picked": 6
   },
   {
@@ -54,7 +54,7 @@
   },
   {
    "name": "GTM Strategist",
-   "scanned": 19,
+   "scanned": 25,
    "picked": 4
   },
   {
@@ -114,17 +114,17 @@
   },
   {
    "name": "Growth Unhinged",
-   "scanned": 29,
-   "picked": 7
+   "scanned": 35,
+   "picked": 8
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 69,
+   "scanned": 70,
    "picked": 4
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 67,
+   "scanned": 68,
    "picked": 2
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "name": "Masters of Scale",
-   "scanned": 185,
+   "scanned": 188,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 62,
+   "scanned": 63,
    "picked": 16
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 217,
+   "scanned": 221,
    "picked": 19
   },
   {
@@ -239,7 +239,7 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 226,
+   "scanned": 231,
    "picked": 9
   },
   {
@@ -269,12 +269,12 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 321,
+   "scanned": 327,
    "picked": 1
   },
   {
    "name": "Coaching Real Leaders",
-   "scanned": 29,
+   "scanned": 31,
    "picked": 0
   },
   {
@@ -344,7 +344,7 @@
   },
   {
    "name": "Kassenzone",
-   "scanned": 12,
+   "scanned": 14,
    "picked": 1
   },
   {
@@ -354,23 +354,23 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 356,
+   "scanned": 362,
    "picked": 0
   },
   {
    "name": "At The Table with Patrick Lencioni",
-   "scanned": 18,
+   "scanned": 19,
    "picked": 0
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 83,
+   "scanned": 85,
    "picked": 0
   },
   {
    "name": "SPEAK LIKE A CEO",
-   "scanned": 41,
-   "picked": 2
+   "scanned": 42,
+   "picked": 3
   },
   {
    "name": "Robotics Insider",
@@ -439,7 +439,7 @@
   },
   {
    "name": "Elena Verna",
-   "scanned": 9,
+   "scanned": 15,
    "picked": 0
   },
   {
@@ -580,6 +580,11 @@
   {
    "name": "Reid Hoffman",
    "scanned": 1,
+   "picked": 0
+  },
+  {
+   "name": "Gmail newsletters (other senders)",
+   "scanned": 20,
    "picked": 0
   }
  ]

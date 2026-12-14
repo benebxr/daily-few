@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -36,7 +36,10 @@
   "Getting a board to approve a budget frame while the detailed P&L is still moving, and understanding how investors read adjustments in adjusted EBITDA",
   "Turning demand signals into a weekly loop of content, search and sales actions, with a rule for stopping topics that do not move, and running a time-boxed AI-search sprint with risk-based, AI-assisted content approval",
   "Modelling seasonality, holidays and a later demand wave into a growth plan without changing the annual totals, answering a board that doubts the wave profile, and finding early indicators for a back-loaded year",
-  "Go-to-market around a regulatory deadline: correcting your own compliance claims, qualifier quizzes that feed segments, group onboarding tested against one-to-one setup, and product-led loops through transactional mail that respect advertising and data-processing law"
+  "Go-to-market around a regulatory deadline: correcting your own compliance claims, qualifier quizzes that feed segments, group onboarding tested against one-to-one setup, and product-led loops through transactional mail that respect advertising and data-processing law",
+  "Running a weekly management review of topline, initiatives and costs against plan, with status confirmed by the owners",
+  "Testing several paid channels in parallel for a low-volume, demo-led B2B product: stop rules, leading indicators and working with an agency that recommends a narrower setup",
+  "Bringing a prototype to a product team as input for discovery, and deciding which internal agents and dashboards to retire"
  ],
  "personal": [
   "Science and how things work",
