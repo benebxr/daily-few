@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14",
- "window": "cumulative since 16.09.2026; last sweep 14.12.2026",
+ "updated": "2026-12-15",
+ "window": "cumulative since 16.09.2026; last sweep 15.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 807,
+   "scanned": 819,
    "picked": 22
   },
   {
@@ -39,7 +39,7 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 121,
+   "scanned": 125,
    "picked": 6
   },
   {
@@ -124,8 +124,8 @@
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 68,
-   "picked": 2
+   "scanned": 70,
+   "picked": 3
   },
   {
    "name": "EconTalk",
@@ -139,7 +139,7 @@
   },
   {
    "name": "Masters of Scale",
-   "scanned": 188,
+   "scanned": 192,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 63,
+   "scanned": 64,
    "picked": 16
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 221,
+   "scanned": 226,
    "picked": 19
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 231,
+   "scanned": 236,
    "picked": 9
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 86,
+   "scanned": 89,
    "picked": 7
   },
   {
@@ -269,12 +269,12 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 327,
+   "scanned": 333,
    "picked": 1
   },
   {
    "name": "Coaching Real Leaders",
-   "scanned": 31,
+   "scanned": 33,
    "picked": 0
   },
   {
@@ -354,12 +354,12 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 362,
+   "scanned": 368,
    "picked": 0
   },
   {
    "name": "At The Table with Patrick Lencioni",
-   "scanned": 19,
+   "scanned": 20,
    "picked": 0
   },
   {
@@ -586,6 +586,11 @@
    "name": "Gmail newsletters (other senders)",
    "scanned": 20,
    "picked": 0
+  },
+  {
+   "name": "AFP (Association for Financial Professionals)",
+   "scanned": 1,
+   "picked": 1
   }
  ]
 }

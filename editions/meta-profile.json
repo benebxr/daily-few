@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -14,7 +14,7 @@
   "After a referral programme's soft launch: verifying the live flow, privacy by design in referral flows, asking at moments of customer success, abuse controls, and reading the effect without a control group",
   "Rolling out a new commission model, making a direct closing question standard in setup calls, separating correlation from cause in call analysis, and discount governance before a demand spike, while moving the purchase path to self-serve with sales stepping in only where it fails",
   "Operational readiness for a regulation-driven demand spike: conversion lag versus capacity limits, lifecycle messaging audits, escalation triggers and a CRM with one record per customer",
-  "Correcting your own number in front of the CEO, reading calendar ratios against cohort conversion during a demand spike, and reading a promotion week without mistaking pulled-forward demand for better conversion",
+  "Correcting your own number in front of the CEO, reporting strong growth and a flattening trend together, reading calendar ratios against cohort conversion during a demand spike, and separating deadline demand from discount demand",
   "Structuring churn by customer-lifecycle moment, presenting downgrades as the planned outlet of a price increase, setting individual retention targets on controllable impact measured against control groups, and telling a board the retention story without overclaiming",
   "Board chapters that separate market demand from the effect of management's own measures, with early results shown as ranges with named assumptions",
   "Checking every board claim against the evidence before the deck goes out: like-for-like calendar windows for promotion weeks and dropping claims the data does not carry",
@@ -25,7 +25,7 @@
   "Free-to-paid conversion: reverse trials, activation in the first two weeks and paid entry tiers",
   "Turning aggregated product data into a press story around a regulatory deadline",
   "Pipeline hygiene and forecast commits in a demo-led B2B sale, plan-versus-actual bridges by volume and deal size, and a monthly pipeline report a board can rely on",
-  "Technology partnerships with ERP vendors: from a listing to referrals and co-selling, and leading the first conversation without giving away terms",
+  "Building a partner channel for a second product: shop systems, ERP vendors and carriers, from a listing to referrals and co-selling, with the commission frame settled before the first outreach",
   "Scoping the first version of a partner portal by its effect on new customers rather than by process steps, with partner tiers fitted to the real distribution",
   "Channel portfolio: measurable partner channels, referral and AI search after their tests",
   "Growing a personal multi-agent system into a strategic partner for a commercial team: least-privilege tool access, approval per task or by checklist, quality-gated rollout, and limits on the work agents create for their owner",
@@ -38,8 +38,8 @@
   "Modelling seasonality, holidays and a later demand wave into a growth plan without changing the annual totals, answering a board that doubts the wave profile, and finding early indicators for a back-loaded year",
   "Go-to-market around a regulatory deadline: correcting your own compliance claims, qualifier quizzes that feed segments, group onboarding tested against one-to-one setup, and product-led loops through transactional mail that respect advertising and data-processing law",
   "Running a weekly management review of topline, initiatives and costs against plan, with status confirmed by the owners",
-  "Testing several paid channels in parallel for a low-volume, demo-led B2B product: stop rules, leading indicators and working with an agency that recommends a narrower setup",
-  "Bringing a prototype to a product team as input for discovery, and deciding which internal agents and dashboards to retire"
+  "Testing several paid channels in parallel for a low-volume, demo-led B2B product: stop rules, leading indicators and defining a positive trend before the test starts",
+  "Bringing a prototype to a product team as input for discovery, weighing quick wins against a larger rebuild, and deciding which internal agents and dashboards to retire"
  ],
  "personal": [
   "Science and how things work",

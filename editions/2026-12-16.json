@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-16",
+ "thesis": "Count outcomes as well as output, and score your own forecasts.",
+ "scanned": 112,
+ "sourcesScanned": 62,
+ "picks": [
+  {
+   "id": "1216-patton",
+   "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+   "source": "Lenny's Podcast",
+   "author": "Lenny Rachitsky with Jeff Patton",
+   "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+   "spotifyUrl": "https://open.spotify.com/episode/5W8qb1ZDbJWNjkizFGKPdY",
+   "published": "2026-12-13",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 34,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Team steering",
+   "score": 66,
+   "why": "If you steer a team by what it ships each week, you need a clear line between output, the outcome it should cause and the business impact you report upward. Patton, author of User Story Mapping, draws that line and warns that AI mostly lets teams ship the wrong thing faster. Listen to the first 34 minutes, up to the Agile versus waterfall chapter; the rest is story mapping and Q&A. Caveat: the examples are product teams, so you translate them to a go-to-market team, and the full transcript is paywalled, so the gist below rests on the published chapter list and press coverage.",
+   "lookFor": [
+    "Which of your team's weekly counts are output, and which outcome is each one supposed to move?",
+    "What are the two things he looks for in a good team, and would your team pass?",
+    "Where does AI in your own workflow make it cheaper to ship something nobody checked with a customer?"
+   ],
+   "gist": "Patton argues that the fundamentals of building products have not changed and that AI often lets teams do dumb things faster: building got cheap, choosing the right problem did not. He describes many teams as feature factories that take orders like waiters, against teams that talk to users regularly and separate output, outcome and business impact. He also covers the risks of AI tools that synthesise customer data, common mistakes when building with AI and what he looks for in strong product people."
+  },
+  {
+   "id": "1216-forecast",
+   "title": "Your Forecast Does Not Have a Score. It Should.",
+   "source": "AFP (Association for Financial Professionals)",
+   "author": "Jason Brisbane",
+   "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/your-forecast-does-not-have-a-score-it-should",
+   "published": "2026-04-28",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 8,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Forecasting",
+   "score": 61,
+   "why": "Once a plan is approved, your credibility with a board rests on how often your forecast lands and whether it misses in the same direction. This short piece proposes scoring every forecast line on accuracy, bias, volatility and persistence, so you see where your numbers are fragile before someone else does. Caveats: the author runs a forecasting software company and promotes his own score, the formulas and weights are not published, and the survey figure comes from the publisher's own benchmarking survey; take the four dimensions and the habit, and build the score yourself.",
+   "lookFor": [
+    "Which of your forecast lines have missed in the same direction three months running?",
+    "Why does he argue that accuracy alone invites sandbagging?",
+    "How would you show a full-year number as a range with a probability, and which assumptions would you name next to it?"
+   ],
+   "gist": "Brisbane cites the 2026 AFP FP&A benchmarking survey: only 14 percent of finance teams formally track forecast accuracy. He proposes a 0-100 score per line item, lower is better, built from four parts: average deviation from actuals, bias (errors that run consistently high or low), volatility of the error and persistence (whether the same errors repeat). He needs at least six paired forecast-versus-actual periods, tracks the score as a trend, re-baselines after a restructure and argues for reporting forecasts as ranges with a probability instead of single points, as polls and clinical trials do."
+  }
+ ],
+ "practice": {
+  "id": "1216-p",
+  "type": "Argument",
+  "horizon": "now",
+  "minutes": 12,
+  "title": "Defend counting output, then let Patton attack it",
+  "prompt": "Pen and paper, 12 minutes. Your team's weekly meeting counts shipped actions, and the result you report upward moves only weeks later. Step 1: write the three strongest arguments for steering by shipped output in a fast quarter. Step 2: write Patton's strongest counter-argument in two sentences, using output, outcome and impact. Step 3: write one rule for the meeting that keeps the speed of counting output but forces the outcome question. Step 4: name the one number that would tell you in four weeks that your rule was wrong.",
+  "reveal": "For output: it is visible every week, it is fully under the team's control, and it creates pace while results lag. Patton's counter: output is only a bet on an outcome, so a team that counts output can ship a lot and change nothing, and AI makes that cheaper. A workable rule: every shipped action is logged with the outcome it is meant to move and the date you expect to see it, and every month you drop the action types whose outcomes never moved. The test number is the share of shipped actions whose named outcome actually moved after the expected lag; if it stays near zero after a month, you are counting activity, and the rule needs a harder cut."
+ },
+ "cuts": [
+  {
+   "title": "The Profit Whale: The Coolest Contribution Margin Analysis You'll Find",
+   "source": "Mostly Metrics",
+   "reason": "A sharp written version of the profit-by-customer chart, left out because the same lesson was served as a podcast in November."
+  },
+  {
+   "title": "How Chatbots Can Build Brand Loyalty - or Break It",
+   "source": "HBR IdeaCast",
+   "reason": "Useful design roles for customer-facing bots, but mostly consumer examples and little measured evidence on loyalty."
+  },
+  {
+   "title": "Is the ERP Dying? What Usage-Based Pricing Means for Your Ledger",
+   "source": "Run the Numbers",
+   "reason": "Covers much of the same ground as last week's episode on usage-based pricing and finance."
+  },
+  {
+   "title": "How to answer 'Are we on track?' when the variance isn't the full story",
+   "source": "Fathom",
+   "reason": "The split between timing and structural variances is sound, but most of the piece sells the vendor's reporting features."
+  },
+  {
+   "title": "Why, When, and How to add Sales to your Product-Led Growth motion",
+   "source": "Elena's Growth Scoop",
+   "reason": "Strong triggers for adding sales to self-serve, but the substance sits behind a paywall."
+  },
+  {
+   "title": "Lina Khan on the Right Way to Regulate AI",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "Queued: a personal-track listen on economics and regulation, still held for the weekend edition."
+  }
+ ]
+}
