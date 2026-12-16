@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15",
- "window": "cumulative since 16.09.2026; last sweep 15.12.2026",
+ "updated": "2026-12-16",
+ "window": "cumulative since 16.09.2026; last sweep 16.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 819,
+   "scanned": 821,
    "picked": 22
   },
   {
@@ -24,12 +24,12 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 128,
+   "scanned": 130,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 131,
+   "scanned": 133,
    "picked": 0
   },
   {
@@ -39,17 +39,17 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 125,
+   "scanned": 127,
    "picked": 6
   },
   {
    "name": "Big Think",
-   "scanned": 44,
+   "scanned": 45,
    "picked": 0
   },
   {
    "name": "The Diff",
-   "scanned": 27,
+   "scanned": 28,
    "picked": 0
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "name": "The Pragmatic Engineer",
-   "scanned": 28,
+   "scanned": 29,
    "picked": 0
   },
   {
@@ -104,7 +104,7 @@
   },
   {
    "name": "Elena's Growth Scoop",
-   "scanned": 17,
+   "scanned": 18,
    "picked": 4
   },
   {
@@ -114,22 +114,22 @@
   },
   {
    "name": "Growth Unhinged",
-   "scanned": 35,
-   "picked": 8
+   "scanned": 36,
+   "picked": 9
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 70,
+   "scanned": 71,
    "picked": 4
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 70,
+   "scanned": 72,
    "picked": 3
   },
   {
    "name": "EconTalk",
-   "scanned": 78,
+   "scanned": 79,
    "picked": 2
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "name": "Masters of Scale",
-   "scanned": 192,
+   "scanned": 195,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 64,
+   "scanned": 65,
    "picked": 16
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 226,
+   "scanned": 229,
    "picked": 19
   },
   {
@@ -204,7 +204,7 @@
   },
   {
    "name": "Worklife with Molly Graham",
-   "scanned": 68,
+   "scanned": 69,
    "picked": 3
   },
   {
@@ -244,7 +244,7 @@
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 89,
+   "scanned": 91,
    "picked": 7
   },
   {
@@ -259,17 +259,17 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 108,
+   "scanned": 109,
    "picked": 0
   },
   {
    "name": "Sean Carroll's Mindscape",
-   "scanned": 48,
+   "scanned": 49,
    "picked": 0
   },
   {
    "name": "Prof G Markets",
-   "scanned": 333,
+   "scanned": 340,
    "picked": 1
   },
   {
@@ -279,7 +279,7 @@
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 52,
+   "scanned": 53,
    "picked": 1
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 63,
+   "scanned": 64,
    "picked": 0
   },
   {
@@ -304,7 +304,7 @@
   },
   {
    "name": "Product Growth (Aakash Gupta)",
-   "scanned": 6,
+   "scanned": 7,
    "picked": 0
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 368,
+   "scanned": 383,
    "picked": 0
   },
   {
@@ -364,12 +364,12 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 85,
+   "scanned": 87,
    "picked": 0
   },
   {
    "name": "SPEAK LIKE A CEO",
-   "scanned": 42,
+   "scanned": 43,
    "picked": 3
   },
   {
@@ -409,7 +409,7 @@
   },
   {
    "name": "Kassenzone CEO Interviews",
-   "scanned": 35,
+   "scanned": 36,
    "picked": 0
   },
   {
@@ -454,7 +454,7 @@
   },
   {
    "name": "In Our Time (BBC Radio 4)",
-   "scanned": 18,
+   "scanned": 20,
    "picked": 0
   },
   {
@@ -559,7 +559,7 @@
   },
   {
    "name": "At Work with The Ready",
-   "scanned": 19,
+   "scanned": 20,
    "picked": 3
   },
   {
@@ -569,8 +569,8 @@
   },
   {
    "name": "The SaaSiest Podcast",
-   "scanned": 9,
-   "picked": 3
+   "scanned": 10,
+   "picked": 4
   },
   {
    "name": "Pragmatic Engineer",
@@ -591,6 +591,16 @@
    "name": "AFP (Association for Financial Professionals)",
    "scanned": 1,
    "picked": 1
+  },
+  {
+   "name": "Genesys Growth",
+   "scanned": 1,
+   "picked": 0
+  },
+  {
+   "name": "Odd Lots (Bloomberg)",
+   "scanned": 4,
+   "picked": 0
   }
  ]
 }

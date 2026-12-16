@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-17",
+ "thesis": "Make AI change your decisions, and not only your output.",
+ "scanned": 75,
+ "sourcesScanned": 50,
+ "picks": [
+  {
+   "id": "1217-aibrain",
+   "title": "220. Kevin McIntyre, CEO, Leadfeeder - How to build your own CEO AI brain",
+   "source": "The SaaSiest Podcast",
+   "author": "SaaSiest with Kevin McIntyre",
+   "url": "https://saasnordic.podbean.com/e/220-kevin-mcintyre-ceo-of-leadfeeder-how-to-build-your-own-ceo-ai-brain/",
+   "spotifyUrl": "https://open.spotify.com/episode/0wETMksVYVD0nccgZGw1EB",
+   "published": "2026-12-16",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 57,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "AI operating model",
+   "score": 71,
+   "why": "If you run your own agent system as a thinking partner, the hard questions are where it stops, how it stays portable across models and what it changes for the people around you. A non-technical software CEO walks through the five building blocks of his own setup, how he answers board requests and analyses performance without a BI team, and where he draws the line between decision support and judgement. Caveat: this is one executive's setup, described the day after release, with no outside evidence on results; the model and tool details will age within months, so listen for the structure and the boundaries.",
+   "lookFor": [
+    "Which of his five building blocks does your own setup lack, and which one does it overbuild?",
+    "How does he keep context and memory independent of a single model provider?",
+    "Where does he say human judgement stays, and what does that do to the jobs of his finance lead and analysts?"
+   ],
+   "gist": "McIntyre, CEO of a sales-intelligence software company with about 6,000 paying customers, describes the CEO AI brain he built without a technical background. He covers its five building blocks, how he manages context, memory and connectivity without depending on one model, and which tasks he now handles alone that used to need a team, such as answering complex board requests within hours and analysing business performance in minutes. He also discusses how the setup changes the roles of his CFO, business analysts and executive team, and where AI-powered decision support ends and human judgement begins."
+  },
+  {
+   "id": "1217-selfdriving",
+   "title": "Self-Driving GTM: The 2026 AI for GTM Report",
+   "source": "Growth Unhinged",
+   "author": "Kyle Poyar with Maja Voje",
+   "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+   "published": "2026-12-16",
+   "shelf": "fast",
+   "mode": "read",
+   "minutes": 10,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Channel experiments",
+   "score": 66,
+   "why": "When you shift budget toward newer channels, the quality of your weekly experiment loop decides how fast a channel proves itself or gets cut. This report separates teams that bolt AI onto old processes from teams that build plays which run and improve themselves, and its three free workflows show the loop in detail: a keyword registry fed from sales calls with weekly measurement, intent-routed outbound with human approval, and self-updating battlecards. Caveats: the survey data comes from the authors' own September survey, the company results are self-reported by the contributors, and the full report with all 27 workflows is paywalled; read the free part up to the third workflow.",
+   "lookFor": [
+    "Why do most respondents see more output from AI but not more pipeline, and which link in the chain breaks?",
+    "In the share-of-voice workflow, which decisions does the agent make alone and which need a human?",
+    "On the five-level scale from exploratory to self-improving, where does your team sit, and what is the one step to the next level?"
+   ],
+   "gist": "Based on a survey of 300 software GTM leaders, more than 70 percent now report a boost from AI, up from under half a year earlier, but the gains show up as productivity and speed, while AI-generated outreach at volume lowered reply rates and pipeline did not grow in step. AI spend rose sharply and is partly funded by cuts to marketing headcount and agency spend. Most teams sit in the middle of a five-level maturity scale, automating existing workflows; the authors argue the frontier is plays that run themselves and improve over time. Three workflows illustrate it: a version-controlled keyword registry updated weekly from sales calls that raised experiment velocity from a few per month to 20 per week, intent-based outbound with a human approving each send, and battlecards that update weekly from calls and competitor changes."
+  }
+ ],
+ "practice": {
+  "id": "1217-p",
+  "type": "First principles",
+  "horizon": "year",
+  "minutes": 12,
+  "title": "Why more AI output did not become more pipeline",
+  "prompt": "Pen and paper, 12 minutes. Your team uses AI every day, output per person is clearly up, and qualified pipeline is flat. Step 1: write the chain from one hour saved to one extra qualified opportunity, in four or five links. Step 2: mark each link that AI actually changed and each link it left untouched. Step 3: pick one new channel you are testing and redesign it as a loop that improves itself: what signal comes in, what action follows, how often you measure, what the system may change on its own and what a person must approve. Step 4: write the one result after four weeks that would make you stop the loop.",
+  "reveal": "One version of the chain: hour saved, hour spent on a specific activity, that activity reaches more buyers with real intent, those buyers respond, a response becomes a qualified opportunity. AI mostly changes the first two links (time and volume) and leaves the last three alone, which is why the survey shows more output and flat pipeline, and why volume outreach even lowered reply rates. The gain comes when AI changes the input, meaning what you choose to do: the share-of-voice workflow picks keywords from what buyers say on calls and measures weekly. A sound loop measures weekly, lets the system add and rank candidates on its own, and keeps deletions, spend changes and customer-facing copy behind a human approval. A fair stop rule: after four weekly cycles the measured outcome of the channel has not moved more than your baseline noise, so the loop is producing activity."
+ },
+ "cuts": [
+  {
+   "title": "How Calendly built a $3 billion business on its own terms",
+   "source": "Masters of Scale",
+   "reason": "A founder story about betting his savings and building outside the usual playbook, with little operating detail an advanced operator can use."
+  },
+  {
+   "title": "SaaStr 889: It Took Us 1,600 Hours to Build 10K. Now it runs go-to-market, finance, and sales. (The Agents #20)",
+   "source": "The Official SaaStr Podcast",
+   "reason": "Covers the same ground as today's CEO AI brain episode at 65 minutes, from one company's agent stack."
+  },
+  {
+   "title": "The machines are here. Can we be more human at work now?",
+   "source": "Elena's Growth Scoop",
+   "reason": "A sharp opinion list against corporate theater, with little to act on beyond saying 'I don't know' and admitting mistakes, and owning a mistake was the lesson on 15 December."
+  },
+  {
+   "title": "A Procurement Crash Course with Datadog's Michelle Vita",
+   "source": "Run the Numbers",
+   "reason": "Solid on how large buyers run software purchasing, but off the current problems at 55 minutes."
+  },
+  {
+   "title": "65% of AI links to your website never mention your brand",
+   "source": "Genesys Growth",
+   "reason": "Judged from the subject and preview only: a single data claim on AI-search citations without a method you could check."
+  },
+  {
+   "title": "Lina Khan on the Right Way to Regulate AI",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "Queued: a personal-track listen on economics and regulation, still held for the weekend edition."
+  }
+ ]
+}
