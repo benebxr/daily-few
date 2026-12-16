@@ -239,7 +239,7 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 236,
+   "scanned": 240,
    "picked": 9
   },
   {
@@ -595,11 +595,6 @@
   {
    "name": "Genesys Growth",
    "scanned": 1,
-   "picked": 0
-  },
-  {
-   "name": "Odd Lots (Bloomberg)",
-   "scanned": 4,
    "picked": 0
   }
  ]
