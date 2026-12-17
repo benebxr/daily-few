@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-18",
+ "thesis": "Make the strategic bet explicit, and design for agent teams.",
+ "scanned": 82,
+ "sourcesScanned": 47,
+ "picks": [
+  {
+   "id": "1218-strategy",
+   "title": "Good strategy is getting harder to find",
+   "source": "The McKinsey Podcast",
+   "author": "Lucia Rahilly with Andy West, Tim Koller and Whitney Zimmerman",
+   "url": "https://omny.fm/shows/the-mckinsey-podcast/good-strategy-is-getting-harder-to-find",
+   "spotifyUrl": "https://open.spotify.com/episode/64j5lH6mGXoGIM4IuekiVC",
+   "published": "2026-12-17",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 25,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Strategy and the board",
+   "score": 65,
+   "why": "When a plan reaches its growth line partly through bets no initiative backs yet, the board will ask whether that is strategy or a gap filled from the top. Three of the authors of a new book on strategy and value, one of them a long-time author of the standard text on corporate valuation, discuss why bold, well-founded moves have become rarer and what separates them from plans that only extend last year. Caveats: the conversation promotes the authors' book, and the widening performance gap it cites is the firm's own analysis of large public companies.",
+   "lookFor": [
+    "What do they say keeps leaders from making the big moves that create lasting value, and which of those reasons applies to your plan?",
+    "How do they tie a strategic choice to value, and could you state your own boldest bet in that form?",
+    "What would a board need to see to believe a growth bet is a strategy and not a placeholder?"
+   ],
+   "gist": "According to the show notes, the performance gap between top companies and the rest has widened by 245 percent since the early 2000s, while fewer leaders get strategy right. The guests, coauthors of 'Strategy and Value: The Four Foundations That Drive Long-Term Performance', discuss what keeps leaders from making the bold strategic moves that create lasting value and what leaders can do differently to drive performance over the long run."
+  },
+  {
+   "id": "1218-agentteams",
+   "title": "Evidence from scaling agents at Anthropic",
+   "source": "The Anthropic Institute",
+   "author": "Zhengdong Wang, with Marina Favaro and Jack Clark",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "published": "2026-12-15",
+   "shelf": "fast",
+   "mode": "read",
+   "minutes": 15,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "AI-native organisation",
+   "score": 70,
+   "why": "If you will run an organisation where agents outnumber people, the design questions are how work splits across teams, what it costs to go faster and who checks the output. This report is the most detailed public account so far of one company working that way, and it is candid about the failure modes: an agent team that asked another agent for permission 61,435 times in a day and hired 11 more agents to handle its own paperwork. Caveats: an AI developer reports on its own use, many figures rest on the model's own estimates of task length and difficulty, and the setting is research and engineering; read sections 01 to 03 and 06 and skim the science tests.",
+   "lookFor": [
+    "What is the team scaling factor, and which of your team's recurring tasks would score near 0 and which near 1?",
+    "Why do the authors say message volume and merged code overstate productivity, and what would you measure instead?",
+    "Which controls do they put outside the agents' reach, and which would you need before letting agents act in your customer-facing systems?"
+   ],
+   "gist": "By October 2026 the company's main internal agent platform ran about 43,000 agents at once against about 5,300 employees, with 72 percent of agents working in teams of 10 or more, and the share of agent output spent on work that would take a person a workweek or more rose from about 4 to about 70 percent between March and October. In controlled tests, larger agent teams reach a result faster for little extra compute, which the authors capture as a team scaling factor between 0 and 1: a team four times as large with a factor of 0.5 is twice as fast. They also show where volume misleads, with self-generated bureaucracy and agent code changes surviving a month less often than human ones. Oversight grows with team size, so about a third of agent output now goes to agents checking work, while identity, sandboxes and outbound gateways stay outside the agents' control."
+  }
+ ],
+ "practice": {
+  "id": "1218-p",
+  "type": "Mental math",
+  "horizon": "career",
+  "minutes": 12,
+  "title": "What a bigger team buys you",
+  "prompt": "Pen and paper, no calculator, 12 minutes. Use the report's rule: a team k times as large is k to the power of the team scaling factor times as fast. A recurring analysis takes a team of 4 agents 8 hours, with a scaling factor of 0.5. Step 1: how long does it take with 16 agents, and with 64? Step 2: count the agent-hours in each case (agents times hours) and say what doubling the speed costs. Step 3: a task that is hard to split has a factor of 0.25. A team of 4 people takes 8 hours; how long would 16 people take, and how many person-hours is that? (The square root of 2 is about 1.41.) Step 4: name one change to how that task is cut up that would raise its factor.",
+  "reveal": "Step 1: 16 agents is 4 times the team, 4 to the power 0.5 is 2, so 4 hours; 64 agents is 16 times the team, 16 to the power 0.5 is 4, so 2 hours. Step 2: 4 x 8 = 32 agent-hours, 16 x 4 = 64, 64 x 2 = 128: at a factor of 0.5 every doubling of speed doubles the cost, so speed is worth buying only when the result is worth more early. Step 3: 4 to the power 0.25 is the square root of 2, about 1.41, so 8 / 1.41 is about 5.7 hours, and 16 x 5.7 is about 91 person-hours against 32: almost three times the cost for 30 percent less time, which is why adding people to a tightly coupled task rarely pays. Step 4: raise the factor by splitting the work into independent pieces with a shared result store and one owner who merges, so each new member searches a different part instead of waiting on the others."
+ },
+ "cuts": [
+  {
+   "title": "How Would I Redesign My Organization Today?",
+   "source": "Tomasz Tunguz",
+   "reason": "A two-minute set of questions on today's agent report; the primary source carries the same points with the evidence."
+  },
+  {
+   "title": "How Judi Health's CFO Takes Calculated Risks | Antonio Garcia Cueto",
+   "source": "Run the Numbers",
+   "reason": "Guardrails and teaching P&L fluency are on point, but 48 minutes next to a career read would break a short edition; a candidate for a later career slot."
+  },
+  {
+   "title": "Working Capital: What Accounting Textbooks Don't Teach You",
+   "source": "Polymath Investor",
+   "reason": "Only a short preview is free, and its inventory and supplier examples sit far from a subscription business."
+  },
+  {
+   "title": "The Red Flag Behind \"That's Not My Responsibility\"",
+   "source": "The Jefferson Fisher Podcast",
+   "reason": "Listener questions about partners and family, despite a title that reads like team accountability."
+  },
+  {
+   "title": "Desire, AI, and the Future of Work (with Adam Mastroianni)",
+   "source": "EconTalk",
+   "reason": "Queued: a personal-track listen on why automation has not shrunk the list of jobs, held for a weekend edition."
+  },
+  {
+   "title": "Lina Khan on the Right Way to Regulate AI",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "Queued: a personal-track listen on economics and regulation, still held for the weekend edition."
+  }
+ ]
+}
