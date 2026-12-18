@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-19",
+ "thesis": "Plan sales capacity by the quarter, and hear how to regulate AI.",
+ "scanned": 117,
+ "sourcesScanned": 76,
+ "picks": [
+  {
+   "id": "1219-renner",
+   "title": "SaaStr 890: Same Headcount, Faster Growth: Google Cloud's CRO and President on the New Sales Playbook",
+   "source": "The Official SaaStr Podcast",
+   "author": "Sam Blond and Amelia from SaaStr with Matt Renner",
+   "url": "https://saastr.libsyn.com/saastr-890-same-headcount-faster-growth-google-clouds-cro-and-president-on-the-new-sales-playbook",
+   "spotifyUrl": "https://open.spotify.com/episode/0IivAaQwet5LWgkXPLfeCr",
+   "published": "2026-12-18",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 46,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Sales organisation design",
+   "score": 70,
+   "why": "If next year's demand grows faster than you want headcount to, the question is where capacity comes from: moving people to demand, taking work off reps, or letting smaller deals buy without a rep. The president of a very large cloud sales organisation explains how his team kept headcount roughly flat for three years while the business grew, and why plan, comp and enablement now run by the quarter. Caveats: an enterprise sales force of about 16,000 people is a long way from a smaller self-serve business, and the sponsor read and the company's own AI products colour parts of the talk.",
+   "lookFor": [
+    "Which of his capacity levers (moving people to demand, internal AI use, a different seller profile) would carry most weight in your team next year?",
+    "What does he say breaks when you plan comp and enablement once a year, and what would a quarterly reset cost your managers?",
+    "Where does he draw the line between transactional selling that AI and self-serve absorb and the selling that stays human?"
+   ],
+   "gist": "According to the show notes, the go-to-market team is about 16,000 people and headcount has stayed relatively flat for three years while the business kept growing, through moving people to where demand is and using AI internally. Planning, comp and enablement now run quarterly because products and customer interest change too fast for an annual cycle. Reps use agents to build territories, research accounts and review contracts, and top sellers are now expected to know the customer's business, qualify hard and bring a forward-deployed engineer in early. The hosts argue that AI will absorb more transactional, down-market selling, leaving strategic, high-value selling to people."
+  },
+  {
+   "id": "1219-khan",
+   "title": "Lina Khan on the Right Way to Regulate AI",
+   "source": "Odd Lots (Bloomberg)",
+   "author": "Joe Weisenthal and Tracy Alloway with Lina Khan",
+   "url": "https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai",
+   "spotifyUrl": "https://open.spotify.com/episode/3qT3nXUzWN0NJkemZwrNTf",
+   "published": "2026-12-14",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 26,
+   "track": "personal",
+   "domain": "Investing and economics",
+   "score": 64,
+   "why": "A short, live conversation with the former chair of the US competition regulator on whether AI needs new law or whether existing rules on fraud, privacy and competition already apply, and whether a burst AI bubble would hurt or help the wider economy. It gives you the strongest version of the enforcement-first view, which is useful for reading where rules on AI products are heading. Caveats: it is a US view from one side of a contested debate, taped on stage, so expect positions more than evidence; a search found no later development that overturns it.",
+   "lookFor": [
+    "What does she say existing law already covers, and where does she concede new rules are needed?",
+    "How does she judge her own record at the regulator now that some time has passed?",
+    "What is her argument on whether a bursting AI bubble would be good or bad for the broader economy?"
+   ],
+   "gist": "The hosts revisit Khan, whom they first interviewed in 2023 while she chaired the Federal Trade Commission; she now chairs New York City's Economic Development Corporation. They cover her views on regulating AI, how her work at the commission has held up, how she sets the city's economic priorities, and whether an AI bubble bursting would be good for the broader economy. Coverage of the taping reports her argument that regulators should enforce existing laws against AI products instead of waiting for new legislation or trusting companies to police themselves."
+  }
+ ],
+ "practice": {
+  "id": "1219-p",
+  "type": "Estimate",
+  "horizon": "year",
+  "minutes": 12,
+  "title": "Find next year's sales capacity without hiring",
+  "prompt": "Pen and paper, 12 minutes. A sales team of 20 reps handles this year's demand at full load. Next year's plan expects 50 percent more opportunities that need a rep, and you want headcount flat. Reps spend about 40 percent of a 40-hour week, so 16 hours, in customer conversations. Step 1: how many rep-equivalents of capacity are missing? Step 2: agents take back between 5 and 10 hours a week per rep, and reps move all of it into selling. By what percentage does selling time grow in each case, and how many rep-equivalents is that? Step 3: a quarter of next year's extra opportunities are small deals that could buy without a rep if the self-serve path works. How many rep-equivalents does that remove? Step 4: which estimate do you trust least, and what would you measure in the first quarter to check it?",
+  "reveal": "Step 1: 20 x 1.5 = 30 rep-equivalents needed, so 10 are missing. Step 2: 16 + 5 = 21 hours is 5/16, about 31 percent more selling time, so 20 x 0.31 is about 6 rep-equivalents; 16 + 10 = 26 hours is 62.5 percent more, 12.5 rep-equivalents. Step 3: a quarter of the extra 10 is 2.5 rep-equivalents. In the low case about 6 + 2.5 = 8.5 still leaves you 1 to 1.5 short; in the high case you have spare capacity. Step 4: trust step 2 least: freed hours tend to fill with other work. Measure customer-facing hours per rep per week before and after the agents arrive, since agent usage says nothing about selling time, and decide on hiring at the end of the first quarter instead of in the annual plan."
+ },
+ "cuts": [
+  {
+   "title": "My predictions for B2B in 2027",
+   "source": "Elena's Growth Scoop",
+   "reason": "Sharp on agents as users and on growth versus profit, but predictions without evidence date within months."
+  },
+  {
+   "title": "The AI for GTM Report: It's Time to Show the Money",
+   "source": "GTM Strategist",
+   "reason": "A survey of current AI use in GTM teams, close to the report served earlier this week and likely to date fast."
+  },
+  {
+   "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "A forecast episode that ages within weeks; the personal slot goes to pieces that last longer."
+  },
+  {
+   "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "Market colour on AI compute prices that will date fast."
+  },
+  {
+   "title": "The Smartest Response to an Insult",
+   "source": "The Jefferson Fisher Podcast",
+   "reason": "Listener questions mostly about family and friends."
+  }
+ ]
+}

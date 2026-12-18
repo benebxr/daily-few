@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-21",
+ "thesis": "Ask whether a discount made demand, and how a CFO prices risk.",
+ "scanned": 117,
+ "sourcesScanned": 76,
+ "picks": [
+  {
+   "id": "1221-dip",
+   "title": "The Post Promotion Dip: Does it Exist?",
+   "source": "Duke University, Fuqua School of Business",
+   "author": "John M. McCann",
+   "url": "https://people.duke.edu/~mccann/cpg/thedip.htm",
+   "published": "1995-03-21",
+   "shelf": "evergreen",
+   "holds": "The logic of which buyer groups make up a promotion spike still holds and is the right frame for any discount week. The evidence is weekly grocery scanner data, and a later event study found a persistent dip after promotions end, so treat his claim that dips are rare as specific to fast-moving consumer goods.",
+   "mode": "read",
+   "minutes": 5,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Reading a demand spike",
+   "score": 64,
+   "why": "After a record discount week the open question is whether you created demand or only moved it forward. This short note from a marketing professor splits a promotion spike into buyer groups and names the conditions under which a dip after the promotion becomes likely; a yearly subscription bought at a discount meets several of them. Caveat: it is a 1995 note on grocery data, so the transfer to software is yours to make, which is the practice rep.",
+   "lookFor": [
+    "Which buyer group would have to exist for a dip to appear, and does it exist among your customers?",
+    "Which of his five conditions for a dip hold for an annual plan bought at a discount?",
+    "Why does he say a dip is hard to detect even when it exists, and what would you need to see it?"
+   ],
+   "gist": "McCann notes that factory shipments clearly dip after promotions because retailers stock up, but weekly consumer scanner data show sales jumping two to eight times during a deal and then returning to the earlier baseline without falling below it. He explains the spike through segments: loyal buyers unaffected by deals, loyal buyers who buy only on deal, channel switchers, brand switchers and category buyers who buy only when motivated. A dip needs loyal buyers who stock up and then delay purchases without consuming more, a group he finds small. Dips become likelier with infrequent or unpredictable promotions, very deep discounts, very large market share and stock that does not raise consumption, and they are hard to detect in noisy data."
+  },
+  {
+   "id": "1221-cueto",
+   "title": "How Judi Health's CFO Takes Calculated Risks | Antonio Garcia Cueto",
+   "source": "Run the Numbers",
+   "author": "CJ Gustafson with Antonio Garcia Cueto",
+   "url": "https://creators.spotify.com/pod/profile/cjgustafson222/episodes/How-Judi-Healths-CFO-Takes-Calculated-Risks--Antonio-Garcia-Cueto-e3ud36k",
+   "spotifyUrl": "https://open.spotify.com/episode/1LzQHlj065Cjnml2SX3vPN",
+   "published": "2026-12-17",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 48,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Finance fluency",
+   "score": 66,
+   "why": "A general manager has to sit on the finance side of the table: setting guardrails others can work inside, saying no with reasons, and making the P&L readable for people who do not live in it. A CFO who came from a law and audit background describes how his view of risk changed and how he builds guardrails and P&L fluency instead of approving each spend himself. Caveats: health-tech economics differ from software, and the show notes promise principles more than numbers.",
+   "lookFor": [
+    "How does he set a guardrail so that teams can act without asking him each time?",
+    "What does he say when he refuses a request, and how does he explain the no?",
+    "Why does he think frameworks fail, and what does he do in person instead?"
+   ],
+   "gist": "According to the show notes, Garcia Cueto left a partner track at an audit firm to become a CFO. The conversation covers how his view of risk changed, why CFOs should build guardrails and teach P&L fluency, how to say no and explain why, why frameworks fail, why he sits down in person to map workflows, and how AI is changing his finance organisation."
+  }
+ ],
+ "practice": {
+  "id": "1221-p",
+  "type": "First principles",
+  "horizon": "now",
+  "minutes": 12,
+  "title": "Did the discount week make demand or move it?",
+  "prompt": "Pen and paper, 12 minutes. A subscription software business ran its biggest discount week of the year on annual plans, and first purchases came in at about three times a normal week. Step 1: take McCann's conditions for a dip after a promotion (infrequent or unpredictable promotions, very deep discounts, very large market share, stock that does not raise consumption) and say for each whether it holds here. Step 2: from first principles, split the spike into three groups: buyers who would have bought in the next weeks anyway, buyers who bought only because of the price, and buyers driven by something unrelated to the discount, such as a deadline or a season. Step 3: for each group, say what you would expect to see in weekly first purchases over the six weeks after the promotion and at the first renewal. Step 4: write the two sentences you would give your CEO now, before the data is in.",
+  "reveal": "Step 1: a yearly plan bought at a discount is close to the case McCann expects to show a dip: the promotion is once a year, the discount is deep, and buying early adds no usage, so an early buyer simply has nothing to buy in January. Step 2 and 3: pulled-forward buyers show up as first purchases below the pre-promotion trend in the following weeks and renew like everyone else; price-only buyers leave no dip but churn or downgrade more at the first full-price renewal; deadline buyers keep arriving after the promotion ends, which can hide a dip completely, so compare with the trend of a comparable period; last week is the wrong baseline. Step 4: 'The week was a record and the cash is real. Whether it created demand we will see in six weeks of first purchases against the trend, and whether the discount buyers stay we will see at their first renewal, so I suggest we do not treat it as a new conversion level yet.'"
+ },
+ "cuts": [
+  {
+   "title": "A Procurement Crash Course with Datadog's Michelle Vita",
+   "source": "Run the Numbers",
+   "reason": "Still a clear tour of how a large buyer runs software purchasing, still 55 minutes from the buyer's side; dropped from the queue."
+  },
+  {
+   "title": "How AI Changes the P&L - Part 3 of 3",
+   "source": "Mostly Metrics",
+   "reason": "Finance systems for usage-based pricing, a model this reader does not run, and the series' lesson was served last week."
+  },
+  {
+   "title": "12 Jahre ohne neue Runde: Odoos Weg zum 10-Milliarden-Unternehmen",
+   "source": "Startup Insider",
+   "reason": "An angel investor's view of a capital-light software company, 38 minutes with little you could act on."
+  },
+  {
+   "title": "2026: The Most Surprising Year Ever in Tech",
+   "source": "Hard Fork",
+   "reason": "A year-in-review news episode."
+  },
+  {
+   "title": "300 Mio. € Umsatz mit Luxus-Socken: So gelingt Falke der digitale Wandel (K#682)",
+   "source": "Kassenzone CEO Interviews",
+   "reason": "A consumer brand's move to direct online sales, far from a software purchase path."
+  }
+ ]
+}

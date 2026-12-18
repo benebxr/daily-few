@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-20",
+ "thesis": "Match who decides to the risk, and see why the job list keeps growing.",
+ "scanned": 117,
+ "sourcesScanned": 76,
+ "picks": [
+  {
+   "id": "1220-medvec",
+   "title": "When Should Leaders Own a Decision and When Should They Delegate?",
+   "source": "Kellogg Insight",
+   "author": "Victoria Medvec",
+   "url": "https://insight.kellogg.northwestern.edu/article/how-should-leaders-make-efficient-decisions",
+   "published": "2017-10-02",
+   "shelf": "evergreen",
+   "holds": "Matching involvement to a decision's risk is a stable idea and nothing has replaced it; it rests on advisory experience and was never tested formally, and its examples come from large companies before agents could prepare most decisions.",
+   "mode": "read",
+   "minutes": 7,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Leverage through leaders",
+   "score": 68,
+   "why": "If drafts and decisions queue up with you, the cause is usually that low- and mid-risk calls travel upward. This short piece gives you one test for every decision, where it sits on a risk continuum, and four questions that follow from it: who is involved, how much time, how much certainty and how much error you tolerate. Caveat: it rests on the author's advisory work and an informal exercise with leaders, so treat it as a lens to test against your own week.",
+   "lookFor": [
+    "What are the two forces that pull decisions upward, and which one is stronger in your team?",
+    "How does she argue that postponing a decision is itself a risky decision?",
+    "Where does she say an organisation should accept error, and where should it de-risk instead?"
+   ],
+   "gist": "Medvec argues that leaders should match their involvement in a decision to its risk, and that many organisations invert this, spending top attention on minor calls. Escalation happens because leaders pull decisions up and because employees avoid accountability for mid-risk choices, which slows decisions, moves them away from the data and weakens the team's judgement. Time and the certainty demanded should scale with risk, since analysis has costs and delay carries risk too. Organisations that want innovation must tolerate error in low- and mid-risk areas, and can de-risk larger moves through pilots instead of failing fast at the core."
+  },
+  {
+   "id": "1220-mastroianni",
+   "title": "Desire, AI, and the Future of Work (with Adam Mastroianni)",
+   "source": "EconTalk",
+   "author": "Russ Roberts with Adam Mastroianni",
+   "url": "https://www.econtalk.org/desire-ai-and-the-future-of-work-with-adam-mastroianni/",
+   "spotifyUrl": "https://open.spotify.com/episode/2JpomF8Q4kmR6JGGuAf0Cx",
+   "published": "2026-12-14",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 65,
+   "track": "personal",
+   "domain": "Investing and economics",
+   "score": 66,
+   "why": "A psychologist and an economist test the idea that AI will leave people with nothing to do. The core argument is economic: the fear assumes a fixed amount of work, while human wants keep growing, which is why the list of jobs has never shrunk. He also steelmans the case that this time is different. Caveats: the second half drifts into desire, addiction and a speculative model of the mind, and whether the historical unemployment record applies to a technology this general is asserted more than shown.",
+   "lookFor": [
+    "Why does he rename the lump of labour fallacy the finite desires fallacy, and does the renaming add anything?",
+    "What is the strongest version of the case that AI is different, and how does he answer it?",
+    "Which past automation forecasts does he cite as failures, and what made them wrong?"
+   ],
+   "gist": "Mastroianni argues that if machines kept destroying work, unemployment would have risen steadily since the industrial revolution, yet outside recessions it has stayed in a narrow band while jobs grew with population. People cannot imagine wants they do not yet have, so new demand and new jobs keep appearing. He grants that AI is general-purpose and adopted fast, which could make displacement quicker and wider, but argues that predictions of discontinuous change deserve a heavy discount because people are prone to vivid imagined futures, citing offshoring and radiology forecasts that missed. He expects people to stay central in poorly defined problems and in live, in-person experiences."
+  }
+ ],
+ "practice": {
+  "id": "1220-p",
+  "type": "Teach-back",
+  "horizon": "career",
+  "minutes": 10,
+  "title": "Teach the risk test for decisions",
+  "prompt": "Pen and paper, 10 minutes. Step 1: write down five decisions that waited on you in the last two weeks. Step 2: rate each low, medium or high risk with two questions: how costly is it to reverse, and how many customers or how much money does it touch? Step 3: prepare a three-minute teach-back for one of your team leads: the risk continuum, Medvec's four questions (who is involved, how much time, how much certainty, how much error you tolerate) and two of your five decisions as worked examples. Step 4: name the one medium-risk decision you will hand over, the guardrail that comes with it and the mistake you promise not to pull back.",
+  "reveal": "A good teach-back fits on one card: risk is reversibility times reach; low risk is decided by the person closest to the work without asking, medium risk by the owner inside a written guardrail with a short note afterwards, high risk together. Most of the five will turn out to be medium risk with a clear guardrail, which is the category that should leave your desk. Say the tolerated error out loud in advance: a leader who reverses the first imperfect call teaches the team to escalate again, and the queue comes back within a month."
+ },
+ "cuts": [
+  {
+   "title": "Business History: How Warren Buffett Found Value No One Else Saw",
+   "source": "Masters of Scale",
+   "reason": "A rebroadcast story of the young Buffett, entertaining but thin on method next to today's personal pick."
+  },
+  {
+   "title": "One of the Best Ways I Know to Learn Investing",
+   "source": "Polymath Investor",
+   "reason": "A good short idea on investment archetypes, but it leads into a course launch; a personal-track candidate if the next post stands on its own."
+  },
+  {
+   "title": "CRL Behind the Scenes: A Coaching Debrief on \"How Do I Overcome Disillusionment With My Executive Team?\"",
+   "source": "Coaching Real Leaders (HBR)",
+   "reason": "A companion to a rerun about values conflict with senior leaders, still further from the live problems than the picks."
+  },
+  {
+   "title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier",
+   "source": "Lenny's Podcast",
+   "reason": "76 minutes on one lab's product pace, a company profile more than a method."
+  },
+  {
+   "title": "How Chatbots Can Build Brand Loyalty - or Break It",
+   "source": "HBR IdeaCast",
+   "reason": "Consumer service chatbots, far from a B2B purchase path."
+  }
+ ]
+}
