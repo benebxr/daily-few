@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -40,7 +40,11 @@
   "Running a weekly management review of topline, initiatives and costs against plan, with status confirmed by the owners",
   "Testing several paid channels in parallel for a low-volume, demo-led B2B product: stop rules, leading indicators and defining a positive trend before the test starts",
   "Bringing a prototype to a product team as input for discovery, weighing quick wins against a larger rebuild, and deciding which internal agents and dashboards to retire",
-  "Reading an incentive change through the sales mix, auditing whether lifecycle journeys actually enrol users, and pricing large renewals on volume commitments rather than price"
+  "Reading an incentive change through the sales mix, auditing whether lifecycle journeys actually enrol users, and pricing large renewals on volume commitments rather than price",
+  "Producing ad creatives with AI when a small team has no designer: a design system derived from the website, sourced messaging, a reusable creative skill and a learning loop from ad performance",
+  "Evaluating a PR agency by its measurable effect, including AI-search visibility, with explicit preconditions, decision options and a checkpoint",
+  "Learning from how competitors used creators and user-generated ads around a regulatory deadline",
+  "Correcting the monthly phasing of a model assumption without changing its totals, and documenting what the fix does not settle"
  ],
  "personal": [
   "Science and how things work",
