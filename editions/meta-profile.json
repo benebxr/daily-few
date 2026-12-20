@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -15,7 +15,7 @@
   "Rolling out a new commission model, making a direct closing question standard in setup calls, separating correlation from cause in call analysis, and discount governance before a demand spike, while moving the purchase path to self-serve with sales stepping in only where it fails",
   "Operational readiness for a regulation-driven demand spike: conversion lag versus capacity limits, lifecycle messaging audits, escalation triggers and a CRM with one record per customer",
   "Correcting your own number in front of the CEO, reporting strong growth and a flattening trend together, reading calendar ratios against cohort conversion during a demand spike, and separating deadline demand from discount demand",
-  "Structuring churn by customer-lifecycle moment, presenting downgrades as the planned outlet of a price increase, setting individual retention targets on controllable impact measured against control groups, and telling a board the retention story without overclaiming",
+  "Structuring churn by customer-lifecycle moment, presenting downgrades as the planned outlet of a price increase, setting individual retention targets on controllable impact, and telling a board the retention story without overclaiming",
   "Board chapters that separate market demand from the effect of management's own measures, with early results shown as ranges with named assumptions",
   "Checking every board claim against the evidence before the deck goes out: like-for-like calendar windows for promotion weeks and dropping claims the data does not carry",
   "Fixing billing friction that drives churn without giving away revenue",
@@ -44,7 +44,8 @@
   "Producing ad creatives with AI when a small team has no designer: a design system derived from the website, sourced messaging, a reusable creative skill and a learning loop from ad performance",
   "Evaluating a PR agency by its measurable effect, including AI-search visibility, with explicit preconditions, decision options and a checkpoint",
   "Learning from how competitors used creators and user-generated ads around a regulatory deadline",
-  "Correcting the monthly phasing of a model assumption without changing its totals, and documenting what the fix does not settle"
+  "Correcting the monthly phasing of a model assumption without changing its totals, and documenting what the fix does not settle",
+  "Condensing a growth agenda into short-, mid- and long-term measures with a few decisions for leadership, and showing investors the path from spend to first purchase per channel"
  ],
  "personal": [
   "Science and how things work",
