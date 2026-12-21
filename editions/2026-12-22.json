@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-22",
+ "thesis": "Disagree upward without fixing it all, and expect every channel to decay.",
+ "scanned": 108,
+ "sourcesScanned": 62,
+ "picks": [
+  {
+   "id": "1222-muriel",
+   "title": "Ask Muriel Anything: How to Disagree With Leadership, Let Go of Fixing Everything, and Influence Without Compromising",
+   "source": "Coaching Real Leaders",
+   "author": "Muriel Maignan Wilkins",
+   "url": "https://podcasts.apple.com/us/podcast/ask-muriel-anything-how-to-disagree-with-leadership/id1545444200?i=1000808675315",
+   "spotifyUrl": "https://open.spotify.com/episode/2fQyD4zIlCsuj7pyhspj9T",
+   "published": "2026-12-21",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 30,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Managing up and holding the team accountable",
+   "score": 65,
+   "why": "Two problems that show up together for a revenue leader at year end: deciding which disagreements with the CEO are worth raising, and being the person every open problem flows back to. An executive coach answers listener questions on both and on influence without authority. Caveat: a Q&A format, so expect principles and examples more than a method.",
+   "lookFor": [
+    "How does she decide whether a disagreement is worth raising, and when is it too late to raise it?",
+    "Which of your own behaviours does she say keep the team bringing problems to you?",
+    "What does she say builds influence over time, beyond the argument in the room?"
+   ],
+   "gist": "According to the show notes, Wilkins and her producer answer listener questions on three themes: how to disagree with a leadership team without becoming the person seen as difficult, how to stop being the go-to fixer so the team solves its own problems, and how to influence stakeholders without giving up too much. She argues that effective delegation starts with changing your own behaviour and that influence comes from credibility and relationships built over time."
+  },
+  {
+   "id": "1222-decay",
+   "title": "The Law of Shitty Clickthroughs",
+   "source": "andrewchen.com",
+   "author": "Andrew Chen",
+   "url": "https://andrewchen.com/the-law-of-shitty-clickthroughs/",
+   "published": "2012-04-05",
+   "shelf": "evergreen",
+   "holds": "The mechanism holds and Chen restated it in 2025 as a reason why every major channel has become slower and more expensive: novelty fades, competitors copy what works, and early responders are better customers than the mass you reach at scale. The examples (banner ads, email, the channels he called fresh in 2012) have aged; read them as illustrations and apply the logic to AI-chat ads, creators and AI search today.",
+   "mode": "read",
+   "minutes": 5,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Channel portfolio",
+   "score": 63,
+   "why": "When a plan steps down an expensive channel and relies on new ones proving themselves and then scaling, the risk is that early test results do not survive scale. This short essay names the three forces that make every channel decay and warns against extrapolating small test batches. Caveat: written for startups in 2012, so the data points are dated.",
+   "lookFor": [
+    "Which of his three forces would hit your newest channel first as you scale it?",
+    "What does he say about results from small test batches, and how should that change a stop rule?",
+    "If every channel decays, what does a channel portfolio need besides the current winners?"
+   ],
+   "gist": "Chen argues that marketing channels decay as they are used: banner clickthrough fell from 78 percent on the first web banner in 1994 to about 0.05 percent for social ads in 2011. Three forces drive it: novelty wears off, competitors copy successful tactics quickly, and early adopters respond better than the mainstream audience you reach at scale. He advises rotating creative and testing new formats, giving people useful information, distrusting metrics from small batches, and always looking for the next uncontested channel, knowing it will decay too."
+  }
+ ],
+ "practice": {
+  "id": "1222-p",
+  "type": "Argument",
+  "horizon": "year",
+  "minutes": 12,
+  "title": "Argue against extrapolating a channel test",
+  "prompt": "Pen and paper, 12 minutes. A new paid channel ran on about 5 percent of the paid budget for six weeks and acquired customers at roughly half the cost per customer of paid search. A colleague proposes planning next year with that channel at 25 percent of the budget and the same cost per customer. Step 1: write the strongest case for the proposal in three sentences. Step 2: write your counter-argument in at most five sentences, using Chen's three forces and one point of your own. Step 3: propose a scaling path with two or three steps, each with a condition that must hold before the next budget step. Step 4: name what would make you wrong.",
+  "reveal": "The case for: the channel is cheap now, competitors have not crowded it, and waiting gives the advantage away. The counter: the test reached the most responsive buyers first, so the cost per customer will rise as spend grows; novelty in the ad format fades; and competitors will copy once the channel is known. Your own point could be that six weeks at low volume cannot separate signal from noise, or that cheap customers may also be weaker customers, so check retention before calling it cheap. A scaling path: double the share for a fixed period and continue only if the marginal cost per customer of the new spend stays below a set multiple of the test level and early retention matches other channels; then step up again on the same test. You would be wrong if the channel's audience is far larger than the test suggests and response holds as spend grows, which the stepwise path will show you at a limited cost."
+ },
+ "cuts": [
+  {
+   "title": "Every Marketing Channel Sucks Right Now",
+   "source": "Andrew Chen",
+   "reason": "The 2025 restatement of the same law, aimed at early-stage startups without a brand or budget; the original states the mechanism more sharply."
+  },
+  {
+   "title": "The Bittersweet Lesson of AI (with Ethan Mollick)",
+   "source": "EconTalk",
+   "reason": "Queued: a 71-minute personal-track listen on AI and work, too long for a weekday."
+  },
+  {
+   "title": "Mostly Metrics 2026 Shareholder Letter",
+   "source": "Mostly Metrics",
+   "reason": "A writer's look back at his own media business, with little to transfer to a software company."
+  },
+  {
+   "title": "How Fintech Companies Actually Make Money | Tom Steer",
+   "source": "Run the Numbers",
+   "reason": "Payments business models, outside the current mandate."
+  },
+  {
+   "title": "How Chatbots Can Build Brand Loyalty - or Break It",
+   "source": "HBR IdeaCast",
+   "reason": "A consumer service lens on chatbots, weaker than this week's other picks on AI in go-to-market."
+  }
+ ]
+}

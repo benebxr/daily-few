@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18",
- "window": "cumulative since 16.09.2026; last sweep 18.12.2026",
+ "updated": "2026-12-21",
+ "window": "cumulative since 16.09.2026; last sweep 21.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 835,
-   "picked": 25
+   "scanned": 841,
+   "picked": 26
   },
   {
    "name": "MKT1 Newsletter",
@@ -24,22 +24,22 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 134,
+   "scanned": 136,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 137,
+   "scanned": 139,
    "picked": 0
   },
   {
    "name": "Doomberg",
-   "scanned": 22,
+   "scanned": 23,
    "picked": 0
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 133,
+   "scanned": 136,
    "picked": 6
   },
   {
@@ -124,12 +124,12 @@
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 76,
+   "scanned": 78,
    "picked": 3
   },
   {
    "name": "EconTalk",
-   "scanned": 81,
+   "scanned": 83,
    "picked": 3
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "name": "Masters of Scale",
-   "scanned": 202,
+   "scanned": 205,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 67,
+   "scanned": 68,
    "picked": 16
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 236,
+   "scanned": 240,
    "picked": 20
   },
   {
@@ -219,7 +219,7 @@
   },
   {
    "name": "20VC",
-   "scanned": 5,
+   "scanned": 6,
    "picked": 0
   },
   {
@@ -244,7 +244,7 @@
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 96,
+   "scanned": 98,
    "picked": 7
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 111,
+   "scanned": 115,
    "picked": 0
   },
   {
@@ -269,13 +269,13 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 354,
+   "scanned": 361,
    "picked": 1
   },
   {
    "name": "Coaching Real Leaders",
-   "scanned": 35,
-   "picked": 0
+   "scanned": 37,
+   "picked": 1
   },
   {
    "name": "The McKinsey Podcast",
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 419,
+   "scanned": 439,
    "picked": 0
   },
   {
@@ -364,7 +364,7 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 92,
+   "scanned": 94,
    "picked": 0
   },
   {
@@ -600,6 +600,11 @@
   {
    "name": "Other newsletters and promotions",
    "scanned": 28,
+   "picked": 0
+  },
+  {
+   "name": "Odd Lots (Bloomberg)",
+   "scanned": 4,
    "picked": 0
   }
  ]
