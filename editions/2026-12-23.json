@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-23",
+ "thesis": "Tell the time without building the clock, and make agent-used products seen.",
+ "scanned": 105,
+ "sourcesScanned": 60,
+ "picks": [
+  {
+   "id": "1223-lewis",
+   "title": "351. A Way With Words: Why Holding Ideas Loosely Leads to Better Communication",
+   "source": "Think Fast Talk Smart",
+   "author": "Matt Abrahams with Michael Lewis",
+   "url": "https://www.fastersmarter.io/351-a-way-with-words-why-holding-ideas-loosely-leads-to-better-communication/",
+   "spotifyUrl": "https://open.spotify.com/episode/7C0i6aYwwR72TPOzJghhlI",
+   "published": "2026-12-21",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 25,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Explaining a plan to a board and investors",
+   "score": 64,
+   "why": "When you have to explain a revised plan to people who do not live in your model, the risk is building the clock in front of them: every assumption, every reconciliation, and no answer. The author of The Big Short explains how he makes complex finance readable for non-experts and why writing to inform beats writing to impress. Caveat: a writer's craft talk, so you translate it to slides and board answers yourself.",
+   "lookFor": [
+    "What does he do to pull a reader into a complex mechanism before explaining it, and how would that open your next plan update?",
+    "Which of his signs of defensive communication show up in your own decks?",
+    "What does 'tell the time, don't build the clock' cut from the explanation of your last revision?"
+   ],
+   "gist": "According to the show notes, Lewis argues that communicators should inform rather than impress and make the audience feel smart. Fear of an audience produces defensive communication, while caring about it, even a hostile one, produces clarity. He starts from a question and holds his thesis loosely so the material can show its meaning, writes for the reader coming from ignorance, and uses characters, suspense and payoffs to carry readers into complex topics such as credit default swaps."
+  },
+  {
+   "id": "1223-visible",
+   "title": "How 7 developer-focused companies built visible brands",
+   "source": "MKT1 Newsletter",
+   "author": "Emily Kramer",
+   "url": "https://newsletter.mkt1.co/p/invisible-products-part-2",
+   "published": "2026-12-22",
+   "shelf": "fast",
+   "mode": "read",
+   "minutes": 18,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Channel portfolio and brand",
+   "score": 63,
+   "why": "Part 2 of the series whose first part ran on 12.12.: if agents use and choose software on people's behalf, the product disappears from the buyer's view, and brand has to come from somewhere else. Kramer offers a five-part framework and seven cases from developer marketing, where this has already happened. Caveat: all examples sell to developers; read for the mechanism and ask which one transfers to buyers who are not engineers. Reading time estimated from length.",
+   "lookFor": [
+    "Which of her five S's could you build from assets you already own, such as usage data or an ecosystem of partners?",
+    "How does OpenRouter turn its own data into something the market quotes, and what is your equivalent?",
+    "Which of the seven cases are big bets you could not copy, and which are repeatable systems?"
+   ],
+   "gist": "Kramer argues that as agents operate products for people, the products become invisible to the humans who buy them, so marketing must create visibility by other means. Her framework covers a second product, stats, services, an ecosystem and spectacles. In-depth cases are Vercel (free open-source tooling as a flywheel), ElevenLabs (marketplaces featuring real voices and creators) and OpenRouter (aggregated usage data turned into leaderboards and reports), with shorter examples on launch campaigns, creator outreach, community events and billboards. She concludes that the work is good marketing that needs big, audience-specific bets rather than copied playbooks."
+  }
+ ],
+ "practice": {
+  "id": "1223-p",
+  "type": "Mental math",
+  "horizon": "now",
+  "minutes": 10,
+  "title": "Bridge a profit revision in your head",
+  "prompt": "Pen and paper, 10 minutes, no calculator. Version one of a budget shows revenue of 20.0 million and adjusted operating profit of 3.0 million. A week later version two moves part of a demand peak into the following year, which removes 0.6 million of revenue at an 80 percent gross margin, and adds development capacity costing 0.5 million, of which 0.2 million is adjusted out as one-off. Step 1: compute version two's adjusted profit and margin. Step 2: how many margin points did the plan lose, and what share of the profit drop comes from timing and what share from the cost decision? Step 3: an investor refuses the 0.2 million adjustment. What are profit and margin now? Step 4: write the revision in two sentences that tell the time, in Lewis's sense.",
+  "reveal": "Step 1: timing costs 0.6 x 0.8 = 0.48 million; the extra capacity costs 0.5 minus the 0.2 adjusted out = 0.3 million. Profit is 3.0 - 0.48 - 0.3 = 2.22 million on revenue of 19.4 million, a margin of about 11.4 percent (2.22 / 19.4 = 0.114). Step 2: version one ran at 15.0 percent, so the plan lost about 3.6 points. The drop of 0.78 million splits into 0.48 from timing (about 62 percent) and 0.30 from the cost decision (about 38 percent). Step 3: without the adjustment profit is 2.02 million and the margin about 10.4 percent (2.02 / 19.4 = 0.104), so the adjustment carries about one margin point. Step 4, one version: 'Profit falls by about 0.8 million because we moved part of the demand peak into next year and chose to add development capacity. Most of the drop is timing that comes back next year; the rest is a choice, and a third of that choice is adjusted out, which you may want to see unadjusted.'"
+ },
+ "cuts": [
+  {
+   "title": "How to change a system that feels broken with Toyin Ajayi",
+   "source": "Worklife with Molly Graham",
+   "reason": "A 54-minute founder story from healthcare, too long for a short edition and further from a revenue leader's work."
+  },
+  {
+   "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+   "source": "Lenny's Podcast",
+   "reason": "73 minutes on consumer music and AI; the retention flywheel segment is a small part."
+  },
+  {
+   "title": "California Is Coming for Your SaaS",
+   "source": "Mostly Metrics",
+   "reason": "US state sales tax on software, outside the current mandate."
+  },
+  {
+   "title": "How smart leaders use social media, with Sprout Social CEO Ryan Barretto",
+   "source": "Masters of Scale",
+   "reason": "Leans on executive social posting basics, thin for an advanced operator."
+  },
+  {
+   "title": "The Bittersweet Lesson of AI (with Ethan Mollick)",
+   "source": "EconTalk",
+   "reason": "Queued: a 71-minute personal-track listen on AI and work, held for the weekend."
+  }
+ ]
+}

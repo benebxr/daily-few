@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-21",
- "window": "cumulative since 16.09.2026; last sweep 21.12.2026",
+ "updated": "2026-12-22",
+ "window": "cumulative since 16.09.2026; last sweep 22.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 841,
+   "scanned": 844,
    "picked": 26
   },
   {
    "name": "MKT1 Newsletter",
-   "scanned": 18,
-   "picked": 3
+   "scanned": 19,
+   "picked": 4
   },
   {
    "name": "The Signal",
@@ -19,17 +19,17 @@
   },
   {
    "name": "Tomasz Tunguz",
-   "scanned": 32,
+   "scanned": 33,
    "picked": 2
   },
   {
    "name": "Superhuman AI",
-   "scanned": 136,
+   "scanned": 138,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 139,
+   "scanned": 141,
    "picked": 0
   },
   {
@@ -39,8 +39,8 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 136,
-   "picked": 6
+   "scanned": 139,
+   "picked": 7
   },
   {
    "name": "Big Think",
@@ -59,22 +59,22 @@
   },
   {
    "name": "Lenny's Newsletter",
-   "scanned": 47,
+   "scanned": 50,
    "picked": 0
   },
   {
    "name": "SaaSiest",
-   "scanned": 18,
+   "scanned": 19,
    "picked": 0
   },
   {
    "name": "AI by Aakash",
-   "scanned": 16,
+   "scanned": 17,
    "picked": 0
   },
   {
    "name": "AI Genius Lab",
-   "scanned": 16,
+   "scanned": 17,
    "picked": 0
   },
   {
@@ -129,17 +129,17 @@
   },
   {
    "name": "EconTalk",
-   "scanned": 83,
+   "scanned": 85,
    "picked": 3
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 64,
+   "scanned": 65,
    "picked": 1
   },
   {
    "name": "Masters of Scale",
-   "scanned": 205,
+   "scanned": 209,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 68,
+   "scanned": 69,
    "picked": 16
   },
   {
@@ -159,12 +159,12 @@
   },
   {
    "name": "Polymath Investor",
-   "scanned": 16,
+   "scanned": 17,
    "picked": 0
   },
   {
    "name": "Sifted",
-   "scanned": 37,
+   "scanned": 39,
    "picked": 0
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 240,
+   "scanned": 243,
    "picked": 20
   },
   {
@@ -199,7 +199,7 @@
   },
   {
    "name": "In Our Time",
-   "scanned": 114,
+   "scanned": 116,
    "picked": 7
   },
   {
@@ -229,7 +229,7 @@
   },
   {
    "name": "Ruben Hassid",
-   "scanned": 3,
+   "scanned": 4,
    "picked": 0
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 248,
+   "scanned": 251,
    "picked": 10
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 98,
+   "scanned": 101,
    "picked": 7
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 115,
+   "scanned": 118,
    "picked": 0
   },
   {
@@ -269,12 +269,12 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 361,
+   "scanned": 367,
    "picked": 1
   },
   {
    "name": "Coaching Real Leaders",
-   "scanned": 37,
+   "scanned": 38,
    "picked": 1
   },
   {
@@ -284,7 +284,7 @@
   },
   {
    "name": "Worklife",
-   "scanned": 4,
+   "scanned": 7,
    "picked": 0
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 67,
+   "scanned": 68,
    "picked": 0
   },
   {
@@ -344,7 +344,7 @@
   },
   {
    "name": "Kassenzone",
-   "scanned": 16,
+   "scanned": 17,
    "picked": 1
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 439,
+   "scanned": 445,
    "picked": 0
   },
   {
@@ -404,7 +404,7 @@
   },
   {
    "name": "Mindscape",
-   "scanned": 3,
+   "scanned": 4,
    "picked": 0
   },
   {
@@ -605,6 +605,36 @@
   {
    "name": "Odd Lots (Bloomberg)",
    "scanned": 4,
+   "picked": 0
+  },
+  {
+   "name": "Theory of the Game",
+   "scanned": 1,
+   "picked": 0
+  },
+  {
+   "name": "Scaling in the Age of AI (SaaStr)",
+   "scanned": 1,
+   "picked": 0
+  },
+  {
+   "name": "Official SaaStr Podcast",
+   "scanned": 1,
+   "picked": 0
+  },
+  {
+   "name": "Jefferson Fisher Podcast",
+   "scanned": 3,
+   "picked": 0
+  },
+  {
+   "name": "At The Table",
+   "scanned": 1,
+   "picked": 0
+  },
+  {
+   "name": "McKinsey Podcast",
+   "scanned": 1,
    "picked": 0
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -45,7 +45,9 @@
   "Evaluating a PR agency by its measurable effect, including AI-search visibility, with explicit preconditions, decision options and a checkpoint",
   "Learning from how competitors used creators and user-generated ads around a regulatory deadline",
   "Correcting the monthly phasing of a model assumption without changing its totals, and documenting what the fix does not settle",
-  "Condensing a growth agenda into short-, mid- and long-term measures with a few decisions for leadership, and showing investors the path from spend to first purchase per channel"
+  "Condensing a growth agenda into short-, mid- and long-term measures with a few decisions for leadership, and showing investors the path from spend to first purchase per channel",
+  "Answering an investor's question where a budgeted commercial improvement already shows: a few proof-point slides with like-for-like windows, resolving tensions between slides and keeping figures consistent with the CEO's own pages",
+  "Finding a silently stopped dunning flow for unpaid subscriptions: payment links in reminders, reversible cancellations, read-only access instead of termination and owners for the fixes"
  ],
  "personal": [
   "Science and how things work",
