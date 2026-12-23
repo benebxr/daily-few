@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-22",
- "window": "cumulative since 16.09.2026; last sweep 22.12.2026",
+ "updated": "2026-12-23",
+ "window": "cumulative since 16.09.2026; last sweep 23.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 844,
+   "scanned": 851,
    "picked": 26
   },
   {
    "name": "MKT1 Newsletter",
-   "scanned": 19,
+   "scanned": 20,
    "picked": 4
   },
   {
    "name": "The Signal",
-   "scanned": 28,
+   "scanned": 29,
    "picked": 5
   },
   {
    "name": "Tomasz Tunguz",
-   "scanned": 33,
+   "scanned": 35,
    "picked": 2
   },
   {
    "name": "Superhuman AI",
-   "scanned": 138,
+   "scanned": 140,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 141,
+   "scanned": 143,
    "picked": 0
   },
   {
    "name": "Doomberg",
-   "scanned": 23,
+   "scanned": 25,
    "picked": 0
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 139,
+   "scanned": 141,
    "picked": 7
   },
   {
    "name": "Big Think",
-   "scanned": 47,
+   "scanned": 48,
    "picked": 0
   },
   {
@@ -54,17 +54,17 @@
   },
   {
    "name": "GTM Strategist",
-   "scanned": 26,
+   "scanned": 27,
    "picked": 4
   },
   {
    "name": "Lenny's Newsletter",
-   "scanned": 50,
+   "scanned": 52,
    "picked": 0
   },
   {
    "name": "SaaSiest",
-   "scanned": 19,
+   "scanned": 20,
    "picked": 0
   },
   {
@@ -74,17 +74,17 @@
   },
   {
    "name": "AI Genius Lab",
-   "scanned": 17,
+   "scanned": 18,
    "picked": 0
   },
   {
    "name": "The Anthropic Stack",
-   "scanned": 29,
+   "scanned": 30,
    "picked": 0
   },
   {
    "name": "The Pragmatic Engineer",
-   "scanned": 31,
+   "scanned": 33,
    "picked": 0
   },
   {
@@ -119,27 +119,27 @@
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 72,
-   "picked": 5
+   "scanned": 74,
+   "picked": 6
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 78,
+   "scanned": 79,
    "picked": 3
   },
   {
    "name": "EconTalk",
-   "scanned": 85,
+   "scanned": 86,
    "picked": 3
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 65,
+   "scanned": 66,
    "picked": 1
   },
   {
    "name": "Masters of Scale",
-   "scanned": 209,
+   "scanned": 212,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 69,
+   "scanned": 70,
    "picked": 16
   },
   {
@@ -159,7 +159,7 @@
   },
   {
    "name": "Polymath Investor",
-   "scanned": 17,
+   "scanned": 18,
    "picked": 0
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 243,
+   "scanned": 245,
    "picked": 20
   },
   {
@@ -199,12 +199,12 @@
   },
   {
    "name": "In Our Time",
-   "scanned": 116,
+   "scanned": 118,
    "picked": 7
   },
   {
    "name": "Worklife with Molly Graham",
-   "scanned": 73,
+   "scanned": 75,
    "picked": 3
   },
   {
@@ -214,7 +214,7 @@
   },
   {
    "name": "How I AI",
-   "scanned": 8,
+   "scanned": 9,
    "picked": 0
   },
   {
@@ -229,7 +229,7 @@
   },
   {
    "name": "Ruben Hassid",
-   "scanned": 4,
+   "scanned": 5,
    "picked": 0
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 251,
+   "scanned": 254,
    "picked": 10
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 101,
+   "scanned": 103,
    "picked": 7
   },
   {
@@ -259,27 +259,27 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 118,
+   "scanned": 121,
    "picked": 0
   },
   {
    "name": "Sean Carroll's Mindscape",
-   "scanned": 51,
+   "scanned": 52,
    "picked": 0
   },
   {
    "name": "Prof G Markets",
-   "scanned": 367,
+   "scanned": 374,
    "picked": 1
   },
   {
    "name": "Coaching Real Leaders",
-   "scanned": 38,
+   "scanned": 39,
    "picked": 1
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 56,
+   "scanned": 57,
    "picked": 2
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 68,
+   "scanned": 69,
    "picked": 0
   },
   {
@@ -304,7 +304,7 @@
   },
   {
    "name": "Product Growth (Aakash Gupta)",
-   "scanned": 7,
+   "scanned": 8,
    "picked": 0
   },
   {
@@ -319,7 +319,7 @@
   },
   {
    "name": "Claude Code for Non-Coders",
-   "scanned": 10,
+   "scanned": 11,
    "picked": 0
   },
   {
@@ -354,17 +354,17 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 445,
+   "scanned": 462,
    "picked": 0
   },
   {
    "name": "At The Table with Patrick Lencioni",
-   "scanned": 20,
+   "scanned": 21,
    "picked": 0
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 94,
+   "scanned": 96,
    "picked": 0
   },
   {
@@ -409,7 +409,7 @@
   },
   {
    "name": "Kassenzone CEO Interviews",
-   "scanned": 37,
+   "scanned": 38,
    "picked": 0
   },
   {
@@ -444,7 +444,7 @@
   },
   {
    "name": "Sifted Fintech",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
@@ -519,7 +519,7 @@
   },
   {
    "name": "Sam Harris",
-   "scanned": 2,
+   "scanned": 3,
    "picked": 0
   },
   {
@@ -569,7 +569,7 @@
   },
   {
    "name": "The SaaSiest Podcast",
-   "scanned": 12,
+   "scanned": 13,
    "picked": 4
   },
   {
@@ -579,12 +579,12 @@
   },
   {
    "name": "Reid Hoffman",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
    "name": "Gmail newsletters (other senders)",
-   "scanned": 20,
+   "scanned": 50,
    "picked": 0
   },
   {
@@ -614,7 +614,7 @@
   },
   {
    "name": "Scaling in the Age of AI (SaaStr)",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
@@ -636,6 +636,11 @@
    "name": "McKinsey Podcast",
    "scanned": 1,
    "picked": 0
+  },
+  {
+   "name": "First Round Review",
+   "scanned": 1,
+   "picked": 1
   }
  ]
 }

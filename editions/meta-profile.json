@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -41,13 +41,17 @@
   "Testing several paid channels in parallel for a low-volume, demo-led B2B product: stop rules, leading indicators and defining a positive trend before the test starts",
   "Bringing a prototype to a product team as input for discovery, weighing quick wins against a larger rebuild, and deciding which internal agents and dashboards to retire",
   "Reading an incentive change through the sales mix, auditing whether lifecycle journeys actually enrol users, and pricing large renewals on volume commitments rather than price",
-  "Producing ad creatives with AI when a small team has no designer: a design system derived from the website, sourced messaging, a reusable creative skill and a learning loop from ad performance",
+  "Producing ad creatives with AI in small teams: a design system derived from the website, a library of angles, sourced messaging, a learning loop from ad performance, the right optimisation event per channel and a clean handover to an owner",
   "Evaluating a PR agency by its measurable effect, including AI-search visibility, with explicit preconditions, decision options and a checkpoint",
-  "Learning from how competitors used creators and user-generated ads around a regulatory deadline",
+  "Building a creator and customer-video programme around a regulatory deadline, learning from how competitors did it",
   "Correcting the monthly phasing of a model assumption without changing its totals, and documenting what the fix does not settle",
   "Condensing a growth agenda into short-, mid- and long-term measures with a few decisions for leadership, and showing investors the path from spend to first purchase per channel",
   "Answering an investor's question where a budgeted commercial improvement already shows: a few proof-point slides with like-for-like windows, resolving tensions between slides and keeping figures consistent with the CEO's own pages",
-  "Finding a silently stopped dunning flow for unpaid subscriptions: payment links in reminders, reversible cancellations, read-only access instead of termination and owners for the fixes"
+  "Dunning for unpaid subscriptions done well: payment links in reminders, reversible cancellations, read-only access instead of termination and clear owners",
+  "Designing a sprint system for a marketing team: who sets priorities, who decides the sprint goal, how to plan less and finish more, and how to introduce it to the lead first",
+  "Asking customers how they found the product and reading the answers next to tracking data",
+  "Deciding where AI may act towards customers on its own, with accountability and limits",
+  "Bringing affiliates, creators, advisors and customer referrals onto one partner platform"
  ],
  "personal": [
   "Science and how things work",

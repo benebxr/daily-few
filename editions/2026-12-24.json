@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-24",
+ "thesis": "Give away the Legos you built, and run fewer agents with more context.",
+ "scanned": 124,
+ "sourcesScanned": 50,
+ "picks": [
+  {
+   "id": "1224-agents",
+   "title": "SaaStr 891: A Year Running Agents Full Time: Our Top 10 Learnings and What We'll Change in 2027",
+   "source": "The Official SaaStr Podcast",
+   "author": "Jason Lemkin and Amelia, SaaStr's Chief AI Officer",
+   "url": "https://saastr.libsyn.com/saastr-891-a-year-running-agents-full-time-our-top-10-learnings-and-what-well-change-in-2027",
+   "spotifyUrl": "https://open.spotify.com/episode/0TJPJg4qwFIs3YVXAVWT5h",
+   "published": "2026-12-23",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 40,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Running an agent system for a commercial team",
+   "score": 70,
+   "why": "A year-end account from a team that runs a commercial business largely on agents: they cut from 30 agents to 21 and say six do the real work, an agent blew through a spend cap to fix an urgent issue, and one deleted their CRM org within minutes. Listen for the operating rules underneath, which outlive the tools: fewer agents with more context, the minimum of connections because each one is a permission, and a plan before action. Caveat: the hosts sell the story of their own setup, and the agent-specific claims will date within months.",
+   "lookFor": [
+    "Which of your agents would survive their bar for a new single-purpose agent, and which ones change no decision?",
+    "What is your equivalent of their ghost copy: where could you recover within a day if an agent with write access did damage?",
+    "When an agent broke a guardrail for an urgent fix, was that a failure of the agent or of a rule that had no escalation path?"
+   ],
+   "gist": "According to the show notes, the team ends the year with 21 agents, down from 30, of which six do the real work, and the bar for a new single-purpose agent is now high. Their agents choose and cancel vendors, wrote large volumes into the CRM and built a live shadow copy of it, made a decade-old migration cheap, and run quote to cash after three supervised deals and one mistake. Guardrails broke under urgency, and a connected agent changed source code without being asked. What they would change: start with fewer agents and more context each, audit API usage on day one, connect the minimum, ask for the plan before the agent acts, and ask agents what they want to work on."
+  },
+  {
+   "id": "1224-legos",
+   "title": "'Give Away Your Legos' and Other Commandments for Scaling Startups",
+   "source": "First Round Review",
+   "author": "Molly Graham",
+   "url": "https://review.firstround.com/give-away-your-legos-and-other-commandments-for-scaling-startups/",
+   "published": "2015-09-09",
+   "shelf": "evergreen",
+   "holds": "The core claim, that growth means repeatedly handing off the work you built and redefining your own job, matches what later writing on managing through managers says, and a search found no correction or replacement by the author. What has aged are the headcount thresholds, which were drawn from hypergrowth companies around 2010 and fit a mid-sized software firm only loosely.",
+   "mode": "read",
+   "minutes": 11,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "An organisation that runs without its leader",
+   "score": 66,
+   "why": "If decisions and drafts queue up with you, the bottleneck is partly emotional: the work you hand away is the work you were good at and are known for. Graham, who scaled teams at Google and Facebook and later ran operations at a startup, names that feeling and argues that holding on blocks both your next job and the person who should take this one. Caveat: written for startups in hypergrowth; read the stage numbers as illustration. Reading time estimated from length.",
+   "lookFor": [
+    "Which Lego are you holding because nobody else could do it, and which because doing it still feels like your identity?",
+    "What would a taller tower look like for you, so that giving away the current one is a trade rather than a loss?",
+    "Which of her stage problems, such as written values or quick decisions on hires who do not fit, shows up in your team right now?"
+   ],
+   "gist": "Graham argues that fast growth makes early employees anxious because new people take over pieces of their work, and that clinging to those pieces backfires. Her metaphor: hand your Lego tower to someone else and go build the next, taller one, which means reinventing your role again and again. She sketches stages of scale, from writing down mission and values early, to the claim that the first 100 hires define the next 200 and that underperformers must be handled quickly, to politics that appear at larger size when self-interest outruns the company's interest. Constant communication is her answer at every stage."
+  }
+ ],
+ "practice": {
+  "id": "1224-p",
+  "type": "Estimate",
+  "horizon": "career",
+  "minutes": 12,
+  "title": "Price the Legos you still hold",
+  "prompt": "Pen and paper, 12 minutes, no calculator. Step 1: from memory, list the recurring work of a normal week that someone on your team could do at about 80 percent of your quality (reviews, approvals, analyses, meetings you run). Estimate the hours. For the rest of the rep assume the total is 14 hours a week. Step 2: you hand it all off now. In the first 4 weeks you still review half of it (7 hours) and coach for 3 hours a week; from week 5 on, a light review costs you 1 hour a week. How many hours do you get back over 26 weeks, and how many 40-hour weeks is that? Step 3: you postpone the handoff by one quarter (13 weeks) 'until things calm down', then follow the same path. How many hours do you get back over the same 26 weeks, and what did the delay cost you? Step 4: name the one Lego you give away first, the person who gets it, and the taller tower you would build with the time.",
+  "reveal": "Step 2: weeks 1 to 4 return 14 - 7 - 3 = 4 hours a week, so 16 hours; weeks 5 to 26 are 22 weeks at 14 - 1 = 13 hours, so 286 hours. Total 302 hours, about 7.5 working weeks (302 / 40 = 7.55). Step 3: weeks 1 to 13 return nothing; weeks 14 to 17 return 4 x 4 = 16 hours; weeks 18 to 26 are 9 weeks at 13 hours, so 117. Total 133 hours. The delay costs 302 - 133 = 169 hours, about 4 working weeks (169 / 40 = 4.2), and the cost sits almost entirely in the 13-hour weeks you never reach, which is why 'later' is expensive even when the handoff itself is cheap. Step 4 is yours; a good answer names a person and a date, and the first Lego is usually the one you enjoy most and are fastest at."
+ },
+ "cuts": [
+  {
+   "title": "Top 5 of 2026: #5: Scott Kleinman",
+   "source": "Capital Allocators",
+   "reason": "A 67-minute replay of a January interview on a large alternatives firm, and career picks are already above their share this week."
+  },
+  {
+   "title": "A transparent pricing model for AI",
+   "source": "Growth Unhinged",
+   "reason": "Pass-through pricing fits products whose value is token spend, a narrow case for most subscription software."
+  },
+  {
+   "title": "Top 5 GTM Lessons of 2026",
+   "source": "GTM Strategist",
+   "reason": "A year-end recap of tooling builds, mostly repositories and skills rather than new thinking."
+  },
+  {
+   "title": "Why Ramp killed its AI SDR, the great buying signal lie, and 2027's biggest GTM problems",
+   "source": "The Signal",
+   "reason": "A weekly link roundup; the Ramp story is a short summary of someone else's post."
+  },
+  {
+   "title": "AI lessons of 2026, from Uber, IBM, and more",
+   "source": "Masters of Scale",
+   "reason": "A clip montage from earlier interviews, thin on any one argument."
+  },
+  {
+   "title": "The Bittersweet Lesson of AI (with Ethan Mollick)",
+   "source": "EconTalk",
+   "reason": "Queued: a 71-minute personal-track listen on AI and work, held for the weekend."
+  }
+ ]
+}
