@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-25",
+ "thesis": "Price the customer a discount buys, and ask who reviews the reviewer.",
+ "scanned": 134,
+ "sourcesScanned": 70,
+ "picks": [
+  {
+   "id": "1225-ltv",
+   "title": "The Man Who Brought LTV to CAC to Consumer",
+   "source": "Mostly Metrics",
+   "author": "CJ Gustafson",
+   "url": "https://www.mostlymetrics.com/p/the-man-who-brought-ltv-to-cac-to-consumer",
+   "published": "2026-12-24",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 9,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Unit economics of discount-acquired customers",
+   "score": 68,
+   "why": "Skip the formula refresher and read for the second half: how you acquire a customer changes what that customer is worth, so a cheaper acquisition cost bought with a discount can lower lifetime value at the same time. That matters whenever a promotion or a demand spike fills a cohort and someone wants to read it with last year's lifetime value. Caveat: the evidence is academic work on consumer businesses from 2004 and 2006, and the author maps it to subscription software by analogy. Reading time estimated from length.",
+   "lookFor": [
+    "Which cohort in your base was acquired on different terms than the history your lifetime value is built on?",
+    "If a discount halves a cohort's value, how much cheaper must acquisition be just to keep the ratio, and is that what you see?",
+    "Where does your plan forecast acquisition cost and lifetime value independently, so that a change in one cannot move the other?"
+   ],
+   "gist": "Gustafson traces lifetime value to marketing professors who applied discounted cash flow to single customers, and cites their finding that a 1 percent gain in retention moved estimated firm value far more than the same gain in margin or acquisition cost. He works an example in which optimistic retention assumptions sharply raise what you would pay to acquire a customer. He then cites a 2006 study of a newspaper and an online grocer in which customers acquired with a deep discount were worth about half as much as those acquired without one, and argues that finance teams should revisit lifetime value whenever the acquisition approach changes, including end-of-quarter discount deals in software."
+  },
+  {
+   "id": "1225-ironies",
+   "title": "The Ironies of Automation",
+   "source": "Polymath Investor",
+   "author": "Polymath Investor",
+   "url": "https://www.polymathinvestor.com/p/the-ironies-of-automation",
+   "published": "2026-12-24",
+   "shelf": "evergreen",
+   "mode": "read",
+   "minutes": 6,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Human oversight in an AI-native organisation",
+   "score": 66,
+   "why": "When you design how people and agents work together, 'a human approves every important decision' is the default safeguard, and this short essay explains three ways it quietly stops working: reviewers relax as the machine gets reliable, reviewing work you did not build can be more tiring than building it, and people who never do the work never develop the judgment to review it. It rests on Lisanne Bainbridge's 1983 paper of the same name; a search found later retrospectives that call its problems still unresolved, and no correction. Caveat: written from an investment research desk, with an illustration rather than data. Reading time estimated from length.",
+   "lookFor": [
+    "Of the mistakes your automated work made this year that you know of, how many did a reviewer catch before they reached a customer?",
+    "Which review step in your team is now signed off by habit because the output has been right for months?",
+    "Where will the next team lead learn the judgment to review agent output, if agents already do that work today?"
+   ],
+   "gist": "The author argues that a human in the loop can vanish in practice while every approval is still signed. First, automation complacency: the more reliable the machine, the less carefully people check it, and the hardest errors to catch are those that confirm what the reviewer already believes. Second, supervisory fatigue: when output arrives faster than it can be reviewed, reviewers must rebuild reasoning they did not do. Third, cognitive debt: juniors who delegate the work from day one never build the judgment they will need as reviewers, which follows Bainbridge's point that automation leaves people responsible for exactly the cases it cannot handle while removing the practice they need for them."
+  }
+ ],
+ "practice": {
+  "id": "1225-p",
+  "type": "Teach-back",
+  "horizon": "now",
+  "minutes": 12,
+  "title": "Teach why a discount cohort needs its own lifetime value",
+  "prompt": "Pen and paper, 12 minutes, no calculator. Use the formula from the read: lifetime value = margin per year x retention / (1 + discount rate - retention), with a 10 percent discount rate. Step 1: a full-price cohort earns 100 in margin per year and keeps 80 percent of customers each year. Compute its lifetime value and the most you can pay to acquire one customer at a 3:1 ratio. Step 2: a cohort won with a deep discount earns 80 per year and keeps 70 percent. Compute its lifetime value and the share of the full-price value it keeps. Step 3: the discount cohort cost 60 per customer to acquire. What is its ratio, and what acquisition cost would it need for 3:1? Step 4: does 85 percent retention at 80 margin bring the discount cohort back to the full-price value? Step 5: write the three sentences you would say to a CEO who wants to report the discount cohort's low acquisition cost as an efficiency gain.",
+  "reveal": "Step 1: 100 x 0.8 = 80, divided by (1.1 - 0.8) = 0.3, gives about 267; at 3:1 you can pay about 89. Step 2: 80 x 0.7 = 56, divided by (1.1 - 0.7) = 0.4, gives 140, about 52 percent of the full-price value, close to the 'about half' in the study the read cites. Step 3: 140 / 60 is about 2.3:1; for 3:1 acquisition would have to cost about 47 (140 / 3 = 46.7), so the cheaper cohort is the worse deal. Step 4: 80 x 0.85 = 68, divided by (1.1 - 0.85) = 0.25, gives 272, just above 267, so the discount cohort needs retention above the full-price cohort's to break even. Step 5, one version: the discount lowered acquisition cost and lowered what each customer is worth; on our assumptions the ratio fell from 3 to about 2.3; we will report the cohort separately and judge it on its renewal rate."
+ },
+ "cuts": [
+  {
+   "title": "From layoffs to Canva's AI \"holy grail\": Melanie Perkins on refounding",
+   "source": "Masters of Scale",
+   "reason": "A promising career listen on refounding a company, but the career slot today goes to a sharper argument on oversight."
+  },
+  {
+   "title": "Fanatics CFO on the Economics of Sports IP | Mostly Classics",
+   "source": "Run the Numbers",
+   "reason": "A replayed episode on licensing economics far from software unit economics."
+  },
+  {
+   "title": "Nubank: Coming to America - [Business Breakdowns, EP.250]",
+   "source": "Business Breakdowns",
+   "reason": "A 69-minute company study of a consumer bank's expansion, too long for a short holiday edition."
+  },
+  {
+   "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "Economic history of interest, but one personal-track pick a day is the limit and the weekend already holds one."
+  },
+  {
+   "title": "Who Elected Silicon Valley? (Ep. 509)",
+   "source": "Sam Harris",
+   "reason": "A 67-minute political conversation outside the professional and curiosity tracks."
+  },
+  {
+   "title": "The Bittersweet Lesson of AI (with Ethan Mollick)",
+   "source": "EconTalk",
+   "reason": "Queued: a 71-minute personal-track listen on AI and work, held for the weekend."
+  }
+ ]
+}
