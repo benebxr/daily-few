@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-27",
+ "thesis": "Hire for the culture you want to scale, and keep reviews honest.",
+ "scanned": 158,
+ "sourcesScanned": 68,
+ "picks": [
+  {
+   "id": "1227-meyer",
+   "title": "Danny Meyer on What It Takes to Scale a Restaurant",
+   "source": "Odd Lots",
+   "author": "Joe Weisenthal and Tracy Alloway with Danny Meyer",
+   "url": "https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant",
+   "spotifyUrl": "https://open.spotify.com/episode/4o3qC897oc7Ak4x1FMWAB3",
+   "published": "2026-12-25",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 54,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Scaling an organisation beyond its founder",
+   "score": 62,
+   "why": "A founder who went from one restaurant to Shake Shack talks about scaling a culture that holds without him in the room, the questions he asks when hiring, and a failure he still learns from. Listen for the mechanisms that let standards survive when the founder is not there, and translate them to a commercial team. Caveat: it is a restaurant story told on a book tour, light on numbers, and the summary here rests on the published episode description.",
+   "lookFor": [
+    "Which hiring questions does he use to test for the culture, and what would yours be?",
+    "What does he say made the failure fail, and was it the idea, the timing or the execution?",
+    "Where does he say the culture broke as the company grew, and what did he change?"
+   ],
+   "gist": "Meyer opened Union Square Cafe in 1985 and later built Shake Shack; his new book, What Could Possibly Go Right?, is about scaling an enduring culture. In the episode he recounts successes and failures, including Tabla, an Indian fine-dining restaurant he calls ahead of its time. The hosts discuss how the Great Recession hit New York dining, how Shake Shack sources ingredients for its international locations, and the interview questions he asks people he hires."
+  },
+  {
+   "id": "1227-reviews",
+   "title": "Some fast thoughts on Business Reviews",
+   "source": "Lessons (Molly Graham)",
+   "author": "Molly Graham",
+   "url": "https://mollyg.substack.com/p/some-fast-thoughts-on-business-reviews",
+   "published": "2022-10-27",
+   "shelf": "slow",
+   "holds": "The design questions it asks (cadence matched to how fast metrics move, a small group asking questions, a format that changes as the company does) depend on no tool or market. What has aged: it predates dashboards and agents that can prepare the numbers, which removes the reporting work and leaves the judgment.",
+   "mode": "read",
+   "minutes": 3,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Management review cadence",
+   "score": 60,
+   "why": "A three-minute sanity check before you run another year of weekly management reviews: set the cadence by how fast the numbers move, keep the questioners few and the audience wide, and change the format when it stops catching problems. It is short and opinionated, with no evidence. A search for a newer treatment found operating-cadence guides but nothing that replaces it.",
+   "lookFor": [
+    "Does your review answer the one question she names: are we on track, and if not, why not?",
+    "When did the format of your weekly review last change, and what would you drop first?",
+    "Who in the room asks questions, and who only presents?"
+   ],
+   "gist": "Graham argues that a business review is never finished: metrics, format and attendee list should change as the company changes. Match the cadence to how fast your metrics move and time it with all-hands and board meetings, separate from leadership meetings. Content should answer the CEO's core question of whether the company will meet its goals. Keep the group asking questions small and the audience large. Treat the review as governance and early warning."
+  }
+ ],
+ "practice": {
+  "id": "1227-p",
+  "type": "Argument",
+  "horizon": "year",
+  "minutes": 12,
+  "title": "Argue that a leader's main job is hiring",
+  "prompt": "Pen and paper, 12 minutes. Claim: in a team that has to run without its leader, the leader's main job is hiring, because a culture scales only through the people who carry it. Step 1: write the strongest three-sentence case for the claim, using one idea you expect from the Meyer episode. Step 2: write the strongest three-sentence case against it, built on decision rights, operating cadence and incentives. Step 3: name one situation in which the claim is right and one in which it fails. Step 4: write one sentence that keeps what survives both cases.",
+  "reveal": "For: every rule you write is applied by people who interpret it when you are absent, so whom you hire decides what the rules mean, and a wrong hire in a leadership seat undoes the culture faster than any process can protect it. Against: good people in a system with unclear decision rights, slow reviews or misaligned incentives still route decisions back to the leader, so hiring without redesigning the system recreates the bottleneck. Right when the team is growing fast and each hire sets norms for many others; wrong when the team is stable and decisions pile up because nobody was given the right to make them. One synthesis: hire for judgment, then give those people explicit decision rights and a cadence in which their calls count without yours."
+ },
+ "cuts": [
+  {
+   "title": "How to change a system that feels broken with Toyin Ajayi",
+   "source": "Worklife",
+   "reason": "A thoughtful founder story from healthcare, further from your problems than today's listen."
+  },
+  {
+   "title": "Innovation Summit 2026: Lumen Technologies' Kate Johnson on Reinventing Infrastructure for the AI Era",
+   "source": "HBR IdeaCast",
+   "reason": "A stage interview with broad change themes and little method."
+  },
+  {
+   "title": "A Leader's Guide to Metrics Reviews",
+   "source": "Sachin Rekhi",
+   "reason": "The best practices sit behind a paywall; the free part repeats what today's read covers."
+  },
+  {
+   "title": "Scenario Planning",
+   "source": "Tomasz Tunguz",
+   "reason": "A 2016 note on percent-growth versus team-based models, too basic for you."
+  },
+  {
+   "title": "Rare Earth Elements",
+   "source": "In Our Time",
+   "reason": "Queued: a science hour for a weekend without another personal-track listen."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-26",
+ "thesis": "Read your debt terms like a lender, and manage agents like a team.",
+ "scanned": 158,
+ "sourcesScanned": 68,
+ "picks": [
+  {
+   "id": "1226-covenants",
+   "title": "Financial Covenants in Private Credit Transactions",
+   "source": "Sidley Austin, Private Credit Perspectives",
+   "author": "Sidley Austin LLP",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2026/03/financial-covenants-in-private-credit-transactions",
+   "published": "2026-03-24",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 12,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Debt covenants and adjusted EBITDA",
+   "score": 68,
+   "why": "If your company carries leveraged debt, the covenant decides how much room the plan really has, and few commercial leaders have read one. This lawyer's explainer shows how lenders define debt and EBITDA, which add-backs they cap, how a trailing twelve-month test behaves when strong quarters roll out, and what an equity cure does. Caveat: written from a US lending desk; terms in your own credit agreement override every market norm it quotes. Reading time estimated from length.",
+   "lookFor": [
+    "Which add-backs in your company's adjusted EBITDA would a lender cap, and which would it not accept at all?",
+    "When your strongest quarter drops out of the trailing window, how much cushion is left, and who in the company knows that number?",
+    "Which of your planned costs could you shift between quarters without changing the annual total, and what would that do to the test?"
+   ],
+   "gist": "The article explains that financial covenants work as early-warning tools that force a conversation with lenders while there is still time to act. Maintenance covenants are tested quarterly, usually on debt divided by trailing twelve-month EBITDA, with compliance certificates due 45 to 60 days after quarter end. EBITDA starts from net income and adds back negotiated items such as restructuring costs, transaction expenses and run-rate synergies, which lenders limit with caps. Covenant levels are typically set 25 to 35 percent below the sponsor's projected EBITDA, and an equity cure lets the owner inject money that counts as EBITDA for the test period."
+  },
+  {
+   "id": "1226-mollick",
+   "title": "The Bittersweet Lesson of AI (with Ethan Mollick)",
+   "source": "EconTalk",
+   "author": "Russ Roberts with Ethan Mollick",
+   "url": "https://www.econtalk.org/the-bittersweet-lesson-of-ai/",
+   "spotifyUrl": "https://open.spotify.com/episode/2NCW2Pm43MHXFBjmaGZvHI",
+   "published": "2026-12-21",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 71,
+   "track": "personal",
+   "domain": "Economics of AI and work",
+   "score": 66,
+   "why": "Promoted from the queue, where it waited all week as the weekend's longer listen. A Wharton professor and an economist work through what is left for people when AI does research and code, and the useful thread for you is the claim that directing long-running agents is management: define the goal, what good looks like and how to report back. A search found his book excerpts from the same weeks making the same case, and nothing that contradicts it. Caveat: claims about what current models can do age fast, so take the principles and leave the examples.",
+   "lookFor": [
+    "What does he mean by the jagged frontier, and which of your tasks sit on the wrong side of it?",
+    "Why does the bitter lesson make him doubt that agents need human-designed org structures?",
+    "Where does he still insist on writing first himself, and what is his reason?"
+   ],
+   "gist": "Mollick describes AI capability as jagged: superhuman on some tasks, weak on others people find easy, with the pattern unrelated to human difficulty. As AI moves from chat to agents that work for hours, he argues instructing it becomes management, and cites a study in which managers got better coding results from a model than professional coders did. Drawing on Rich Sutton's bitter lesson, he admits he wrongly assumed agents would need human organisational design to coordinate. He uses AI to fact-check his own book, which also found errors in papers he cited, but writes his drafts himself to avoid anchoring on the model's ideas, and argues that people still decide what AI becomes."
+  }
+ ],
+ "practice": {
+  "id": "1226-p",
+  "type": "Mental math",
+  "horizon": "career",
+  "minutes": 12,
+  "title": "Watch a covenant tighten as a strong quarter rolls out",
+  "prompt": "Pen and paper, 12 minutes, no calculator. A company has net debt of 300 and a maximum leverage covenant of 4.75x debt to trailing twelve-month EBITDA. Its last four quarters of EBITDA were 26, 16, 12 and 21. Step 1: compute today's leverage. Step 2: next quarter replaces the 26. What is the lowest quarterly EBITDA that keeps leverage at or below 4.75x? Step 3: the plan shows 15 for that quarter. Compute leverage and the cushion as a share of trailing EBITDA. Step 4: you can move 3 of planned marketing spend from that quarter to the third quarter without changing the annual total. Recompute leverage. Step 5: if the quarter comes in at 12 instead, how much equity cure would restore compliance? Step 6: write the two sentences you would give a CEO who wants to treat the annual EBITDA total as the only number that matters.",
+  "reveal": "Step 1: 26 + 16 + 12 + 21 = 75; 300 / 75 = 4.0x. Step 2: the trailing EBITDA must be at least 300 / 4.75 = 63.2; without the 26 the other three quarters sum to 49, so the new quarter needs at least 14.2. Step 3: 49 + 15 = 64; 300 / 64 = 4.69x; cushion (64 - 63.2) / 64 = about 1.3 percent, close to a breach. Step 4: 49 + 18 = 67; 300 / 67 = 4.48x, about 6 percent cushion, with the same annual total. Step 5: 49 + 12 = 61, leverage 4.92x; the cure must add 63.2 - 61 = about 2.2 to EBITDA for the test. Step 6, one version: the lender tests every quarter on a rolling window, so the same annual profit can pass or fail depending on when costs land; we should phase deferrable spend into the quarters with room and track the cushion monthly."
+ },
+ "cuts": [
+  {
+   "title": "Private Credit and the Medallia Incident",
+   "source": "The Metrics Brothers",
+   "reason": "Queued: a 29-minute walk through how a leveraged software buyout breaks, a strong career listen once the covenant read has landed."
+  },
+  {
+   "title": "Rare Earth Elements",
+   "source": "In Our Time",
+   "reason": "A solid science hour, held because this weekend already carries a long personal-track listen."
+  },
+  {
+   "title": "Nubank: Coming to America",
+   "source": "Business Breakdowns",
+   "reason": "A 69-minute company study, too long next to today's personal listen and closer to fintech than your live problems."
+  },
+  {
+   "title": "From layoffs to Canva's AI holy grail: Melanie Perkins on refounding",
+   "source": "Masters of Scale",
+   "reason": "A week-old launch story told by the CEO, with more product promotion than method."
+  },
+  {
+   "title": "SaaS is dead.",
+   "source": "Ruben Hassid",
+   "reason": "A hype headline with no evidence behind it."
+  }
+ ]
+}

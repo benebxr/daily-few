@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-28",
+ "thesis": "Read cohorts behind the calendar, and let the roadmap reject things.",
+ "scanned": 158,
+ "sourcesScanned": 68,
+ "picks": [
+  {
+   "id": "1228-cohorts",
+   "title": "Segments vs. Cohorts: What's the Difference?",
+   "source": "The Metrics Brothers",
+   "author": "Dave Kellogg and Ray Rike",
+   "url": "https://podcasts.apple.com/us/podcast/segments-vs-cohorts-whats-the-difference/id1687214133?i=1000758719551",
+   "spotifyUrl": "https://open.spotify.com/episode/3U5f4jT6swZoaeuH86jBTY",
+   "published": "2026-04-01",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 28,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Cohort analysis in pipeline and retention reporting",
+   "score": 66,
+   "why": "When demand spikes, a snapshot ratio of purchases to sign-ups in the same week can show a collapse or a boom that the cohorts never had. Two veteran operators explain why snapshot win rates hide where deals came from, why coverage targets built on them mislead, and why acquisition cohorts predict retention better than a one-year net retention number. Skip the definitions in the first minutes; the value is in the two case stories.",
+   "lookFor": [
+    "Which number in your weekly report is a snapshot ratio that a surge in volume can distort?",
+    "Why does Kellogg prefer close rate over snapshot win rate for setting pipeline coverage?",
+    "Where in your customer lifecycle would a cohort view show an expansion window that an average hides?"
+   ],
+   "gist": "A segment groups records by a shared attribute such as size or vertical; a cohort groups them by a shared starting event and follows them over time, and the two are independent. Snapshot win rates are fast and stable but only count deals that closed in the period. Rike describes a cohort view that exposed a drop in discovery quality after a process change, which the dashboard missed; Kellogg argues coverage targets should come from a cohort-based close rate. They recommend tracking revenue by acquisition cohort and combining both views: segments say what kind of customer, cohorts say what happened."
+  },
+  {
+   "id": "1228-reject",
+   "title": "Your Roadmap Ranks Everything. It Rejects Nothing.",
+   "source": "Scrum.org",
+   "author": "Ralph Jocham",
+   "url": "https://www.scrum.org/resources/blog/your-roadmap-ranks-everything-it-rejects-nothing",
+   "published": "2026-09-06",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 6,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Roadmap governance and strategic choice",
+   "score": 64,
+   "why": "Owning product investment means saying what will not be built. This essay gives you two tools to test any plan, yours or product's: write the opposite of each line to see if it is a real choice, and keep a register of what you decided not to do. Caveat: the usage figure it leans on is single-vendor data from 2019, which the author flags himself. Reading time estimated from length.",
+   "lookFor": [
+    "Run the opposite test on three lines of your next-year plan: which are choices and which are imperatives?",
+    "What did your team decide not to do this quarter, and who is worse off because of it?",
+    "Which items in your backlog or agent list are old enough to be avoided decisions?"
+   ],
+   "gist": "Jocham argues that roadmaps rank items but never reject them, so they cannot express strategy. Following Roger Martin, a real choice is one whose opposite a competitor could pursue and win with; most roadmap lines are imperatives whose opposite is absurd. Prioritisation scores like RICE sort lists without removing anything. He proposes the opposite test, naming a counterexample for each choice, a rejection register kept for a quarter, betting cycles in which rejected pitches must be argued again, and an audit of old backlog items as avoided decisions."
+  }
+ ],
+ "practice": {
+  "id": "1228-p",
+  "type": "First principles",
+  "horizon": "now",
+  "minutes": 12,
+  "title": "Why a weekly conversion ratio lies during a surge",
+  "prompt": "Pen and paper, 12 minutes, no calculator. Every sign-up cohort converts 10 percent within four weeks: 40 percent of its buyers in week 0, 30 percent in week 1, 20 percent in week 2, 10 percent in week 3. Sign-ups have run at 1,000 a week. Step 1: what is the steady-state ratio of purchases to sign-ups in the same week? Step 2: in week A sign-ups jump to 3,000, then return to 1,000. Compute the week A ratio. Step 3: compute the week B ratio. Step 4: suppose the surge cohort really converts only 7 percent. What is the week A ratio now, and could you tell that from the weekly report alone? Step 5: write the one rule you would give your team for reading conversion in a surge.",
+  "reveal": "Step 1: purchases per week = 1,000 x 10 percent = 100, so 10 percent. Step 2: week A purchases = 3,000 x 0.1 x 0.4 = 120 from the new cohort plus 1,000 x 0.1 x (0.3 + 0.2 + 0.1) = 60 from the older ones, 180 in total; 180 / 3,000 = 6 percent, an apparent collapse with no change in behaviour. Step 3: week B = 1,000 x 0.1 x 0.4 = 40, plus 3,000 x 0.1 x 0.3 = 90, plus 1,000 x 0.1 x 0.3 = 30, 160 in total; 160 / 1,000 = 16 percent, an apparent boom. Step 4: 3,000 x 0.07 x 0.4 = 84, plus 60 = 144; 144 / 3,000 = 4.8 percent, which you cannot separate from the timing effect in step 2 without the cohort view. Step 5, one version: in a surge, judge conversion only by sign-up cohort at a fixed age, and treat any same-week ratio as volume news."
+ },
+ "cuts": [
+  {
+   "title": "The Agentic Work Unit (AWU)",
+   "source": "The Metrics Brothers",
+   "reason": "A sharp debate about one vendor's agent pricing metric, closer to pricing news than to your problems this week."
+  },
+  {
+   "title": "The Red Flag Behind \"That's Not My Responsibility\"",
+   "source": "The Jefferson Fisher Podcast",
+   "reason": "The title promises accountability; the episode is about household relationships."
+  },
+  {
+   "title": "The Ultimate Guide to Managing a Team of Agents",
+   "source": "Product Growth (Aakash Gupta)",
+   "reason": "Mostly a comparison of current tools, below your level on agent setup."
+  },
+  {
+   "title": "My predictions for B2B in 2027",
+   "source": "Elena's Growth Scoop",
+   "reason": "Predictions, which teach less than a principle."
+  },
+  {
+   "title": "Why Ramp killed its AI SDR, the great buying signal lie, and 2027's biggest GTM problems",
+   "source": "The Signal",
+   "reason": "A weekly roundup; none of its linked pieces beat today's picks."
+  },
+  {
+   "title": "AI lessons of 2026, from Uber, IBM, and more",
+   "source": "Masters of Scale",
+   "reason": "A year-end clip compilation, too thin per topic."
+  }
+ ]
+}
