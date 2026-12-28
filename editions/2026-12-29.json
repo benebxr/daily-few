@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-29",
+ "thesis": "Cut the deck to its essence, and say the hard thing early.",
+ "scanned": 131,
+ "sourcesScanned": 61,
+ "picks": [
+  {
+   "id": "1229-simply",
+   "title": "353. Simply Speaking: Why Less Can Be More in Communication",
+   "source": "Think Fast Talk Smart",
+   "author": "Matt Abrahams with Garr Reynolds",
+   "url": "https://www.fastersmarter.io/353-simply-speaking-why-less-can-be-more-in-communication/",
+   "spotifyUrl": "https://open.spotify.com/episode/2MmKYWvZTmgyLwZ7GH3KCz",
+   "published": "2026-12-28",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 21,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Board and executive communication",
+   "score": 63,
+   "why": "Before a budget session, the risk is a deck that hides the one decision under ten defensible slides. The author of Presentation Zen gives you three working rules: cut what is not essential, plan away from the screen, and present data by saying why it matters. The cross-cultural section in the second half is less relevant; the opening and the closing three ingredients carry the value.",
+   "lookFor": [
+    "If your next board chapter had 30 seconds, what is the one sentence the room must remember?",
+    "Where in your current deck does complexity stand in for rigour?",
+    "Which slide could become a sentence you say, or a sketch you draw live?"
+   ],
+   "gist": "Reynolds argues that simple communication takes more effort, and that the effort serves the audience. He draws on three Japanese ideas: simplicity (remove the nonessential), restraint (make hard choices about what to leave out) and naturalness (speak conversationally instead of reading bullets). Common failures are rambling before the point, dense bullets that look serious, and hiding behind complexity for fear of seeming shallow. His three ingredients: plan analog, clarify the audience and your why, and find the essence by cutting a 30-minute talk to 30 seconds."
+  },
+  {
+   "id": "1229-accountability",
+   "title": "277. The Heart of Accountability",
+   "source": "At The Table with Patrick Lencioni",
+   "author": "Patrick Lencioni and Cody Thompson",
+   "url": "https://podcasts.apple.com/us/podcast/the-heart-of-accountability/id1474171732?i=1000789744808",
+   "spotifyUrl": "https://open.spotify.com/episode/6XWHJhvbpoP00MeHGH2r9z",
+   "published": "2026-09-15",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 23,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Accountability in a second leadership layer",
+   "score": 62,
+   "why": "An organisation that runs without you needs leads who hold each other to commitments, and the usual blocker is that they avoid the conversation and call it kindness. Lencioni names that pattern and gives a simple escalation from direct conversation to consequence. Caveat: his team model is popular rather than tested; practitioner critics call it too simple, so take the conversation habits and leave the pyramid.",
+   "lookFor": [
+    "Which conversation with a direct report have you postponed, and whom does the delay protect?",
+    "What is the step between a first honest conversation and a consequence in your team today?",
+    "How would your leads hold each other accountable if you were out for a month?"
+   ],
+   "gist": "Lencioni and Thompson argue that avoiding hard feedback is often self-protection dressed as compassion, and that real accountability means caring enough to tell the truth at the cost of being disliked for a while. They separate accountability from punishment: address problems early, before they reach firing. Vulnerability-based trust makes these conversations possible, and timing matters, but leaders should lean toward having the conversation. The close urges you to run toward the uncomfortable conversation you have been avoiding."
+  }
+ ],
+ "practice": {
+  "id": "1229-p",
+  "type": "Teach-back",
+  "horizon": "year",
+  "minutes": 10,
+  "title": "Teach a new lead how to hold a commitment",
+  "prompt": "Pen and paper, 10 minutes. You have promoted a strong individual performer to lead a team, and one of their reports has missed the same commitment twice. Step 1: using Reynolds' 30-second cut, write the one sentence the new lead must believe about accountability. Step 2: write a three-rung ladder from first conversation to consequence, one sentence per rung, in the words the lead would actually say. Step 3: write the one question the lead should ask themselves to test whether they are protecting the report or themselves. Step 4: teach all of it aloud in 90 seconds, without notes, as if to the lead.",
+  "reveal": "One version. Step 1: telling someone the truth early is how you help them, and waiting is how you protect yourself. Step 2: rung one, 'You committed to X by Friday and it slipped twice; what is getting in the way?'; rung two, 'We agreed on a fix last week and it has not held; here is what happens if it slips again, and here is the help I can give'; rung three, the stated consequence, carried out. Step 3: 'If I wait another week, who is that easier for?' If your 90 seconds ran long, the cut in Step 1 was not sharp enough."
+ },
+ "cuts": [
+  {
+   "title": "212. George Storm, CRO at N.rich - Why your SaaS Forecasting Is Broken & Inaccurate",
+   "source": "The SaaSiest Podcast",
+   "reason": "Queued: a 59-minute year-horizon listen on forecasting in ranges, too long while the editions are kept short."
+  },
+  {
+   "title": "What's More Important: Gross \"Margins\" or \"Profits\"?",
+   "source": "Mostly Metrics",
+   "reason": "A sharp career-horizon read on margin rate versus profit pool, but this edition owes now and year."
+  },
+  {
+   "title": "Fanatics CFO on the Economics of Sports IP",
+   "source": "Run the Numbers",
+   "reason": "A re-run on capital allocation in a consumer conglomerate, far from a software revenue leader's week."
+  },
+  {
+   "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+   "source": "Odd Lots",
+   "reason": "A 70-minute economics tribute, a personal-track listen better placed on a weekend."
+  },
+  {
+   "title": "The Future of Math (with David Bessis)",
+   "source": "EconTalk",
+   "reason": "A 78-minute personal-track conversation, too long for a weekday."
+  },
+  {
+   "title": "Sales Forecasts and Pipeline Reviews: Why and How",
+   "source": "Point Nine",
+   "reason": "A 2020 primer on forecast categories, below your level."
+  }
+ ]
+}
