@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-30",
+ "thesis": "Assume the launch failed, and forecast in ranges.",
+ "scanned": 115,
+ "sourcesScanned": 75,
+ "picks": [
+  {
+   "id": "1230-premortem",
+   "title": "The Pre-Mortem Method",
+   "source": "Psychology Today (Seeing What Others Don't)",
+   "author": "Gary Klein",
+   "url": "https://www.psychologytoday.com/us/blog/seeing-what-others-dont/202101/the-pre-mortem-method",
+   "published": "2021-01-14",
+   "shelf": "evergreen",
+   "holds": "The method rests on a simple social mechanism: stating that the plan has already failed makes doubt the assignment instead of disloyalty, and that holds in any team. What has aged is the evidence claim around it: the often-quoted 30 percent gain from prospective hindsight measured how many reasons people produced, not whether they were right, and the main study used students judging a hypothetical plan.",
+   "mode": "read",
+   "minutes": 5,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Launch and go/no-go decisions",
+   "score": 66,
+   "why": "When a team wants to ship on a date you doubt, a pre-mortem turns your objection into their list: everyone writes why the launch failed, and the strongest reasons become launch conditions with owners. Klein invented the method, so read the evidence section as the originator's case; the study is small and measured lower overconfidence, not better outcomes.",
+   "lookFor": [
+    "Why does 'the plan has failed, tell me why' surface more than 'does anyone see problems'?",
+    "Which two execution errors does Klein say ruin a pre-mortem, and which one would you make?",
+    "How would you turn the top three failure reasons into conditions that someone other than you owns?"
+   ],
+   "gist": "Klein's pre-mortem runs at a project kickoff: the leader states that the plan has failed badly, each person writes reasons for two minutes, then the group goes round the room naming one new reason each, with the leader going first to model candor. A second two-minute round collects actions against the listed problems, and a newer step rates each problem for likelihood, impact and ease of prevention. He cites a 2010 study with 178 students in which the pre-mortem cut overconfidence in a plan more than a plain critique or a pros-and-cons list. Common errors are asking what could go wrong instead of declaring failure, and letting senior people dominate."
+  },
+  {
+   "id": "1230-forecast",
+   "title": "212. George Storm, CRO at N.rich - Why your SaaS Forecasting Is Broken & Inaccurate",
+   "source": "The SaaSiest Podcast",
+   "author": "George Storm",
+   "url": "https://saasnordic.podbean.com/e/212-george-storm-cro-at-nrich-why-your-saas-forecasting-is-broken-inaccurate/",
+   "spotifyUrl": "https://open.spotify.com/episode/0Ai7lJqKzWMxKXldnWab8i",
+   "published": "2026-05-28",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 59,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Forecasting and plan delivery",
+   "score": 63,
+   "why": "Promoted from the queue: once a plan is approved, the job becomes reporting against it, and a single-number forecast forces you to be either wrong or sandbagging. Storm argues for ranges, explicit market regimes and a weekly forecast loop. Caveat: he speaks from a sales-led, account-based motion and his company sells into it, so translate win rates and coverage into your own funnel stages and skip the product passages.",
+   "lookFor": [
+    "Which inputs in your forecast are single point estimates that should be ranges?",
+    "What would tell you within two weeks that you have moved from a calm to a turbulent regime?",
+    "Which weekly indicator would have warned you before your last surprise miss?"
+   ],
+   "gist": "Storm argues that a static quarterly forecast built on historical win rates no longer fits a volatile market. He models forecasts as ranges and probabilities, and asks revenue leaders to read macro signals such as layoffs, budget freezes, acquisitions and interest rates into pipeline confidence. His device is the regime: calm, turbulent or stormy, each with its own win rates, sales cycles, deal sizes and coverage needs. The fix is a continuous loop with indicators reviewed weekly instead of a quarterly reset."
+  }
+ ],
+ "practice": {
+  "id": "1230-p",
+  "type": "Estimate",
+  "horizon": "year",
+  "minutes": 12,
+  "title": "Forecast a month in three regimes, then run a pre-mortem on it",
+  "prompt": "Pen and paper, 12 minutes. A self-serve product is planning next month's new paying customers. Your team gives you three regimes: calm, 10,000 trial sign-ups converting at 4 percent; turbulent, 8,000 at 3.5 percent; stormy, 6,000 at 3 percent. You judge the odds at 50, 35 and 15 percent. Step 1: compute new customers in each regime. Step 2: compute the probability-weighted expectation. Step 3: pick the number you would commit to if you want roughly an 85 percent chance of reaching it. Step 4: assume the month closed at the stormy number; write three reasons that would have to be true and, for each, one signal you could read by the end of week two. Step 5: write one sentence for your CEO that states the expectation, the range and when you will know which regime you are in.",
+  "reveal": "Step 1: 10,000 x 4% = 400; 8,000 x 3.5% = 280; 6,000 x 3% = 180. Step 2: 0.5 x 400 + 0.35 x 280 + 0.15 x 180 = 200 + 98 + 27 = 325. Step 3: calm or turbulent happens with 50 + 35 = 85 percent, and both deliver at least 280, so commit to 280. Note that the calm plan of 400 is the best case, and committing to it as the single number means committing to the regime with only a coin-flip chance. Step 5, one version: 'We expect about 325 new customers, between 180 and 400; we commit to 280 and will know by the end of week two from sign-up volume and day-7 conversion which regime we are in.'"
+ },
+ "cuts": [
+  {
+   "title": "Your Complete Guide to Bank Accounts and Cash Management",
+   "source": "Mostly Metrics",
+   "reason": "A clear treasury primer by funding stage, but cash management sits outside a revenue leader's levers."
+  },
+  {
+   "title": "From layoffs to Canva's AI \"holy grail\": Melanie Perkins on refounding",
+   "source": "Masters of Scale",
+   "reason": "A news-driven CEO interview about one company's reset, light on transferable method."
+  },
+  {
+   "title": "The Conversations Leaders Need to Keep Having in 2027",
+   "source": "HBR IdeaCast",
+   "reason": "A year-end recap of earlier interviews, and the episode page could not be fetched in this run."
+  },
+  {
+   "title": "The in-house vs. agency debate misses the real paid media problem",
+   "source": "MarTech",
+   "reason": "On point for how to staff paid media, but the page blocked every fetch, so it could not be verified."
+  },
+  {
+   "title": "Rollbacks & Redirects: Project Considerations when Launching a Rewrite Website",
+   "source": "Atomic Object",
+   "reason": "A sound launch checklist, below your level and thinner than the pre-mortem on who owns each condition."
+  },
+  {
+   "title": "Rare Earth Elements",
+   "source": "In Our Time",
+   "reason": "Queued: a science hour for a weekend without another personal-track listen."
+  }
+ ]
+}

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28",
- "window": "cumulative since 16.09.2026; last sweep 28.12.2026",
+ "updated": "2026-12-29",
+ "window": "cumulative since 16.09.2026; last sweep 29.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 931,
+   "scanned": 945,
    "picked": 27
   },
   {
@@ -24,22 +24,22 @@
   },
   {
    "name": "Superhuman AI",
-   "scanned": 141,
+   "scanned": 143,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 150,
+   "scanned": 152,
    "picked": 0
   },
   {
    "name": "Doomberg",
-   "scanned": 29,
+   "scanned": 31,
    "picked": 0
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 150,
+   "scanned": 153,
    "picked": 8
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "name": "Lenny's Newsletter",
-   "scanned": 55,
+   "scanned": 56,
    "picked": 0
   },
   {
@@ -79,7 +79,7 @@
   },
   {
    "name": "The Anthropic Stack",
-   "scanned": 31,
+   "scanned": 32,
    "picked": 0
   },
   {
@@ -119,27 +119,27 @@
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 78,
+   "scanned": 79,
    "picked": 6
   },
   {
    "name": "Lenny's Podcast",
-   "scanned": 81,
+   "scanned": 82,
    "picked": 3
   },
   {
    "name": "EconTalk",
-   "scanned": 90,
+   "scanned": 91,
    "picked": 4
   },
   {
    "name": "The Knowledge Project",
-   "scanned": 68,
+   "scanned": 69,
    "picked": 1
   },
   {
    "name": "Masters of Scale",
-   "scanned": 222,
+   "scanned": 225,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 72,
+   "scanned": 74,
    "picked": 17
   },
   {
@@ -159,7 +159,7 @@
   },
   {
    "name": "Polymath Investor",
-   "scanned": 24,
+   "scanned": 25,
    "picked": 1
   },
   {
@@ -189,22 +189,22 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 252,
+   "scanned": 254,
    "picked": 20
   },
   {
    "name": "BenAI",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
    "name": "In Our Time",
-   "scanned": 127,
+   "scanned": 129,
    "picked": 7
   },
   {
    "name": "Worklife with Molly Graham",
-   "scanned": 77,
+   "scanned": 79,
    "picked": 3
   },
   {
@@ -229,7 +229,7 @@
   },
   {
    "name": "Ruben Hassid",
-   "scanned": 8,
+   "scanned": 9,
    "picked": 0
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 263,
+   "scanned": 266,
    "picked": 11
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 107,
+   "scanned": 109,
    "picked": 7
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 131,
+   "scanned": 133,
    "picked": 0
   },
   {
@@ -269,7 +269,7 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 391,
+   "scanned": 394,
    "picked": 1
   },
   {
@@ -279,7 +279,7 @@
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 58,
+   "scanned": 59,
    "picked": 2
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 71,
+   "scanned": 72,
    "picked": 0
   },
   {
@@ -304,7 +304,7 @@
   },
   {
    "name": "Product Growth (Aakash Gupta)",
-   "scanned": 11,
+   "scanned": 12,
    "picked": 0
   },
   {
@@ -324,12 +324,12 @@
   },
   {
    "name": "Ray Dalio",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
   },
   {
    "name": "LinkedIn newsletters",
-   "scanned": 10,
+   "scanned": 11,
    "picked": 0
   },
   {
@@ -354,17 +354,17 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 500,
+   "scanned": 508,
    "picked": 0
   },
   {
    "name": "At The Table with Patrick Lencioni",
-   "scanned": 24,
+   "scanned": 25,
    "picked": 1
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 102,
+   "scanned": 105,
    "picked": 0
   },
   {
@@ -399,7 +399,7 @@
   },
   {
    "name": "Business Breakdowns",
-   "scanned": 14,
+   "scanned": 15,
    "picked": 0
   },
   {
@@ -409,7 +409,7 @@
   },
   {
    "name": "Kassenzone CEO Interviews",
-   "scanned": 41,
+   "scanned": 43,
    "picked": 0
   },
   {
@@ -569,8 +569,8 @@
   },
   {
    "name": "The SaaSiest Podcast",
-   "scanned": 14,
-   "picked": 4
+   "scanned": 26,
+   "picked": 5
   },
   {
    "name": "Pragmatic Engineer",
@@ -584,7 +584,7 @@
   },
   {
    "name": "Gmail newsletters (other senders)",
-   "scanned": 80,
+   "scanned": 84,
    "picked": 0
   },
   {
@@ -599,7 +599,7 @@
   },
   {
    "name": "Other newsletters and promotions",
-   "scanned": 28,
+   "scanned": 51,
    "picked": 0
   },
   {
@@ -664,8 +664,13 @@
   },
   {
    "name": "Adam Grant (Granted)",
-   "scanned": 1,
+   "scanned": 2,
    "picked": 0
+  },
+  {
+   "name": "Psychology Today (Gary Klein)",
+   "scanned": 2,
+   "picked": 1
   }
  ]
 }
