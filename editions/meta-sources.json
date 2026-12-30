@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29",
- "window": "cumulative since 16.09.2026; last sweep 29.12.2026",
+ "updated": "2026-12-30",
+ "window": "cumulative since 16.09.2026; last sweep 30.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 945,
-   "picked": 27
+   "scanned": 953,
+   "picked": 28
   },
   {
    "name": "MKT1 Newsletter",
@@ -19,17 +19,17 @@
   },
   {
    "name": "Tomasz Tunguz",
-   "scanned": 35,
+   "scanned": 37,
    "picked": 2
   },
   {
    "name": "Superhuman AI",
-   "scanned": 143,
+   "scanned": 145,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 152,
+   "scanned": 154,
    "picked": 0
   },
   {
@@ -39,7 +39,7 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 153,
+   "scanned": 155,
    "picked": 8
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "name": "The Diff",
-   "scanned": 29,
+   "scanned": 30,
    "picked": 0
   },
   {
@@ -114,13 +114,13 @@
   },
   {
    "name": "Growth Unhinged",
-   "scanned": 38,
+   "scanned": 39,
    "picked": 9
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 79,
-   "picked": 6
+   "scanned": 81,
+   "picked": 7
   },
   {
    "name": "Lenny's Podcast",
@@ -129,7 +129,7 @@
   },
   {
    "name": "EconTalk",
-   "scanned": 91,
+   "scanned": 92,
    "picked": 4
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "name": "Masters of Scale",
-   "scanned": 225,
+   "scanned": 227,
    "picked": 0
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "name": "Mostly Metrics",
-   "scanned": 74,
+   "scanned": 75,
    "picked": 17
   },
   {
@@ -159,7 +159,7 @@
   },
   {
    "name": "Polymath Investor",
-   "scanned": 25,
+   "scanned": 26,
    "picked": 1
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 254,
+   "scanned": 256,
    "picked": 20
   },
   {
@@ -199,7 +199,7 @@
   },
   {
    "name": "In Our Time",
-   "scanned": 129,
+   "scanned": 131,
    "picked": 7
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 266,
+   "scanned": 269,
    "picked": 11
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 109,
+   "scanned": 110,
    "picked": 7
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 133,
+   "scanned": 136,
    "picked": 0
   },
   {
@@ -269,7 +269,7 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 394,
+   "scanned": 396,
    "picked": 1
   },
   {
@@ -279,12 +279,12 @@
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 59,
+   "scanned": 60,
    "picked": 2
   },
   {
    "name": "Worklife",
-   "scanned": 9,
+   "scanned": 11,
    "picked": 0
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 72,
+   "scanned": 73,
    "picked": 0
   },
   {
@@ -304,7 +304,7 @@
   },
   {
    "name": "Product Growth (Aakash Gupta)",
-   "scanned": 12,
+   "scanned": 14,
    "picked": 0
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 508,
+   "scanned": 516,
    "picked": 0
   },
   {
@@ -364,7 +364,7 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 105,
+   "scanned": 107,
    "picked": 0
   },
   {
@@ -399,7 +399,7 @@
   },
   {
    "name": "Business Breakdowns",
-   "scanned": 15,
+   "scanned": 17,
    "picked": 0
   },
   {
@@ -409,7 +409,7 @@
   },
   {
    "name": "Kassenzone CEO Interviews",
-   "scanned": 43,
+   "scanned": 45,
    "picked": 0
   },
   {

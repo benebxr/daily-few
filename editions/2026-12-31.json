@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-31",
+ "thesis": "Write choices before the plan, and expect agents to churn you.",
+ "scanned": 96,
+ "sourcesScanned": 76,
+ "picks": [
+  {
+   "id": "1231-planstrategy",
+   "title": "A Plan Is Not a Strategy",
+   "source": "Harvard Business Review (video)",
+   "author": "Roger L. Martin",
+   "url": "https://www.youtube.com/watch?v=iuYlGRnC7J8",
+   "published": "2022",
+   "shelf": "evergreen",
+   "holds": "The core test still holds: a strategy is a small set of choices about where to play and how to win, and a list of initiatives with budgets is a plan that avoids those choices. What has aged is the Southwest case, which is decades old, and the advice rests on Martin's consulting experience rather than controlled evidence, so treat it as a discipline for writing, not a proven predictor of results.",
+   "mode": "watch",
+   "minutes": 10,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Strategy writing",
+   "score": 69,
+   "why": "When you turn a fact base into next year's strategy, the pull is to write a plan: goals, initiatives, owners, budget. Martin explains in about ten minutes why that feels safe and produces no strategy, and what to write first instead. Length is an estimate from third-party descriptions; HBR published it in 2022 and it is free on YouTube.",
+   "lookFor": [
+    "Why does Martin say planning is comforting, and which part of your current draft is comfort rather than choice?",
+    "What is his definition of strategy, and which of your priorities would a competitor be glad to see you choose?",
+    "Which questions does he say you must answer before any initiative list is written?"
+   ],
+   "gist": "Martin argues that most strategic planning produces a list of initiatives, goals and budgets, which feels productive because everything in it is under your control. Strategy is different: an integrated set of choices about where to play and how to win that positions you to win against competitors, and it cannot be proven in advance. He contrasts planning with strategy using an airline case and asks leaders to accept that discomfort and uncertainty are signs that a real choice is being made. The plan follows the strategy, never the other way round."
+  },
+  {
+   "id": "1231-agentchurn",
+   "title": "SaaStr 892: Your Agents Will Pick New Vendors in 2027. Jason Lemkin on Surviving the End of Durable Revenue.",
+   "source": "The Official SaaStr Podcast",
+   "author": "Jason Lemkin, interviewed by Bardia Shahali",
+   "url": "https://saastr.libsyn.com/saastr-892-your-agents-will-pick-new-vendors-in-2027-jason-lemkin-on-surviving-the-end-of-durable-revenue",
+   "published": "2026-12-30",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 48,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "Retention and AI in go-to-market",
+   "score": 64,
+   "why": "If agents start choosing and cancelling software on their own, gross retention becomes a product-quality number rather than a contract number, and that changes how you plan revenue for next year. Lemkin argues this from running his own business with 21 agents and three people; treat it as one operator's experience, and his claims about whole markets as opinion. Spotify link not verified yet; search the exact title in Spotify.",
+   "lookFor": [
+    "Which signals does he say disappear when an agent rather than a person decides to cancel?",
+    "What does he mean by revenue no longer being durable, and which part of your own plan assumes it is?",
+    "Where does he draw the line between build and buy, and why does it move after hundreds of hours with an agent?"
+   ],
+   "gist": "Filmed at a GTM leaders event, Lemkin describes what running a business with 21 agents taught him: revenue that once felt safe past a certain size can now erode within a quarter or two. Buyers budget for agents one year at a time and refuse long contracts, and agents themselves cancel tools that fail them, often without the warning signals a human customer gives. He covers which GTM roles changed most, why the account executive changed least, how agents behave in production and why hard data from APIs keeps them honest, and when to build instead of buy."
+  }
+ ],
+ "practice": {
+  "id": "1231-p",
+  "type": "Argument",
+  "horizon": "now",
+  "minutes": 12,
+  "title": "Turn a plan into two choices, then argue the opposite",
+  "prompt": "Pen and paper, 12 minutes. A software company's draft plan for next year lists eight initiatives: new website, more paid social, a partner channel, an events programme, content for AI search, a new pricing tier, a retention programme and a first enterprise sales team. Step 1: write one sentence for where to play (which customers, which use, which channel) and one for how to win there. Step 2: for each of the eight initiatives, mark it 'serves the choice', 'neutral' or 'against the choice'. Step 3: write the opposite of your where-to-play sentence and argue in three lines why a competitor could win with it. If you cannot, your sentence is not a choice yet; rewrite it. Step 4: name the one initiative you would stop or start later, and the argument a colleague who owns it would make against you.",
+  "reveal": "A useful check from Martin: a real choice has an opposite that is not stupid. 'We serve mid-size customers well' fails, because nobody would choose to serve them badly; 'we win with mid-size teams that use the product every day, reached through implementation partners' passes, because a rival could win with occasional users reached through self-serve ads. Most plans mark five or more initiatives as neutral, which means they are kept for comfort. The initiative to stop is usually one that is neutral and owned by the most senior person in the room, and the counterargument you must answer is that it protects next quarter's number."
+ },
+ "cuts": [
+  {
+   "title": "The growth tactics that defined 2026",
+   "source": "Growth Unhinged",
+   "reason": "Dense with case numbers on paid, creators and AI search, but a year-end roundup of earlier posts that you mostly know."
+  },
+  {
+   "title": "The Conversations Leaders Need to Keep Having in 2027",
+   "source": "HBR IdeaCast",
+   "reason": "A compilation of earlier interviews, broad and light on method."
+  },
+  {
+   "title": "Rogo: Investing Superintelligence - [Business Breakdowns, EP.251]",
+   "source": "Business Breakdowns",
+   "reason": "A single-company story about AI for investment research, far from a revenue leader's levers."
+  },
+  {
+   "title": "The Future of Math (with David Bessis)",
+   "source": "EconTalk",
+   "reason": "A 78-minute personal-track listen, too long for a weekday; a weekend candidate."
+  },
+  {
+   "title": "Technical Analysis for People Who Don't Believe in Technical Analysis - Part II",
+   "source": "Polymath Investor",
+   "reason": "A personal investing read; no slot on a professional weekday."
+  },
+  {
+   "title": "Rare Earth Elements",
+   "source": "In Our Time",
+   "reason": "Queued: a science hour for a weekend without another personal-track listen."
+  }
+ ]
+}
