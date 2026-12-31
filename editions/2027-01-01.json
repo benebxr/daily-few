@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-01",
+ "thesis": "Debt compounds while growth slows, and churn shrinks the base.",
+ "scanned": 101,
+ "sourcesScanned": 67,
+ "picks": [
+  {
+   "id": "0101-medallia",
+   "title": "Private Credit and the Medallia Incident",
+   "source": "The Metrics Brothers",
+   "author": "Dave Kellogg and Ray Rike",
+   "url": "https://podcasts.apple.com/us/podcast/private-credit-and-the-medallia-incident/id1687214133?i=1000767632420",
+   "spotifyUrl": "https://open.spotify.com/episode/0Dpp4pyFAx4tWDrIaOWdql",
+   "published": "2026-05-13",
+   "shelf": "slow",
+   "mode": "listen",
+   "minutes": 29,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "PE finance and covenants",
+   "score": 70,
+   "why": "A leadership seat in a sponsor-backed software company means reading the debt as closely as the pipeline: PIK interest, bullet maturities and covenants decide how much room a bad year leaves you. Two operators walk through one well-documented buyout where slower growth, higher rates and compounding interest broke the model together. Since the episode aired the case has run its course: the lenders took control in mid-2026 and the sponsor's equity was written off, so listen to the mechanics and treat the market sizing numbers as a spring 2026 snapshot.",
+   "lookFor": [
+    "Why do they call covenants the third rail, and which covenant metrics do they want on page one of every board dashboard?",
+    "How does pay-in-kind interest turn a manageable year into a coverage problem two years later?",
+    "Which three assumptions moved together in the case, and which of them could management have influenced?"
+   ],
+   "gist": "Kellogg and Rike explain private credit as non-bank lending with a repayment-first mindset, from venture debt to the debt in leveraged buyouts, priced as floating rate plus a spread. They define the terms that matter: warrants as a small sweetener, pay-in-kind interest that adds to principal, bullet loans due at maturity, and covenants on liquidity, EBITDA, ARR growth and coverage that let lenders act when tripped. They then walk through a 2021 buyout financed partly with debt, where growth slowed, base rates rose and PIK interest grew the balance until EBITDA no longer covered interest and the lenders took the company. Their closing point: these structures look stable until several manageable pressures arrive at once."
+  },
+  {
+   "id": "0101-baserates",
+   "title": "Shrink or Switch",
+   "source": "Tomasz Tunguz",
+   "author": "Tomasz Tunguz",
+   "url": "https://tomtunguz.com/base-rates-for-ndr-in-2027/",
+   "published": "2026-12-30",
+   "shelf": "fast",
+   "mode": "read",
+   "minutes": 5,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Retention and planning",
+   "score": 63,
+   "why": "When you plan next year's growth, the retention assumption under the existing base often matters more than any new initiative, and blended benchmarks make it look safer than it is. Tunguz sets out base rates for net retention that split AI vendors from conventional software and shows how the blended medians hide the gap. The headline base rates come from one procurement platform's data, which I could not find published separately, and his valuation basket is self-built; use the piece for the outside-view habit and the benchmark list, not as your own retention number.",
+   "lookFor": [
+    "Which benchmarks does he cite for median net retention, and how far apart are their bottom quartiles?",
+    "What does 'blended medians fold expansion together with flat renewals' mean for the retention line in your own plan?",
+    "If your base rate for the installed base is below 100 percent, how much new business does it take just to stand still?"
+   ],
+   "gist": "Tunguz argues that net dollar retention now splits by category: procurement data he cites puts returning AI vendors far above 100 percent and conventional software below it, so a software company should plan to shrink its existing revenue unless it adds AI products. Across approved procurement requests, AI's share of software and IT spend rose sharply in a year while traditional software barely grew and IT services fell. Public and private benchmark medians still sit just above 100 percent because they mix fast-expanding AI revenue with flat or shrinking seat renewals, and the bottom quartile in one panel slipped three points in a year. He also shows a valuation gap between AI and non-AI software in his own basket."
+  }
+ ],
+ "practice": {
+  "id": "0101-p",
+  "type": "Mental math",
+  "horizon": "career",
+  "minutes": 12,
+  "title": "Watch interest in kind eat a coverage ratio",
+  "prompt": "Pen and paper, 12 minutes, no calculator. A software company carries debt of 400 at 11 percent interest. For two years the interest is paid in kind: it is added to the principal instead of paid in cash. EBITDA is 60 and stays flat. Step 1: compute the debt after year 1 and after year 2. Step 2: in year 3 interest turns to cash at 11 percent on the new balance. Compute the cash interest and the interest coverage (EBITDA divided by interest). Step 3: base rates have risen and the loan now costs 13 percent. Recompute interest and coverage. Step 4: the loan has a covenant of at least 1.5x interest coverage. What EBITDA does year 3 need at 13 percent, and by what percentage must EBITDA grow from 60? Step 5: write two sentences you would put on page one of a board dashboard about this loan.",
+  "reveal": "Step 1: 400 x 1.11 = 444; 444 x 1.11 = 492.84, call it 493. Step 2: 493 x 0.11 = 54.2 of cash interest; coverage 60 / 54.2 = 1.11x, already below the 1.5x covenant. Step 3: 493 x 0.13 = 64.1; coverage 60 / 64.1 = 0.94x, so EBITDA no longer covers interest. Step 4: 1.5 x 64.1 = 96.1 of EBITDA, which is 60 percent growth on 60 in two years with no new debt. Note that the PIK years alone added 93 to the debt, about 23 percent, while EBITDA stood still. Step 5, one version: 'Interest coverage is X against a covenant of 1.5x; headroom is Y of EBITDA.' and 'The next rate move or flat quarter that would breach it is Z, and the levers we would pull are A and B.' The lesson: each pressure alone looks manageable, the combination is what breaks the structure, so track headroom, not just compliance."
+ },
+ "cuts": [
+  {
+   "title": "Rare Earth Elements",
+   "source": "In Our Time",
+   "reason": "Queued: a science hour for a weekend without another personal-track listen; held while the editions stay short."
+  },
+  {
+   "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "A 67-minute personal-track listen on rates and markets, too long next to a career listen on debt."
+  },
+  {
+   "title": "Novoferm-CEO Christian Hasenest: Maximal zwei Tore im Leben (K#685)",
+   "source": "Kassenzone",
+   "reason": "A 52-minute CEO interview from industrial manufacturing, far from a software revenue leader's levers."
+  },
+  {
+   "title": "28 essays every founder should read",
+   "source": "The Diff",
+   "reason": "A reading list with short summaries; no single piece to work through."
+  },
+  {
+   "title": "Lessons from launching 175 startups, with Bill Gross",
+   "source": "Masters of Scale",
+   "reason": "A founder's war stories with little method you can apply this month."
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "budget": {
   "total": 120,
   "ears": 90,
   "desk": 30
  },
  "pro": [
-  "Writing a one-page go-to-market strategy from a fact base: few priorities with one owner each, naming unproven assumptions, deciding what starts later and moving from a regulatory product to a daily-use platform",
+  "Writing a one-page go-to-market strategy from a fact base: few priorities with one owner each, naming unproven assumptions, deciding what starts later, one shared promise across two products with separate plans, and choosing who hears the strategy first",
   "Building an annual plan and budget against an investor's stretch target, dropping a budget reserve in favour of higher planned profit and owning the residual risk, a role-based personnel plan and a list of deferrable costs for covenant pressure",
   "Defending a top-down growth line for new products and markets beyond the planned initiatives: credible candidates behind it, naming the operating-leverage bet openly, and keeping growth model and finance model in step",
   "Countering misleading unit-economics framings in board reporting, such as marginal marketing cost read against entry revenue only",
@@ -25,7 +25,7 @@
   "North-star metrics, activation definitions, KPI trees rolled out to teams, and kill reviews",
   "Free-to-paid conversion: reverse trials, activation in the first two weeks and paid entry tiers",
   "Turning aggregated product data into a press story around a regulatory deadline",
-  "Pipeline hygiene and forecast commits in a demo-led B2B sale, plan-versus-actual bridges by volume and deal size, and a monthly pipeline report a board can rely on",
+  "Pipeline hygiene and forecast commits in a demo-led B2B sale, diagnosing why steady activity creates fewer deals, plan-versus-actual bridges by volume and deal size, and a monthly pipeline report a board can rely on",
   "Building a partner channel for a second product: shop systems, ERP vendors and carriers, from a listing to referrals and co-selling, with the commission frame settled before the first outreach",
   "Scoping the first version of a partner portal by its effect on new customers rather than by process steps, with partner tiers fitted to the real distribution",
   "Channel portfolio: measurable partner channels, referral and AI search after their tests",
@@ -54,13 +54,14 @@
   "Deciding where AI may act towards customers on its own, with accountability and limits",
   "Bringing affiliates, creators, advisors and customer referrals onto one partner platform",
   "Turning a buying signal into a booking inside the setup call, handling hesitation with a reason and a next appointment, and recommending one package instead of listing options",
-  "Organising paid media well in a small team: which skills to hold in-house and how to use outside expertise",
+  "Organising paid media well in a small team: in-house, freelancer or agency, sizing the role, comparing candidates with a fair paid case study, and a clean handover through a notice period",
   "Keeping verbal, signed, live and billed revenue apart in recurring-revenue reporting",
   "Running a go or no-go on a website migration near peak season: launch criteria with owner and evidence, a content freeze, a way back, and feedback that does not discourage the team",
   "Finding the reason to pay behind a regulatory occasion when competitors give the compliance feature away",
-  "Retention as its own priority: upsell that depends on future products, and downgrades that cost more than cancellations",
+  "Retention as its own priority: acting before customers give notice, upsell that depends on future products, and downgrades that cost more than cancellations",
   "Meeting rhythms with direct reports that separate weekly operations from monthly development conversations",
-  "Email outreach to old leads with thin consent: staged sends, legal checks and stop rules"
+  "Email outreach to old leads with thin consent: staged sends, legal checks and stop rules",
+  "Putting a trade-off between growth and debt covenants to the board as a clear decision instead of cutting quietly"
  ],
  "personal": [
   "Science and how things work",

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30",
- "window": "cumulative since 16.09.2026; last sweep 30.12.2026",
+ "updated": "2026-12-31",
+ "window": "cumulative since 16.09.2026; last sweep 31.12.2026",
  "sources": [
   {
    "name": "Open web discovery",
-   "scanned": 953,
+   "scanned": 957,
    "picked": 28
   },
   {
@@ -19,17 +19,17 @@
   },
   {
    "name": "Tomasz Tunguz",
-   "scanned": 37,
-   "picked": 2
+   "scanned": 38,
+   "picked": 3
   },
   {
    "name": "Superhuman AI",
-   "scanned": 145,
+   "scanned": 147,
    "picked": 0
   },
   {
    "name": "The Neuron",
-   "scanned": 154,
+   "scanned": 156,
    "picked": 0
   },
   {
@@ -39,7 +39,7 @@
   },
   {
    "name": "Think Fast Talk Smart",
-   "scanned": 155,
+   "scanned": 157,
    "picked": 8
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "name": "The Diff",
-   "scanned": 30,
+   "scanned": 31,
    "picked": 0
   },
   {
@@ -69,22 +69,22 @@
   },
   {
    "name": "AI by Aakash",
-   "scanned": 17,
+   "scanned": 19,
    "picked": 0
   },
   {
    "name": "AI Genius Lab",
-   "scanned": 18,
+   "scanned": 19,
    "picked": 0
   },
   {
    "name": "The Anthropic Stack",
-   "scanned": 32,
+   "scanned": 33,
    "picked": 0
   },
   {
    "name": "The Pragmatic Engineer",
-   "scanned": 35,
+   "scanned": 36,
    "picked": 0
   },
   {
@@ -94,7 +94,7 @@
   },
   {
    "name": "Making Sense",
-   "scanned": 7,
+   "scanned": 8,
    "picked": 0
   },
   {
@@ -114,12 +114,12 @@
   },
   {
    "name": "Growth Unhinged",
-   "scanned": 39,
+   "scanned": 40,
    "picked": 9
   },
   {
    "name": "The Official SaaStr Podcast",
-   "scanned": 81,
+   "scanned": 82,
    "picked": 7
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "name": "EconTalk",
-   "scanned": 92,
+   "scanned": 93,
    "picked": 4
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "name": "Masters of Scale",
-   "scanned": 227,
+   "scanned": 230,
    "picked": 0
   },
   {
@@ -189,7 +189,7 @@
   },
   {
    "name": "Run the Numbers",
-   "scanned": 256,
+   "scanned": 258,
    "picked": 20
   },
   {
@@ -199,7 +199,7 @@
   },
   {
    "name": "In Our Time",
-   "scanned": 131,
+   "scanned": 134,
    "picked": 7
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "name": "Odd Lots",
-   "scanned": 269,
+   "scanned": 273,
    "picked": 11
   },
   {
    "name": "HBR IdeaCast",
-   "scanned": 110,
+   "scanned": 111,
    "picked": 7
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "name": "Capital Allocators",
-   "scanned": 136,
+   "scanned": 139,
    "picked": 0
   },
   {
@@ -269,7 +269,7 @@
   },
   {
    "name": "Prof G Markets",
-   "scanned": 396,
+   "scanned": 397,
    "picked": 1
   },
   {
@@ -279,12 +279,12 @@
   },
   {
    "name": "The McKinsey Podcast",
-   "scanned": 60,
+   "scanned": 62,
    "picked": 2
   },
   {
    "name": "Worklife",
-   "scanned": 11,
+   "scanned": 13,
    "picked": 0
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "name": "Hard Fork",
-   "scanned": 73,
+   "scanned": 74,
    "picked": 0
   },
   {
@@ -344,7 +344,7 @@
   },
   {
    "name": "Kassenzone",
-   "scanned": 19,
+   "scanned": 22,
    "picked": 1
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "Startup Insider",
-   "scanned": 516,
+   "scanned": 524,
    "picked": 0
   },
   {
@@ -364,7 +364,7 @@
   },
   {
    "name": "The Jefferson Fisher Podcast",
-   "scanned": 107,
+   "scanned": 109,
    "picked": 0
   },
   {
@@ -399,7 +399,7 @@
   },
   {
    "name": "Business Breakdowns",
-   "scanned": 17,
+   "scanned": 19,
    "picked": 0
   },
   {
@@ -644,8 +644,8 @@
   },
   {
    "name": "The Metrics Brothers",
-   "scanned": 14,
-   "picked": 1
+   "scanned": 15,
+   "picked": 2
   },
   {
    "name": "Lessons (Molly Graham)",
