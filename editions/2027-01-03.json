@@ -1,0 +1,67 @@
+{
+ "date": "2027-01-03",
+ "thesis": "Earn trust by never hiding what will disappoint, and pace change.",
+ "scanned": 126,
+ "sourcesScanned": 46,
+ "picks": [
+  {
+   "id": "0103-johnson",
+   "title": "How I Lost Steve Jobs' Trust | Ron Johnson",
+   "source": "The Knowledge Project",
+   "author": "Shane Parrish with Ron Johnson",
+   "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+   "spotifyUrl": "https://open.spotify.com/episode/0BaJewaEJdDj9w48d88j3h",
+   "published": "2026-12",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 76,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Managing up and leading change",
+   "score": 72,
+   "why": "Two lessons a senior operator needs before asking for more scope: trust with a demanding chief executive is lost over small things you did not clear, and won back by disclosing what will disappoint before anyone asks; and a transformation that outruns its board and its people fails however good the vision. Johnson tells both from the inside, first at Apple and then in his own failed turnaround of a department store chain. At 76 minutes this is the only pick today; if time is short, take the chapter from 39:25 on managing strong people and the passages on the turnaround. His account of the turnaround is his own view of a much-debated case.",
+   "lookFor": [
+    "What exactly did he fail to clear with his boss, and what did he change in how he reported afterwards?",
+    "When he says he moved too fast at the department store chain, which people did he fail to bring along, and what would a slower version have looked like?",
+    "Why does he warn against telling a team it is the best, and where would that apply to a team just off a record month?"
+   ],
+   "gist": "Johnson describes building the Apple retail stores with Steve Jobs, starting from a product line that fit on a small table, with half the floor meant to ease buyers' anxiety. Early stores earned well below break-even until the team shrank them, moved into malls and ran the floor like a hotel. He recounts nearly losing Jobs's trust over columns in one store he had not cleared and rebuilding it by being fully transparent about anything that would disappoint. He then calls his later turnaround at a department store chain a disaster because he moved too fast without bringing the board or employees along, and reflects that he was a better visionary than operator."
+  }
+ ],
+ "practice": {
+  "id": "0103-p",
+  "type": "Teach-back",
+  "horizon": "career",
+  "minutes": 10,
+  "title": "Teach the disappointment rule",
+  "prompt": "Pen and paper, 10 minutes. After listening, explain to a newly promoted team lead, in under 150 words, why trust with a senior boss depends more on what you disclose unasked than on what you deliver. Use one example from the episode and one invented example from a revenue team (say, a campaign that will land late). Then write the three questions the lead should ask before every one-to-one with their boss to catch things that would disappoint. Finally, note one way this rule can go wrong if overdone.",
+  "reveal": "A strong teach-back: trust is a forecast your boss makes about what they do not see; each undisclosed disappointment teaches them that your silence is not good news, so they start checking everything. Example: a store built with a feature the boss had ruled out, never mentioned. Revenue example: the campaign will slip a week; say so now with the new date and the one thing you need. Three questions: What have I decided without clearing that my boss cares about? What will they hear from someone else this week? What number will disappoint them next month? The failure mode: disclosure without a recommendation turns into handing problems upward, so always pair the news with your proposed next step."
+ },
+ "cuts": [
+  {
+   "title": "Innovation Summit 2026: HCLTech's C Vijayakumar on Pivoting for the AI Era",
+   "source": "HBR IdeaCast",
+   "reason": "A useful view of an AI workforce model, but from an IT services firm, and today's career slot goes to trust and change pacing."
+  },
+  {
+   "title": "Be brief. Be brilliant. Be gone.",
+   "source": "Lenny's Newsletter",
+   "reason": "Cut twice before; close to a communication pick from the last week."
+  },
+  {
+   "title": "The management training you never got",
+   "source": "Lenny's Newsletter",
+   "reason": "A manager self-check with the core sections behind a paywall, and basic for a senior leader."
+  },
+  {
+   "title": "Rogo: Investing Superintelligence",
+   "source": "Business Breakdowns",
+   "reason": "A single-company story about AI for investment research, far from your levers."
+  },
+  {
+   "title": "A CFO Explains The Diamond Industry",
+   "source": "Run the Numbers",
+   "reason": "A re-released industry explainer with little for software finance."
+  }
+ ]
+}

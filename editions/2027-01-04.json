@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-04",
+ "thesis": "Run a weekly review on inputs, and give AI a charter before customers.",
+ "scanned": 126,
+ "sourcesScanned": 46,
+ "picks": [
+  {
+   "id": "0104-wbr",
+   "title": "The Amazon Weekly Business Review (WBR)",
+   "source": "Commoncog",
+   "author": "Cedric Chin",
+   "url": "https://commoncog.com/the-amazon-weekly-business-review/",
+   "published": "2024-07-02",
+   "shelf": "evergreen",
+   "mode": "read",
+   "minutes": 30,
+   "track": "pro",
+   "horizon": "now",
+   "domain": "Operating cadence and metrics",
+   "score": 72,
+   "why": "If your weekly management meeting runs on pre-reads that never arrive and status nobody confirms, this is the most detailed public account of a weekly review that works: controllable input metrics, a fixed visual format, owners who look daily and a meeting that handles exceptions only. It is long, so read the sections on input versus output metrics and on the meeting itself first. The method is Amazon's at huge scale; take the causal-model idea and the format, and size the metric count to your team.",
+   "holds": "The logic of input metrics, a fixed chart format and exception-driven review does not age, and Chin updated the essay in June 2026. What has aged least well is the scale: hundreds of metrics presume a data team and a finance function most mid-sized companies do not have.",
+   "lookFor": [
+    "Which of your output metrics has no controllable input metric under it yet, and who would own finding one?",
+    "What does the 6-12 chart show that a single week-over-week number hides?",
+    "Why are output metrics reported but not debated in the meeting, and what does that do to the discussion?"
+   ],
+   "gist": "Chin describes Amazon's weekly business review as a process-control tool: executives review several hundred metrics each week to learn the causal structure of the business. Controllable input metrics drive output metrics, and the outputs are reported but not debated; metric owners check their numbers daily, departments review first and the company review follows, scripted, exception-driven and facilitated by finance. A fixed set of charts, six weeks plus a year of history, builds shared intuition for normal variation, and each new output metric pushes a team to find and instrument its inputs. He stresses that data gives limited knowledge, correlations need testing, and that the obstacle is discipline and leadership buy-in, with results taking months."
+  },
+  {
+   "id": "0104-chatbots",
+   "title": "How Chatbots Can Build Brand Loyalty - or Break It",
+   "source": "HBR IdeaCast",
+   "author": "Alison Beard and Adi Ignatius with Julian De Freitas",
+   "url": "https://hbr.org/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
+   "published": "2026-12-15",
+   "shelf": "fast",
+   "mode": "listen",
+   "minutes": 31,
+   "track": "pro",
+   "horizon": "year",
+   "domain": "AI in customer experience",
+   "score": 64,
+   "why": "Before an AI agent answers your customers, someone has to decide what it may do, what it may remember and when it hands over to a person. A marketing professor who studies AI companions argues for writing that down as a relational charter and testing edge cases, not just engagement, because failures from a bot that feels personal read as betrayal. The principle outlives today's models; the company examples are a December 2026 snapshot, and recent consumer surveys still report many customer-service bots failing on escalation, which supports his point about guardrails. No verified Spotify link found; search the show in Spotify by the exact title.",
+   "lookFor": [
+    "Which role would you give a support agent on your product - assistant, guide, concierge or something else - and what would that rule out?",
+    "What belongs in a relational charter beyond tone: data it may ask for, memory, escalation to a human?",
+    "Which edge cases would you test before launch, and what is your repair plan when a model upgrade changes the bot's voice?"
+   ],
+   "gist": "De Freitas argues that many brands bolted on generic chatbots, and that loyalty comes from designing a deliberate relationship role, written as a relational charter covering the bot's agency, the data it may request, what it remembers and when it escalates to people. Because the models are becoming commodities, the relationship layer is where brands differ; he proposes a voice test in which customers would recognise the brand with its name removed. He warns that closer relationships make failures feel like betrayals, that model upgrades can change a bot's personality, and that monetisation must serve the customer, and recommends testing edge-case behaviour rather than engagement alone."
+  }
+ ],
+ "practice": {
+  "id": "0104-p",
+  "type": "Estimate",
+  "horizon": "now",
+  "minutes": 12,
+  "title": "How big a weekly change is worth a callout?",
+  "prompt": "Pen and paper, 12 minutes, no calculator. In a weekly review you want to discuss only changes larger than normal noise. For counts of independent events, a rough noise band is two times the square root of the weekly count. Step 1: a metric averages 200 purchases a week. Estimate the square root, the band in units and as a percentage of 200. Step 2: repeat for a metric averaging 50 a week and one averaging 800 a week. Step 3: this week purchases fell from 200 to 178. Is that a callout? Step 4: which metric can you read weekly, and which should you read on a four-week rolling view? Step 5: name one reason real business data is noisier than this rule assumes.",
+  "reveal": "Step 1: the square root of 200 is about 14.1, so the band is about 28, or 14 percent of 200. Step 2: for 50, the root is about 7.1, band about 14, or 28 percent; for 800, the root is about 28.3, band about 57, or about 7 percent. Step 3: a drop of 22 sits inside the 28 band, so no callout; note it and watch the trend. Step 4: the 800-a-week metric can be read weekly; the 50-a-week metric needs a rolling four-week view, where the count of about 200 brings the band back to about 14 percent. Step 5: campaigns, holidays and seasonality add variation on top of counting noise, so real bands are wider; that is why the fixed chart with a year of history helps. The lesson: small metrics produce large swings that mean nothing, so set the callout threshold before the meeting."
+ },
+ "cuts": [
+  {
+   "title": "Lazy NRR is Not NRR",
+   "source": "Kellblog",
+   "reason": "A sharp piece on cohort-based retention, but published in October 2022, past the age limit for practice pieces."
+  },
+  {
+   "title": "When Someone Asks a Question Just to Argue, Say This",
+   "source": "The Jefferson Fisher Podcast",
+   "reason": "Everyday conflict tactics with little for a management setting."
+  },
+  {
+   "title": "354. Rethinks: Finding Positive in Negative Emotions",
+   "source": "Think Fast Talk Smart",
+   "reason": "A replay on emotions and wellbeing, general for a senior operator."
+  },
+  {
+   "title": "A Procurement Crash Course with Datadog's Michelle Vita",
+   "source": "Run the Numbers",
+   "reason": "A 55-minute buyer-side view of procurement, over the short-edition budget next to today's long read."
+  },
+  {
+   "title": "The Future of Math (with David Bessis)",
+   "source": "EconTalk",
+   "reason": "Queued: a 78-minute personal-track listen, too long for a weekday; held for the weekend."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "date": "2027-01-02",
+ "thesis": "Learn why abundant metals are scarce, and never surprise the chair.",
+ "scanned": 126,
+ "sourcesScanned": 46,
+ "picks": [
+  {
+   "id": "0102-rareearths",
+   "title": "Rare Earth Elements",
+   "source": "In Our Time (BBC Radio 4)",
+   "author": "Misha Glenny with Julie Klinger, Martin Smith and Kathryn Goodenough",
+   "url": "https://www.bbc.co.uk/programmes/m0034mg5",
+   "published": "2026-12-24",
+   "shelf": "evergreen",
+   "mode": "listen",
+   "minutes": 57,
+   "track": "personal",
+   "domain": "Science and how things work",
+   "score": 66,
+   "why": "A weekend science hour on seventeen metals that sit inside batteries, magnets, chips and satellites, told by a geographer, a geochemist and a geologist. It pays off as a lesson in how scarcity works: the metals are common in the crust, and what makes them scarce is concentration, separation chemistry and who runs the processing. Listen to the geology and chemistry as settled; treat the supply and policy parts as a snapshot of a fast-moving story. No verified Spotify link found; search the show in Spotify by the exact title.",
+   "lookFor": [
+    "If rare earths are relatively abundant, which step in the chain actually makes them scarce?",
+    "Why are these elements so hard to separate from each other, and what does that do to cost and pollution?",
+    "Which part of the supply chain would you watch if you wanted an early sign of a shortage?"
+   ],
+   "gist": "The programme follows the rare earth elements from a rock found near the Swedish village of Ytterby in the late 18th century, which gave yttrium, the first of them to be isolated, to their role today in computers, batteries, solar panels, wind farms, drones, microchips, guided missiles and satellites. The guests explain that the metals are relatively abundant but occur in low concentrations inside minerals, so extraction is complicated and can carry a heavy environmental cost, and recycling them is hard as well. They close on why processing these elements has become a geopolitical question and how supply might be secured."
+  },
+  {
+   "id": "0102-chair",
+   "title": "What I See New CEOs Get Right - And Wrong - With Their Board Chair",
+   "source": "Russell Reynolds Associates",
+   "author": "Miriam Capelli",
+   "url": "https://www.russellreynolds.com/en/insights/your-leadership-journey/leadership-transition-by-design/what-i-see-new-ceos-get-right",
+   "published": "2026-04-20",
+   "shelf": "slow",
+   "mode": "read",
+   "minutes": 6,
+   "track": "pro",
+   "horizon": "career",
+   "domain": "Board leadership",
+   "score": 68,
+   "why": "If you want a board to see you as a future chief executive, the relationship that decides it is the one with the chair, and most executives only learn its rules after a surprise. This short advisor's piece gives four working practices, the most useful being an explicit agreement on what the chair sees first, what goes to the full board and what needs a private conversation. It is written from a search firm's coaching practice, so read it as a checklist, not as research.",
+   "lookFor": [
+    "What would a one-page working charter between you and a chair contain, and how often would you revisit it?",
+    "Which kinds of news should reach the chair before the full board, and which should never reach the board first in a meeting?",
+    "How do you use the chair as a sparring partner without looking like you are lobbying for a decision?"
+   ],
+   "gist": "Capelli argues that first-time chief executives underestimate the chair, whose relationship with them carries outsized weight; when it breaks down, confidence erodes and decisions slow, and the firm's turnover data shows a notable share of departing CEOs had been in the role for under a year. Her four practices: align on both jobs, including the chair's priorities for the next 12 to 18 months and how your success will be judged; share information clearly and never surprise the chair, with an agreed route for each kind of news; use the chair as a strategic sparring partner early rather than seeking alignment at the last minute; and review the relationship at least quarterly, because ruptures grow from small unspoken assumptions."
+  }
+ ],
+ "practice": {
+  "id": "0102-p",
+  "type": "First principles",
+  "horizon": "career",
+  "minutes": 10,
+  "title": "Route your news before the board meeting",
+  "prompt": "Pen and paper, 10 minutes. You lead revenue at a software company with an investor-appointed chair. Step 1: list six pieces of news a revenue leader typically carries in a quarter (for example a missed month, a strong month driven by the market, a senior hire leaving, a pricing change, a channel test that failed, a forecast revision). Step 2: for each, ask two questions from first principles: could the chair be asked about it by someone else before hearing it from you, and does it change a decision the board owns? Step 3: sort each item into one of three routes: chair first in private, full board in the pre-read, or handled inside management. Step 4: write the one rule that explains your sorting in a single sentence.",
+  "reveal": "One way to sort: anything the chair could hear from elsewhere, or that changes a board decision (a forecast revision, a leaver in a key seat, a pricing change), goes to the chair first, in private, with your proposed framing. Anything that changes a board-owned number but not a decision (a market-driven strong month) goes in the pre-read with the cause named. Anything inside your mandate that changes no board decision (a failed channel test with a stop rule that worked) stays in management and shows up only as a line in the report. A rule that covers it: the chair should never learn something material in the room, and the board should never have to ask what caused a number."
+ },
+ "cuts": [
+  {
+   "title": "The Conversations Leaders Need to Keep Having in 2027",
+   "source": "HBR IdeaCast",
+   "reason": "A year-end replay of clips from earlier interviews, broad and thin for an advanced operator."
+  },
+  {
+   "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+   "source": "Odd Lots (Bloomberg)",
+   "reason": "A 67-minute personal-track listen; today's personal slot goes to the queued science hour."
+  },
+  {
+   "title": "The Future of Math (with David Bessis)",
+   "source": "EconTalk",
+   "reason": "Queued: a 78-minute personal-track conversation for a weekend without another long listen."
+  },
+  {
+   "title": "When Someone Asks a Question Just to Argue, Say This",
+   "source": "The Jefferson Fisher Podcast",
+   "reason": "Interpersonal tactics for everyday conflict, with little for a board or leadership setting."
+  },
+  {
+   "title": "My AI predictions for 2027",
+   "source": "The Neuron",
+   "reason": "A prediction roundup; the rules penalise AI news lists."
+  }
+ ]
+}

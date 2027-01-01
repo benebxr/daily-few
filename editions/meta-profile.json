@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -7,6 +7,7 @@
  },
  "pro": [
   "Writing a one-page go-to-market strategy from a fact base: few priorities with one owner each, naming unproven assumptions, deciding what starts later, one shared promise across two products with separate plans, and choosing who hears the strategy first",
+  "Reading a net new revenue bridge when new sales are strong but losses in the base eat the growth, separating price effects from underlying growth, and warning a board early",
   "Building an annual plan and budget against an investor's stretch target, dropping a budget reserve in favour of higher planned profit and owning the residual risk, a role-based personnel plan and a list of deferrable costs for covenant pressure",
   "Defending a top-down growth line for new products and markets beyond the planned initiatives: credible candidates behind it, naming the operating-leverage bet openly, and keeping growth model and finance model in step",
   "Countering misleading unit-economics framings in board reporting, such as marginal marketing cost read against entry revenue only",
@@ -14,7 +15,7 @@
   "Steering paid channels by direction and a frequent channel review instead of fixed caps: incremental cost per channel, a payback guardrail and a review that works as a real brake",
   "After a referral programme's soft launch: verifying the live flow, privacy by design in referral flows, asking at moments of customer success, abuse controls, and reading the effect without a control group",
   "Rolling out a new commission model, making a direct closing question standard in setup calls, separating correlation from cause in call analysis, and discount governance before a demand spike, while moving the purchase path to self-serve with sales stepping in only where it fails",
-  "Operational readiness for a regulation-driven demand spike: conversion lag versus capacity limits, lifecycle messaging audits, escalation triggers and a CRM with one record per customer",
+  "Operating through a regulation-driven demand spike: conversion lag versus capacity limits, lifecycle messaging audits, escalation triggers, leads that are never reached and a CRM with one record per customer",
   "Correcting your own number in front of the CEO, reporting strong growth and a flattening trend together, reading calendar ratios against cohort conversion during a demand spike, and separating deadline demand from discount demand",
   "Structuring churn by customer-lifecycle moment, presenting downgrades as the planned outlet of a price increase, setting individual retention targets on controllable impact, and telling a board the retention story without overclaiming",
   "Board chapters that separate market demand from the effect of management's own measures, with early results shown as ranges with named assumptions",
@@ -37,7 +38,7 @@
   "Getting a board to approve a budget frame while the detailed P&L is still moving, and understanding how investors read adjustments in adjusted EBITDA",
   "Turning demand signals into a weekly loop of content, search and sales actions, with a rule for stopping topics that do not move, and running a time-boxed AI-search sprint with risk-based, AI-assisted content approval",
   "Modelling seasonality, holidays and a later demand wave into a growth plan without changing the annual totals, answering a board that doubts the wave profile, and finding early indicators for a back-loaded year",
-  "Go-to-market around a regulatory deadline: correcting your own compliance claims, qualifier quizzes that feed segments, group onboarding tested against one-to-one setup, and product-led loops through transactional mail that respect advertising and data-processing law",
+  "Go-to-market after a regulatory deadline: correct compliance claims, service journeys to first real use, group onboarding tested against one-to-one setup, and product-led loops through transactional mail that respect advertising and data-processing law",
   "Running a weekly management review of topline, initiatives and costs against plan, with status confirmed by the owners",
   "Testing several paid channels in parallel for a low-volume, demo-led B2B product: stop rules, leading indicators and defining a positive trend before the test starts",
   "Bringing a prototype to a product team as input for discovery, weighing quick wins against a larger rebuild, and deciding which internal agents and dashboards to retire",
@@ -58,7 +59,7 @@
   "Keeping verbal, signed, live and billed revenue apart in recurring-revenue reporting",
   "Running a go or no-go on a website migration near peak season: launch criteria with owner and evidence, a content freeze, a way back, and feedback that does not discourage the team",
   "Finding the reason to pay behind a regulatory occasion when competitors give the compliance feature away",
-  "Retention as its own priority: acting before customers give notice, upsell that depends on future products, and downgrades that cost more than cancellations",
+  "Retention as its own priority: acting before customers give notice, reducing losses at contract renewal, asking for the reason behind a cancellation, and upsell that depends on future products",
   "Meeting rhythms with direct reports that separate weekly operations from monthly development conversations",
   "Email outreach to old leads with thin consent: staged sends, legal checks and stop rules",
   "Putting a trade-off between growth and debt covenants to the board as a clear decision instead of cutting quietly"
