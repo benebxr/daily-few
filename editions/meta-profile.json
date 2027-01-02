@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "budget": {
   "total": 120,
   "ears": 90,
@@ -33,7 +33,7 @@
   "Growing a personal multi-agent system into a strategic partner for a commercial team: least-privilege tool access, approval per task or by checklist, quality-gated rollout, and limits on the work agents create for their owner; an agent register with one named owner, declared rights and a kill date per agent, and retiring automations that change no decision",
   "A commercial organisation that runs without its leader",
   "Privacy governance in a fast-moving go-to-market team: pre-launch privacy checks, consent for calling new B2B sign-ups, processor data in sales tools, sub-processor lists and rationing scarce expert capacity",
-  "Organising sales and support for the next year: options with their effect on growth, cost and targets",
+  "Organising sales and support for the year: options with their effect on growth, cost and targets",
   "Speaking publicly about a young programme: sharing decisions and lessons without sharing numbers or implying results",
   "Getting a board to approve a budget frame while the detailed P&L is still moving, and understanding how investors read adjustments in adjusted EBITDA",
   "Turning demand signals into a weekly loop of content, search and sales actions, with a rule for stopping topics that do not move, and running a time-boxed AI-search sprint with risk-based, AI-assisted content approval",
